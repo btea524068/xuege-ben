@@ -1,24 +1,21 @@
 Timeout (0:01:00)!
-Thread 0x00002240 (most recent call first):
-  <no Python frame>
-
-Thread 0x000008b0 (most recent call first):
+Thread 0x00001018 (most recent call first):
   File "threading.py", line 359 in wait
   File "threading.py", line 655 in wait
   File "tqdm\_monitor.py", line 69 in run
   File "threading.py", line 1075 in _bootstrap_inner
   File "threading.py", line 1032 in _bootstrap
 
-Thread 0x000026cc (most recent call first):
+Thread 0x00001308 (most recent call first):
   File "webview\platforms\winforms.py", line 808 in create
 
-Thread 0x000010f4 (most recent call first):
+Thread 0x00002364 (most recent call first):
   File "main.py", line 99 in gui_selftest
   File "threading.py", line 1012 in run
   File "threading.py", line 1075 in _bootstrap_inner
   File "threading.py", line 1032 in _bootstrap
 
-Thread 0x0000090c (most recent call first):
+Thread 0x000004d0 (most recent call first):
   File "selectors.py", line 314 in _select
   File "selectors.py", line 323 in select
   File "socketserver.py", line 235 in serve_forever
@@ -29,35 +26,35 @@ Thread 0x0000090c (most recent call first):
   File "threading.py", line 1075 in _bootstrap_inner
   File "threading.py", line 1032 in _bootstrap
 
-Thread 0x00000578 (most recent call first):
+Thread 0x00001524 (most recent call first):
   File "xuegeben\engine.py", line 201 in _asr_loop
   File "threading.py", line 1012 in run
   File "threading.py", line 1075 in _bootstrap_inner
   File "threading.py", line 1032 in _bootstrap
 
-Thread 0x0000149c (most recent call first):
+Thread 0x00001534 (most recent call first):
   File "xuegeben\engine.py", line 245 in _ui_loop
   File "threading.py", line 1012 in run
   File "threading.py", line 1075 in _bootstrap_inner
   File "threading.py", line 1032 in _bootstrap
 
-Thread 0x00001a20 (most recent call first):
+Thread 0x000013e4 (most recent call first):
   File "xuegeben\engine.py", line 72 in _loop
   File "threading.py", line 1012 in run
   File "threading.py", line 1075 in _bootstrap_inner
   File "threading.py", line 1032 in _bootstrap
 
-Thread 0x000004dc (most recent call first):
+Thread 0x00002068 (most recent call first):
   File "xuegeben\capture.py", line 44 in _run
   File "threading.py", line 1012 in run
   File "threading.py", line 1075 in _bootstrap_inner
   File "threading.py", line 1032 in _bootstrap
 
-Thread 0x00001428 (most recent call first):
+Thread 0x00001208 (most recent call first):
   <no Python frame>
 
-Thread 0x00000624 (most recent call first):
+Thread 0x00001498 (most recent call first):
   File "webview\platforms\winforms.py", line 834 in create_window
   File "webview\__init__.py", line 303 in start
-  File "main.py", line 139 in main
-  File "main.py", line 153 in <module>
+  File "main.py", line 142 in main
+  File "main.py", line 156 in <module>

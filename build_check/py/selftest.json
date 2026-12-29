@@ -7,17 +7,17 @@
  "import_asr": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.11
+  "sec": 0.15
  },
  "import_shazam": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.32
+  "sec": 0.44
  },
  "import_audio": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.06
+  "sec": 0.08
  },
  "lyrics": {
   "ok": true,
@@ -28,7 +28,7 @@
     100,
     "酷狗",
     "word",
-    2.6
+    3.23
    ],
    [
     "海闊天空",
@@ -36,7 +36,7 @@
     100,
     "網易雲",
     "word",
-    1.62
+    1.84
    ],
    [
     "Shape of You",
@@ -44,30 +44,21 @@
     100,
     "網易雲",
     "word",
-    1.64
+    1.04
    ]
   ],
-  "sec": 5.87
+  "sec": 6.11
  },
  "library": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.18
+  "sec": 0.44
  },
  "media_read": {
   "ok": true,
   "detail": {
    "winrt_player": [],
    "chrome": [
-    [
-     "Chrome",
-     "晴天",
-     "周杰倫",
-     true,
-     2.9,
-     269.0,
-     true
-    ],
     [
      "python.exe",
      "晴天",
@@ -81,15 +72,11 @@
    "chrome_3s_later": [
     [
      "晴天",
-     5.9
-    ],
-    [
-     "晴天",
      0.0
     ]
    ]
   },
-  "sec": 14.83
+  "sec": 15.15
  },
  "capture": {
   "ok": true,
@@ -98,7 +85,7 @@
    "err": "錄音失敗：Error 0x80070490",
    "chunks": 0
   },
-  "sec": 4.01
+  "sec": 4.02
  },
  "all_ok": true
 }
