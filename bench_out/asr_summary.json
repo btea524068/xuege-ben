@@ -1,0 +1,71 @@
+{
+ "device": "cpu",
+ "model": "large-v3-turbo",
+ "load_sec": 11.7,
+ "國語": {
+  "n": 15,
+  "good_mean": 0.533,
+  "bad_mean": 0.273,
+  "separable_pct": 73.3,
+  "asr_sec_mean": 4.4,
+  "shift_n": 6,
+  "shift_median": 0.5,
+  "shift_within_0_5": 50.0,
+  "shift_within_1_0": 83.3
+ },
+ "台語": {
+  "n": 15,
+  "good_mean": 0.231,
+  "bad_mean": 0.175,
+  "separable_pct": 33.3,
+  "asr_sec_mean": 4.3,
+  "shift_n": 2,
+  "shift_median": 1.65,
+  "shift_within_0_5": 50.0,
+  "shift_within_1_0": 50.0
+ },
+ "粵語": {
+  "n": 15,
+  "good_mean": 0.561,
+  "bad_mean": 0.262,
+  "separable_pct": 73.3,
+  "asr_sec_mean": 7.3,
+  "shift_n": 9,
+  "shift_median": 0.58,
+  "shift_within_0_5": 22.2,
+  "shift_within_1_0": 77.8
+ },
+ "日文": {
+  "n": 15,
+  "good_mean": 0.329,
+  "bad_mean": 0.173,
+  "separable_pct": 40.0,
+  "asr_sec_mean": 2.4,
+  "shift_n": 4,
+  "shift_median": 0.27,
+  "shift_within_0_5": 75.0,
+  "shift_within_1_0": 100.0
+ },
+ "英文": {
+  "n": 15,
+  "good_mean": 0.367,
+  "bad_mean": 0.281,
+  "separable_pct": 26.7,
+  "asr_sec_mean": 2.7,
+  "shift_n": 2,
+  "shift_median": 1.86,
+  "shift_within_0_5": 0.0,
+  "shift_within_1_0": 50.0
+ },
+ "全部": {
+  "n": 75,
+  "good_mean": 0.404,
+  "bad_mean": 0.233,
+  "separable_pct": 49.3,
+  "asr_sec_mean": 4.2,
+  "shift_n": 23,
+  "shift_median": 0.58,
+  "shift_within_0_5": 39.1,
+  "shift_within_1_0": 78.3
+ }
+}
