@@ -1,4 +1,4 @@
-// 學歌本：真程式畫面（資料來自 Python 端 window.pywebview.api）
+// 今天練歌了沒：真程式畫面（資料來自 Python 端 window.pywebview.api）
 const $ = s => document.querySelector(s);
 const api = () => window.pywebview && window.pywebview.api;
 let page = 'now', S = {}, LY = null, lyKey = '', lastSnapAt = 0, cfg = {};
@@ -10,7 +10,7 @@ function toast(m){ const e=$('#toast'); e.textContent=m; e.classList.add('on'); 
 
 function side(){
   const st = S.status||{}, ok = !st.capture_err;
-  return `<div class="brand"><div class="logo">${ic('note')}</div><div><b>學歌本</b><small>聽到就會唱</small></div></div>
+  return `<div class="brand"><div class="logo">${ic('note')}</div><div><b>今天練歌了沒</b><small>聽到就會唱</small></div></div>
   ${NAV.map(([k,t,i])=>`<div class="nav ${k===page?'on':''}" onclick="go('${k}')">${ic(i)}${t}</div>`).join('')}
   <div class="grow"></div>
   <div class="listen"><div class="row"><span class="dot" style="${ok?'':'background:var(--bad)'}"></span>${ok?'正在聽電腦的聲音':'錄不到電腦聲音'}
@@ -23,7 +23,7 @@ function go(p){ page=p; render(); if(p==='lib') loadLib(); if(p==='set') loadSet
 function nowPage(){
   const s = S.song;
   if(!s) return `<div class="top"><h1>正在播放</h1></div><div class="glass empty" style="height:calc(100vh - 140px)"><b>放一首歌試試看</b>
-    用 YouTube、Spotify、KKBOX 或任何播放軟體放歌，<br>學歌本會自動認出是哪首，並把歌詞同步顯示在這裡。</div>`;
+    用 YouTube、Spotify、KKBOX 或任何播放軟體放歌，<br>今天練歌了沒會自動認出是哪首，並把歌詞同步顯示在這裡。</div>`;
   const viaTxt = {media:'媒體資訊', shazam:'聲紋辨識', 'media+shazam':'已確認是這首'}[s.via]||'';
   const conf = s.conf||0, ringC = conf>=85?'var(--ok)':conf>=60?'var(--warn)':'var(--bad)';
   const stTxt = {searching:'正在找歌詞…', notfound:'找不到這首的歌詞', unknown:'認不出這首歌'}[s.state];

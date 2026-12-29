@@ -1,9 +1,9 @@
-"""學歌本：主程式（Windows）。視窗用 WebView2 顯示 ui/ 裡的介面，背景跑 engine。"""
+"""今天練歌了沒：主程式（Windows）。視窗用 WebView2 顯示 ui/ 裡的介面，背景跑 engine。"""
 import os, sys, json, threading, logging, ctypes
 import webview
 from xuegeben.engine import Engine
 
-APP = '學歌本'
+APP = '今天練歌了沒'
 VERSION = '0.1.0'
 BASE = os.path.dirname(os.path.abspath(sys.executable if getattr(sys, 'frozen', False) else __file__))
 RES = getattr(sys, '_MEIPASS', BASE)

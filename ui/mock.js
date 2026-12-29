@@ -4,7 +4,7 @@ const NAV = [['now','正在播放','now'],['lib','歌曲庫','lib'],['learn','�
 const navKey = screen === 'src' ? 'now' : screen;
 
 function side(){
-  return `<div class="brand"><div class="logo">${ic('note')}</div><div><b>學歌本</b><small>聽到就會唱</small></div></div>
+  return `<div class="brand"><div class="logo">${ic('note')}</div><div><b>今天練歌了沒</b><small>聽到就會唱</small></div></div>
   ${NAV.map(([k,t,i])=>`<div class="nav ${k===navKey?'on':''}">${ic(i)}${t}${k==='learn'?'<span class="badge">3 首</span>':''}</div>`).join('')}
   <div class="grow"></div>
   <div class="listen"><div class="row"><span class="dot"></span>正在聽電腦的聲音<div class="eq"><span></span><span></span><span></span><span></span></div></div>
@@ -176,7 +176,7 @@ function set(){
     <div class="glass sec"><h3>${ic('keyb')}存歌與快速鍵</h3>
       <div class="tg">播過的歌自動存進歌曲庫<div class="switch on"></div></div>
       <div class="tg">開機自動開啟、縮到右下角<div class="switch on"></div></div>
-      <div class="tg">歌曲庫存放位置<span style="color:var(--ink3);font-size:12.5px">C:\\學歌本\\資料</span></div>
+      <div class="tg">歌曲庫存放位置<span style="color:var(--ink3);font-size:12.5px">C:\\今天練歌了沒\\資料</span></div>
       <div class="tg">開關桌面歌詞<span><span class="key">Ctrl</span> <span class="key">Alt</span> <span class="key">L</span></span></div>
       <div class="tg">歌詞提早／延後 0.1 秒<span><span class="key">Ctrl</span> <span class="key">Alt</span> <span class="key">←</span> <span class="key">→</span></span></div>
       <div class="tg">重唱這句<span><span class="key">Ctrl</span> <span class="key">Alt</span> <span class="key">R</span></span></div>
