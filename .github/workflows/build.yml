@@ -25,6 +25,17 @@ jobs:
         env: { PYTHONIOENCODING: utf-8 }
       - name: 打包 EXE
         run: pyinstaller --noconfirm --onedir --windowed --contents-directory 程式檔 --name 今天練歌了沒 --add-data "ui;ui" --collect-all faster_whisper --collect-all shazamio_core --collect-data opencc --hidden-import winrt.windows.media.control main.py
+      - name: 除錯版（有主控台）自我檢查
+        shell: pwsh
+        run: |
+          pyinstaller --noconfirm --onedir --console --contents-directory 程式檔 --name debug --distpath dist_dbg --workpath build_dbg --add-data "ui;ui" --collect-all faster_whisper --collect-all shazamio_core --collect-data opencc --hidden-import winrt.windows.media.control main.py | Out-Null
+          $env:PYTHONFAULTHANDLER = "1"
+          $p = Start-Process -FilePath "dist_dbg\debug\debug.exe" -ArgumentList "--selftest","selftest_dbg","--noselftest-gui" -PassThru -NoNewWindow -RedirectStandardOutput dbg_out.txt -RedirectStandardError dbg_err.txt
+          if (-not $p.WaitForExit(300000)) { $p.Kill(); Write-Host "逾時" }
+          Get-Content dbg_out.txt -Encoding utf8 -Tail 60
+          Get-Content dbg_err.txt -Encoding utf8 -Tail 80
+          Get-Content selftest_dbg\selftest.json.stack.txt -Tail 80 -ErrorAction SilentlyContinue
+        env: { PYTHONIOENCODING: utf-8 }
       - name: 自我檢查（EXE 本身）
         shell: pwsh
         run: |

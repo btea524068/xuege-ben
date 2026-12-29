@@ -85,6 +85,7 @@ def main():
         os.makedirs(out_dir, exist_ok=True)
         from xuegeben import selftest
         selftest.run(os.path.join(out_dir, 'selftest.json'))
+        if '--noselftest-gui' in sys.argv: return
         api = Api()
         api.win = webview.create_window(APP, os.path.join(RES, 'ui', 'app.html'), js_api=api, width=1440, height=900)
         api.eng.start()

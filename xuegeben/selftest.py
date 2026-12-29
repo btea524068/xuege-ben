@@ -33,7 +33,7 @@ a.play().catch(e=>document.title='err '+e); setInterval(()=>{try{navigator.media
 
 def run(out_path):
     import faulthandler
-    faulthandler.dump_traceback_later(100, repeat=True, file=open(out_path + '.stack.txt', 'w'))
+    _fh = open(out_path + '.stack.txt', 'w'); faulthandler.dump_traceback_later(60, repeat=True, file=_fh); faulthandler.enable(_fh, all_threads=True)
     R = {}
     def step(name, fn, limit=120):
         t = time.time(); box = {}
