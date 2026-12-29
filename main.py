@@ -67,6 +67,24 @@ def gui_selftest(api, out_dir):
     import time
     res = {}
     time.sleep(6)
+    # 模擬在 Chrome 播「晴天」：檢查有沒有自動認出、找到歌詞、歌詞跟著時間走
+    try:
+        from xuegeben.selftest import chrome_session
+        ch = chrome_session(); t0 = time.time(); got = None
+        while time.time() - t0 < 60:
+            time.sleep(2)
+            got = api.win.evaluate_js("JSON.stringify({song: S.song && S.song.title, state: S.song && S.song.state, src: S.song && S.song.source, n: LY ? LY.lines.length : 0, idx: S.idx, cur: (document.querySelector('.ly.cur')||{}).textContent ? 1 : 0})")
+            if got and '"n":0' not in got and '"cur":1' in got:
+                break
+        res['flow'] = got
+        try:
+            from PIL import ImageGrab
+            ImageGrab.grab().save(os.path.join(out_dir, 'gui_flow.png'))
+        except Exception:
+            pass
+        ch.kill()
+    except Exception as e:
+        res['flow'] = 'error: ' + str(e)
     for p in ('now', 'lib', 'learn', 'set'):
         try:
             api.win.evaluate_js(f"go('{p}')"); time.sleep(1.5)

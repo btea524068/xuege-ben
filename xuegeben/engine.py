@@ -178,8 +178,12 @@ class Engine:
 
     # ---------- 歌聲比對 ----------
     def _asr_loop(self):
+        self.status['asr_state'] = '準備歌聲比對（第一次要下載語音模型約 1.6 GB）'
+        if self.cfg.get('asr') == 'cpu':
+            verify.FORCE_CPU = True
         try:
             verify.load(self.cfg.get('model_dir'))
+            self.status['asr_state'] = '歌聲比對已就緒'
             self.status['asr_device'] = verify._device
         except Exception as e:
             self.status['asr_err'] = f'語音模型載入失敗：{e}'; return
@@ -212,9 +216,17 @@ class Engine:
             if best and best[2].lyric is not s.lyric and best[0] > cur_sim + 0.15 and best[0] >= 0.5:
                 s.lyric = best[2].lyric; s.conf = round(best[2].final * 100); cur_shift = best[1]
                 self.lib.save_lyric(s.id, s.lyric, s.conf)
-            if cur_shift is not None and abs(cur_shift) > 0.4 and abs(cur_shift) < 8:
-                s.offset += cur_shift * 0.8
-                self.lib.set_offset(s.id, s.offset)
+            # 實測：歌聲比對算出的時間差中位數誤差約 0.7 秒，比聲紋／媒體秒數（約 0 秒）差很多，
+            # 所以只在「歌詞檔本身的時間跟這個錄音版本差很多」（連續兩次都差 1.5 秒以上且一致）時才調整
+            if cur_shift is not None and 1.5 < abs(cur_shift) < 20:
+                prev = getattr(s, 'asr_prev_shift', None)
+                if prev is not None and abs(prev - cur_shift) < 0.8:
+                    s.offset += (prev + cur_shift) / 2; s.asr_prev_shift = None
+                    self.lib.set_offset(s.id, s.offset)
+                else:
+                    s.asr_prev_shift = cur_shift
+            else:
+                s.asr_prev_shift = None
 
     # ---------- 推畫面 ----------
     def _ui_loop(self):

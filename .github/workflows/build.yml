@@ -3,6 +3,8 @@ on:
   push:
     paths: ['main.py', 'xuegeben/**', 'ui/**', 'requirements-*.txt', '.github/workflows/build.yml']
   workflow_dispatch:
+    inputs:
+      release: { description: '要發佈的版本號（例如 v0.1.0），空白就不發佈', default: '' }
 permissions:
   contents: write
 jobs:
@@ -54,5 +56,20 @@ jobs:
           mkdir -p build_check/py build_check/exe && cp -r selftest_py/* build_check/py/ 2>/dev/null; cp -r selftest_out/* build_check/exe/ 2>/dev/null; cp "$LOCALAPPDATA/今天練歌了沒/log.txt" build_check/ 2>/dev/null || true
           git add build_check; git commit -m "建置檢查結果 [skip ci]" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: 打包 zip（要開的檔案放最上層）
+        if: github.event.inputs.release != ''
+        shell: pwsh
+        run: |
+          Copy-Item 使用說明.txt dist\今天練歌了沒\
+          Compress-Archive -Path dist\今天練歌了沒\* -DestinationPath "今天練歌了沒_${{ github.event.inputs.release }}.zip" -CompressionLevel Optimal
+          "{0:N0} MB" -f ((Get-Item "今天練歌了沒_${{ github.event.inputs.release }}.zip").Length / 1MB)
+      - name: 發佈到 GitHub Releases
+        if: github.event.inputs.release != ''
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.inputs.release }}
+          name: 今天練歌了沒 ${{ github.event.inputs.release }}
+          body_path: 版本紀錄.md
+          files: 今天練歌了沒_${{ github.event.inputs.release }}.zip
       - uses: actions/upload-artifact@v4
         with: { name: xuegeben, path: dist/今天練歌了沒, retention-days: 7 }

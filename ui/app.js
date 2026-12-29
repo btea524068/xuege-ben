@@ -122,10 +122,10 @@ function learnPage(){
 // ---------- 設定 ----------
 async function loadSet(){ cfg = await api().settings(); render(); }
 function setPage(){
-  const st=S.status||{}, dev = st.asr_device==='cuda'?'顯示卡模式':st.asr_device==='cpu'?'處理器模式':'載入中';
+  const st=S.status||{}, dev = st.asr_device==='cuda'?'顯示卡模式':st.asr_device==='cpu'?'處理器模式':(st.asr_state||'載入中');
   const opt=(k,v,t,p)=>`<div class="opt ${cfg[k]===v?'on':''}" onclick="api().set('${k}',${JSON.stringify(v)});cfg['${k}']=${JSON.stringify(v)};render()"><div class="radio"></div><div><b>${t}</b><p>${p}</p></div></div>`;
   return `<div class="top"><h1>設定</h1></div><div class="set">
-    <div class="glass sec"><h3>${ic('chip')}歌聲比對</h3><div class="gpu">${ic('check')}<div><b>目前：${dev}</b><div style="color:var(--ink3);font-size:12.5px;margin-top:3px">${esc(st.asr_err||'')}</div></div></div>
+    <div class="glass sec"><h3>${ic('chip')}歌聲比對</h3><div class="gpu">${ic('check')}<div><b>目前：${dev}</b><div style="color:var(--ink3);font-size:12.5px;margin-top:3px">${esc(st.asr_err||st.asr_state||'')}</div></div></div>
       ${opt('asr','auto','自動（建議）','有夠力的顯示卡就用顯示卡；沒有就改用處理器，比對方法相同')}${opt('asr','cpu','只用處理器','給顯示卡很舊或是筆電用')}${opt('asr','off','關閉歌聲比對','只靠歌詞庫互相比對和歌曲長度')}</div>
     <div class="glass sec"><h3>${ic('wave')}辨識</h3>${opt('use_media',true,'媒體資訊＋聲紋都用（建議）','先讀 Windows 媒體控制的歌名，再用聲紋確認')}${opt('use_media',false,'只用聲紋','播放軟體沒有提供歌名時用')}
       <div class="tg">錄音裝置<span style="color:var(--ink3)">${esc(st.device||'—')}</span></div></div></div>`;

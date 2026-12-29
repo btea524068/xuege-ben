@@ -9,8 +9,11 @@ from rapidfuzz.distance import Indel
 MODEL = 'large-v3-turbo'
 _model = None
 _device = None
+FORCE_CPU = False
 
 def pick_device():
+    if FORCE_CPU:
+        return 'cpu', 'int8'
     try:
         import ctranslate2
         if ctranslate2.get_cuda_device_count() > 0:
