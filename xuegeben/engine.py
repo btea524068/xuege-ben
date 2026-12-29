@@ -1,0 +1,277 @@
+"""背景流程：讀媒體資訊＋錄電腦聲音 → 辨識是哪首、唱到第幾秒 → 找歌詞 → 歌聲比對確認 → 推給畫面。"""
+import threading, time, asyncio, re, io, wave, os, tempfile, logging
+import numpy as np
+from rapidfuzz import fuzz
+from . import media, matcher, verify
+from .capture import Loopback, RATE
+from .library import Library
+from .textnorm import key, parse_media_title, split_suffix, to_trad
+
+log = logging.getLogger('engine')
+SHAZAM_EVERY = 20        # 秒：沒換歌時多久用聲紋再對一次時間
+SHAZAM_BACKOFF = 45      # 秒：聲紋服務沒回應時先等多久再試（實測短時間連續查會被限速約 1 分鐘）
+SILENCE = 0.004          # 小於這個音量當成沒聲音
+
+def detect_lang(text):
+    if re.search(r'[\u3040-\u30ff]', text): return '日文'
+    han = len(re.findall(r'[\u4e00-\u9fff]', text)); lat = len(re.findall(r'[A-Za-z]', text))
+    if lat > han * 2: return '英文'
+    if re.search(r'[嘅咗唔冇喺啲嚟佢哋嗰乜嘢咁]', text): return '粵語'
+    if re.search(r'毋|袂|佇|恁|阮|咧|啥物|按怎|遮爾|足濟|予|轉來|攏|閣|囝|伊講|甲你|欲去', text): return '台語'
+    return '國語'
+
+class Song:
+    def __init__(self, title, artist, dur=None, app='', via=''):
+        self.title, self.artist, self.dur, self.app, self.via = title, artist, dur, app, via
+        self.id = None; self.lyric = None; self.conf = 0; self.cands = []; self.lang = ''
+        self.offset = 0.0         # 歌詞整首要再加幾秒
+        self.asr_sim = None; self.state = 'searching'
+
+class Engine:
+    def __init__(self, data_dir, on_update, settings):
+        self.lib = Library(os.path.join(data_dir, 'library.db'))
+        self.on_update = on_update; self.cfg = settings
+        self.cap = Loopback(); self.song = None
+        self.clock = None          # (歌曲秒數, 當時 time.time()) 用來推算現在唱到哪
+        self.playing = True; self.last_sz = 0; self.media_key = None; self.sz_fail = 0; self.sz_wait_until = 0
+        self._stop = threading.Event(); self.busy = set(); self.status = {}
+
+    # ---------- 對外 ----------
+    def start(self):
+        self.cap.start()
+        threading.Thread(target=self._loop, daemon=True).start()
+        threading.Thread(target=self._ui_loop, daemon=True).start()
+        if self.cfg.get('asr', 'auto') != 'off':
+            threading.Thread(target=self._asr_loop, daemon=True).start()
+
+    def stop(self): self._stop.set(); self.cap.stop()
+
+    def position(self):
+        if not self.clock: return None
+        p, t = self.clock
+        return p + (time.time() - t if self.playing else 0)
+
+    def nudge(self, sec):
+        if self.song:
+            self.song.offset += sec
+            if self.song.id: self.lib.set_offset(self.song.id, self.song.offset)
+
+    def use_candidate(self, idx):
+        s = self.song
+        if s and 0 <= idx < len(s.cands):
+            c = s.cands[idx]; s.lyric = c.lyric; s.conf = round(c.final * 100); s.offset = 0.0
+            self.lib.save_lyric(s.id, s.lyric, s.conf, 0.0, user=True)
+
+    # ---------- 主迴圈 ----------
+    def _loop(self):
+        while not self._stop.is_set():
+            try:
+                self._tick()
+            except Exception as e:
+                log.exception('tick'); self.status['error'] = str(e)
+            time.sleep(0.5)
+
+    def _tick(self):
+        lv = self.cap.level(1.0)
+        self.status.update({'level': round(lv, 4), 'capture_err': self.cap.err, 'device': self.cap.device})
+        sessions = media.read() if self.cfg.get('use_media', True) else []
+        np_ = next((s for s in sessions if s.playing), sessions[0] if sessions else None)
+        if np_:
+            self.status['app'] = media.app_label(np_.app)
+            self.playing = np_.playing
+            mk = (np_.app, np_.title, np_.artist)
+            if mk != self.media_key and np_.title:
+                self.media_key = mk
+                self._new_song_from_media(np_)
+            elif np_.has_timeline and self.song and self.song.via.startswith('media'):
+                # 媒體資訊有給秒數：用它（每次都對，跳轉也跟得上）
+                self.clock = (np_.position, time.time())
+        else:
+            self.playing = lv > SILENCE
+        # 聲紋：換歌後立刻做一次，之後定時再對
+        need = self.song is None or self.song.state == 'unknown' or (time.time() - self.last_sz > SHAZAM_EVERY)
+        if need and lv > SILENCE and 'sz' not in self.busy and time.time() - self.last_sz > 4 and time.time() > self.sz_wait_until:
+            self.busy.add('sz'); threading.Thread(target=self._shazam, daemon=True).start()
+
+    def _new_song_from_media(self, np_):
+        guesses = parse_media_title(np_.title, np_.artist)
+        t, a = guesses[0] if np_.artist and np_.artist not in np_.title else guesses[0]
+        if np_.artist and np_.album:   # 音樂軟體（Spotify 等）給的歌名歌手可直接用
+            t, a = np_.title, np_.artist
+        s = Song(t, a, np_.duration or None, media.app_label(np_.app), 'media')
+        s.guesses = guesses
+        self._set_song(s)
+        if np_.has_timeline:
+            self.clock = (np_.position, time.time())
+        else:
+            self.clock = None
+        self.last_sz = 0   # 讓聲紋馬上確認
+
+    def _set_song(self, s):
+        self.song = s
+        threading.Thread(target=self._find_lyric, args=(s,), daemon=True).start()
+
+    # ---------- 聲紋 ----------
+    def _shazam(self):
+        try:
+            pcm, t_end = self.cap.last(10)
+            if len(pcm) < RATE * 6:
+                return
+            self.last_sz = time.time()
+            res = recognize(pcm)
+            if res is None:            # 沒回應：被限速或網路斷，先等一下
+                self.sz_wait_until = time.time() + SHAZAM_BACKOFF; self.status['shazam'] = '聲紋服務忙碌，稍後再試'
+                return
+            self.status['shazam'] = 'ok'
+            if not res.get('title'):
+                self.sz_fail += 1
+                if self.song and self.song.via == 'shazam' and self.sz_fail >= 3:
+                    self.song.state = 'unknown'
+                return
+            self.sz_fail = 0
+            pos_now = res['offset'] + len(pcm) / RATE + (time.time() - t_end)
+            s = self.song
+            same = s and (fuzz.partial_ratio(key(res['title']), key(s.title)) >= 80 or fuzz.partial_ratio(key(s.title), key(res['title'])) >= 80
+                          or any(fuzz.partial_ratio(key(g[0]), key(res['title'])) >= 80 for g in getattr(s, 'guesses', [])))
+            if same:
+                s.sz = res
+                if s.via == 'media': s.via = 'media+shazam'
+                media_tl = self.clock is not None and s.via.startswith('media') and self._media_has_tl()
+                if not media_tl:
+                    self.clock = (pos_now, time.time())
+            else:
+                ns = Song(res['title'], res['artist'] or '', s.dur if (s and s.via.startswith('media')) else None, s.app if s else '', 'shazam')
+                ns.sz = res; ns.guesses = getattr(s, 'guesses', []) if s else []
+                self.clock = (pos_now, time.time())
+                self._set_song(ns)
+        finally:
+            self.busy.discard('sz')
+
+    def _media_has_tl(self):
+        ss = media.read()
+        return any(x.has_timeline and x.playing for x in ss)
+
+    # ---------- 找歌詞 ----------
+    def _find_lyric(self, s):
+        row = self.lib.find(s.title, s.artist)
+        if row:
+            s.id = row['id']; lyr = self.lib.load_lyric(s.id)
+            if lyr:
+                s.lyric = lyr; s.conf = lyr.meta.get('conf') or 0; s.offset = lyr.meta.get('offset', 0.0); s.lang = row['lang']
+                s.state = 'ready'; self.lib.played(s.id, s.app)
+                if lyr.meta.get('user'):
+                    return
+                # 存過的歌詞先顯示；背景再查一次，讓「換來源」有候選可選，分數不夠高的就換成更好的
+                s.from_lib = True
+        alt_t = [g[0] for g in getattr(s, 'guesses', [])[1:3]]
+        sz = getattr(s, 'sz', None)
+        if sz: alt_t.insert(0, sz['title'])
+        r = matcher.find(s.title, s.artist, s.dur, alt_titles=tuple(t for t in alt_t if t and key(t) != key(s.title)))
+        if self.song is not s:
+            return
+        s.cands = r['cands']
+        if getattr(s, 'from_lib', False):
+            if r['best'] and r['conf'] > (s.conf or 0) + 5 and (s.conf or 0) < 80:
+                s.lyric = r['best'].lyric; s.conf = r['conf']; s.offset = 0.0
+                self.lib.save_lyric(s.id, s.lyric, s.conf)
+            return
+        if r['best']:
+            s.lyric = r['best'].lyric; s.conf = r['conf']; s.state = 'ready'
+            s.lang = detect_lang(s.lyric.text())
+            s.id = self.lib.upsert_song(s.title, s.artist, r['best'].album, s.lang, s.dur)
+            self.lib.save_lyric(s.id, s.lyric, s.conf)
+            self.lib.played(s.id, s.app)
+        else:
+            s.state = 'notfound'
+            s.id = self.lib.upsert_song(s.title, s.artist, '', '', s.dur)
+
+    # ---------- 歌聲比對 ----------
+    def _asr_loop(self):
+        self.status['asr_state'] = '準備歌聲比對（第一次要下載語音模型約 1.6 GB）'
+        if self.cfg.get('asr') == 'cpu':
+            verify.FORCE_CPU = True
+        try:
+            verify.load(self.cfg.get('model_dir'))
+            self.status['asr_state'] = '歌聲比對已就緒'
+            self.status['asr_device'] = verify._device
+        except Exception as e:
+            self.status['asr_err'] = f'語音模型載入失敗：{e}'; return
+        done_for = None; tries = 0
+        while not self._stop.is_set():
+            time.sleep(1)
+            s = self.song; pos = self.position()
+            if not s or s.state != 'ready' or pos is None or not self.playing or s.lyric.meta.get('user'):
+                continue
+            if done_for is s and tries >= 3:
+                continue
+            if done_for is not s: done_for, tries = s, 0
+            pcm, t_end = self.cap.last(15)
+            if len(pcm) < RATE * 12 or self.cap.level(15) < SILENCE:
+                continue
+            clip_start = pos - (time.time() - t_end) - len(pcm) / RATE
+            try:
+                segs = verify.transcribe(pcm, verify.LANG.get(s.lang))
+            except Exception as e:
+                self.status['asr_err'] = str(e); continue
+            if self.song is not s: continue
+            tries += 1
+            sims = []
+            for c in s.cands or []:
+                sim, shift = verify.score(segs, c.lyric, clip_start, lang=verify.LANG.get(s.lang))
+                sims.append((sim, shift, c))
+            cur_sim, cur_shift = verify.score(segs, s.lyric, clip_start + s.offset, lang=verify.LANG.get(s.lang))
+            s.asr_sim = round(cur_sim, 2)
+            best = max(sims, key=lambda x: x[0]) if sims else None
+            if best and best[2].lyric is not s.lyric and best[0] > cur_sim + 0.15 and best[0] >= 0.5:
+                s.lyric = best[2].lyric; s.conf = round(best[2].final * 100); cur_shift = best[1]
+                self.lib.save_lyric(s.id, s.lyric, s.conf)
+            # 實測：歌聲比對算出的時間差中位數誤差約 0.7 秒，比聲紋／媒體秒數（約 0 秒）差很多，
+            # 所以只在「歌詞檔本身的時間跟這個錄音版本差很多」（連續兩次都差 1.5 秒以上且一致）時才調整
+            if cur_shift is not None and 1.5 < abs(cur_shift) < 20:
+                prev = getattr(s, 'asr_prev_shift', None)
+                if prev is not None and abs(prev - cur_shift) < 0.8:
+                    s.offset += (prev + cur_shift) / 2; s.asr_prev_shift = None
+                    self.lib.set_offset(s.id, s.offset)
+                else:
+                    s.asr_prev_shift = cur_shift
+            else:
+                s.asr_prev_shift = None
+
+    # ---------- 推畫面 ----------
+    def _ui_loop(self):
+        while not self._stop.is_set():
+            try: self.on_update(self.snapshot())
+            except Exception: pass
+            time.sleep(0.05)
+
+    def snapshot(self):
+        s = self.song; pos = self.position()
+        d = {'status': dict(self.status), 'playing': self.playing, 'pos': pos}
+        if s:
+            zh = self.cfg.get('trad', True) and not re.search(r'[\u3040-\u30ff]', s.title + s.artist)
+            d['song'] = {'title': to_trad(s.title) if zh else s.title, 'artist': to_trad(s.artist) if zh else s.artist, 'app': s.app, 'via': s.via,
+                         'state': s.state, 'conf': s.conf, 'lang': s.lang, 'offset': round(s.offset, 2), 'dur': s.dur, 'asr': s.asr_sim,
+                         'source': s.lyric.source if s.lyric else '', 'kind': s.lyric.kind if s.lyric else '', 'id': s.id}
+            if s.lyric and pos is not None:
+                t = pos + s.offset; lines = s.lyric.lines
+                i = max([k for k, l in enumerate(lines) if l.t <= t] or [-1])
+                d['idx'] = i; d['t'] = t
+        return d
+
+def recognize(pcm16k):
+    from shazamio import Shazam
+    fd, wav = tempfile.mkstemp(suffix='.wav'); os.close(fd)
+    with wave.open(wav, 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE); w.writeframes(pcm16k.tobytes())
+    try:
+        async def go():
+            return await asyncio.wait_for(Shazam(language='zh-TW', endpoint_country='TW').recognize(wav), 8)
+        out = asyncio.run(go())
+    except Exception:
+        return None
+    finally:
+        try: os.remove(wav)
+        except Exception: pass
+    tr = out.get('track') or {}; m = (out.get('matches') or [{}])[0]
+    if not tr: return {'title': None}
+    return {'title': tr.get('title'), 'artist': tr.get('subtitle'), 'offset': m.get('offset') or 0.0, 'cover': (tr.get('images') or {}).get('coverart')}

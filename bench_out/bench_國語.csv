@@ -1,0 +1,101 @@
+﻿agree,artist,artist_sim,cat,chart,conf,dur,dur_diff,found,got_artist,got_title,kind,nsrc,rank,sec,src,sz_artist,sz_conf,sz_found,sz_off_a,sz_off_b,sz_off_err,sz_ok_a,sz_ok_b,sz_same,sz_sec,sz_timeout,sz_title,sz_title_b,title,title_sim,total_sec
+2,李佳薇 (Jess Lee),1.0,國語,KKBOX daily,96,210.462,0.9,True,李佳薇,甲乙丙丁 (粤语版),line,2,1,7.01,網易雲,李佳薇,79,True,47.995386718,62.995695312,0.0,True,True,False,0.2,False,甲乙丙丁Strangers,甲乙丙丁Strangers,甲乙丙丁Strangers - 你我怎麼兩清,0.92,82.3
+3,"马也Crabbit, Cole先生",0.9,國語,KKBOX daily,98,295.94,0.0,True,马也_Crabbit,海屿你,word,4,2,6.09,網易雲,马也_Crabbit & Cole先生,100,True,44.981554687000006,59.976472656,-0.01,True,True,True,0.2,False,海屿你,海屿你,海嶼你,1.0,69.9
+3,Various Artists,0,國語,KKBOX daily,100,,,True,五月天,后来的我们,word,3,3,5.65,網易雲,,,,,,,,,,,,,,後來的我們,1.0,6.6
+2,徐佳瑩 (LaLa Hsu),1.0,國語,KKBOX daily,98,266.876,0.0,True,徐佳莹,百年好合,line,4,4,5.76,網易雲,徐佳莹,98,True,51.991933593,,,True,False,False,0.2,True,百年好合,,百年好合,1.0,56.3
+4,DIOR 大穎,1.0,國語,KKBOX daily,100,255.183,0.2,True,DIOR大颖,欲落未落,word,4,5,0.99,酷狗,,,,,,,False,False,,10.0,True,,,欲落未落,1.0,107.7
+4,宇宙人 (Cosmos People),1.0,國語,KKBOX daily,100,246.607,0.6,True,宇宙人,没有人像我一样,word,4,6,1.55,酷狗,宇宙人,100,True,86.149953125,101.153171875,0.0,True,True,True,0.2,False,没有人像我一样,没有人像我一样,沒有人像我一樣 - 影集《欠妳的那場婚禮》主題曲,1.0,85.8
+5,王艷薇 (Evangeline),1.0,國語,KKBOX daily,100,233.883,0.1,True,王艳薇,离开我的依赖,word,4,7,1.8,網易雲,,,,,,,False,False,,10.0,True,,,離開我的依賴,1.0,104.4
+2,A-Lin,1.0,國語,KKBOX daily,100,214.592,0.6,True,A-Lin,花见,word,3,8,0.92,酷狗,A-Lin,100,True,76.99946875,,,True,False,True,0.2,True,花见,,花見,1.0,105.2
+2,A-Lin,1.0,國語,KKBOX daily,100,214.538,,True,A-Lin,我很疯也可以闹,word,3,9,1.16,酷狗,,,,,,,False,False,,1.3,True,,,我很瘋也可以鬧,1.0,96.0
+3,張遠,1.0,國語,KKBOX daily,95,260.794,3.2,True,张远,看着我的眼睛说,word,3,10,1.31,酷狗,张远,99,True,119.982390625,,,True,False,True,0.9,True,看着我的眼睛说,,看著我的眼睛說,0.86,105.9
+3,DIOR 大穎,1.0,國語,KKBOX daily,98,238.125,0.1,True,DIOR大颖、郭家玮,我以为我们会结婚,line,3,11,4.2,網易雲,,,,,59.982507812,,False,True,,10.0,True,,我以为我们会结婚,我以為我們會結婚,1.0,86.1
+3,A-Lin,1.0,國語,KKBOX daily,100,279.924,0.9,True,A-Lin,幸福在歌唱,word,3,12,0.87,酷狗,,,,,,,False,False,,10.0,True,,,幸福在歌唱 - 電影《陽光女子合唱團》幸福版主題曲,1.0,86.0
+4,韋禮安 (WeiBird),1.0,國語,KKBOX daily,100,234.461,,True,韦礼安,失恋一万次,word,4,13,1.99,酷狗,,,,,,,False,False,,1.0,True,,,失戀一萬次,1.0,84.0
+2,徐若瑄 (Vivian Hsu),1.0,國語,KKBOX daily,98,231.828,,True,徐若瑄/萧煌奇,莫等以后,line,3,14,1.04,QQ 音樂,,,,,,,False,False,,10.0,True,,,莫等以後 - 電影《辛亥隧道》主題曲,1.0,106.2
+3,周杰倫 (Jay Chou),1.0,國語,KKBOX daily,100,238.133,2.0,True,JayChou,搁浅,word,3,15,1.68,酷狗,周杰伦,99,True,44.976554687000004,,,True,False,True,0.3,True,搁浅,,擱淺,1.0,107.0
+2,Various Artists,0,國語,KKBOX daily,100,,,True,梁静茹,燕尾蝶,word,3,16,1.9,網易雲,,,,,,,,,,,,,,燕尾蝶,1.0,2.4
+5,韋禮安 (WeiBird),1.0,國語,KKBOX daily,100,274.4,0.2,True,韦礼安,如果可以,word,4,17,1.26,網易雲,韦礼安,100,True,47.996191406,,,True,False,True,0.2,True,"如果可以 (电影""月老""主题曲)",,"如果可以 - 電影""月老""主題曲",1.0,104.3
+3,盧廣仲 (Crowd Lu),1.0,國語,KKBOX daily,100,262.0,0.0,True,卢广仲,太阳与地球,word,3,18,1.6,酷狗,卢广仲,100,True,107.0003125,,,True,False,True,0.2,True,太阳与地球,,太陽與地球,1.0,97.2
+5,黃奇斌,1.0,國語,KKBOX daily,100,219.729,0.7,True,黄奇斌,若无你我欲去佗位,word,4,19,2.45,酷狗,,,,,,,False,False,,10.0,True,,,若無你我欲去佗位,1.0,96.0
+0,LBI利比,1.0,國語,KKBOX daily,75,172.966,7.0,True,LBI,Jumping Machine (跳楼机),line,1,20,1.88,LRCLIB,,,,,,,False,False,,10.0,True,,,Jumping Machine (跳樓機),1.0,94.8
+0,Various Artists,0,國語,KKBOX daily,81,,,True,七小旭,像晴天像雨天（《难哄》心动曲）,line,1,21,1.78,網易雲,,,,,,,,,,,,,,像晴天像雨天（電視劇《難哄》心動曲）,1.0,2.2
+4,Various Artists,0,國語,KKBOX daily,100,209.467,0.4,True,五月天,入阵曲,word,3,22,1.47,網易雲,,,,,,,False,False,,10.0,True,,,入陣曲,1.0,92.0
+3,周杰倫 (Jay Chou),1.0,國語,KKBOX daily,100,269.747,0.0,True,周杰伦,晴天,word,4,23,1.27,酷狗,,,,,,,False,False,,10.0,True,,,晴天,1.0,94.8
+2,A-Lin,1.0,國語,KKBOX daily,98,318.938,0.9,True,A-Lin,挚友,line,3,24,1.98,QQ 音樂,,,,,,,False,False,,10.0,True,,,摯友,1.0,96.0
+4,aMEI張惠妹,1.0,國語,KKBOX daily,100,257.117,0.1,True,张惠妹,不情之请,word,4,25,1.47,酷狗,,,,,,,False,False,,10.0,True,,,不情之請,1.0,96.0
+3,徐佳瑩 (LaLa Hsu),1.0,國語,KKBOX daily,100,266.581,0.6,True,徐佳莹,声音的隐喻,word,4,26,1.39,酷狗,,,,,,,False,False,,10.0,True,,,聲音的隱喻,1.0,96.0
+5,理想混蛋 (Bestards),1.0,國語,KKBOX daily,100,254.961,0.1,True,理想混蛋Bestards,离开的一路上,word,4,27,1.71,網易雲,,,,,,,False,False,,10.0,True,,,離開的一路上,1.0,96.0
+4,陳華,1.0,國語,KKBOX daily,100,233.407,0.0,True,陈华,想和你看五月的晚霞,word,4,28,2.13,酷狗,,,,,,,False,False,,10.0,True,,,想和你看五月的晚霞,1.0,96.0
+0,曾沛慈 (Pets Tseng),1.0,國語,KKBOX daily,63,233.163,,True,曾沛慈,数到十,line,2,29,1.71,QQ 音樂,,,,,,,False,False,,10.0,True,,,數到十,1.0,96.0
+2,陳華,1.0,國語,KKBOX daily,100,198.14,,True,陈华,我的猫会后空翻,word,3,30,1.83,酷狗,,,,,,,False,False,,10.0,True,,,我的貓會後空翻,1.0,96.0
+1,L.O.O.O.P,1.0,國語,KKBOX daily,82,215.206,,True,L.O.O.O.P,怎么偷,word,2,31,1.27,酷狗,,,,,,,False,False,,10.0,True,,,怎麼偷,1.0,96.0
+3,洪佩瑜,1.0,國語,KKBOX daily,98,234.614,0.6,True,洪佩瑜,再见的时候,word,3,32,2.34,酷狗,,,,,,,False,False,,10.0,True,,,再見的時候-電影〈陽光女子合唱團〉主題曲-再見版,0.92,96.0
+3,于冬然,1.0,國語,KKBOX daily,100,210.698,1.4,True,于冬然,有一种遗憾叫我们,word,4,33,0.88,酷狗,,,,,,,False,False,,10.0,True,,,有一種遺憾叫我們,1.0,96.0
+0,信 (Shin),1.0,國語,KKBOX daily,81,273.222,0.0,True,苏见信 (信),开始到最后,line,1,34,1.89,網易雲,,,,,,,False,False,,10.0,True,,,開始到最後,1.0,96.0
+3,Various Artists,0,國語,KKBOX daily,100,,,True,倔强,倔强,word,4,35,1.52,酷狗,,,,,,,,,,,,,,倔強,1.0,2.0
+2,盧盧快閉嘴,1.0,國語,KKBOX daily,98,200.0,,True,卢卢快闭嘴,字字句句,line,3,36,0.88,QQ 音樂,,,,,,,False,False,,10.0,True,,,字字句句,1.0,94.0
+5,陳華,1.0,國語,KKBOX daily,100,232.5,0.5,True,陈华,陪你到这,word,4,37,1.53,酷狗,,,,,,,False,False,,10.0,True,,,陪你到這,1.0,96.0
+5,Karencici,1.0,國語,KKBOX daily,100,179.022,0.0,True,Karencici,爱你但说不出口,word,4,38,1.62,酷狗,,,,,,,False,False,,10.0,True,,,愛你但說不出口,1.0,96.0
+5,艾薇 Ivy,1.0,國語,KKBOX daily,100,194.717,0.1,True,艾薇,不爱就不爱,word,4,39,1.91,酷狗,,,,,,,False,False,,10.0,True,,,不愛就不愛,1.0,96.0
+2,江蕙 (Jody Jiang),1.0,國語,KKBOX daily,98,250.467,,True,江蕙,你讲的话,line,2,40,1.3,QQ 音樂,,,,,,,False,False,,10.0,True,,,你講的話,1.0,96.0
+4,小阿七,1.0,國語,KKBOX daily,100,251.501,0.0,True,小阿七,从前说,word,3,41,2.26,網易雲,,,,,134.9826875,,False,True,,10.0,True,,从前说,從前說,1.0,86.2
+3,張遠,1.0,國語,KKBOX daily,100,333.629,0.0,True,张远,嘉宾,word,4,42,0.88,酷狗,,,,,59.983464843,,False,True,,10.0,True,,嘉宾,嘉賓,1.0,86.2
+5,郭家瑋,1.0,國語,KKBOX daily,100,296.939,0.0,True,郭家玮,过了几天,word,4,43,0.87,酷狗,,,,,,,False,False,,10.0,True,,,過了幾天(合唱版),1.0,96.0
+4,五月天 阿信 (Ashin),1.0,國語,KKBOX daily,100,,,True,五月天 阿信,棠棣赋,word,3,44,1.5,酷狗,,,,,,,,,,,,,,棠棣賦 - 電視劇《兩京十五日》主題曲/片頭曲,1.0,1.8
+0,Various Artists,0,國語,KKBOX daily,63,,,True,"张紫宁, 李鑫一",一念(电视剧《逐玉》插曲),line,2,45,1.18,LRCLIB,,,,,,,,,,,,,,一念 (影视剧《逐玉》插曲),1.0,1.5
+2,曾瑋中 (Kuljelje),1.0,國語,KKBOX daily,98,266.409,0.0,True,曾玮中,必巡,word,3,46,1.91,酷狗,曾玮中,98,True,44.982054687,,,True,False,True,0.2,True,必巡 (三立戏剧《含笑食堂》片尾曲/《嘉庆君游台湾》片头曲),,必巡 (三立戲劇《含笑食堂》片尾曲／《嘉慶君遊臺灣》片頭曲),0.92,93.5
+0,Various Artists,0,國語,KKBOX daily,64,,,True,王心凌,爱太空,word,1,47,1.57,網易雲,,,,,,,,,,,,,,她（《早春晴朗》電視劇欒念人物曲&片頭曲）,0.67,2.0
+3,icyball 冰球樂團,1.0,國語,KKBOX daily,98,207.301,0.0,True,icyball 冰球乐团,不在乎,line,3,48,1.6,網易雲,icyball 冰球乐团,98,True,119.976453125,,,True,False,True,0.2,True,不在乎,,不在乎,1.0,93.5
+5,盧廣仲 (Crowd Lu),1.0,國語,KKBOX daily,100,320.166,0.0,True,卢广仲,刻在我心底的名字,word,4,49,1.67,酷狗,卢广仲,96,True,154.992953125,169.993,0.0,True,True,True,0.2,False,刻在我心底的名字 (电影《刻在你心底的名字》主题曲),刻在我心底的名字 (电影《刻在你心底的名字》主题曲),刻在我心底的名字 - 電影〈刻在你心底的名字〉主題曲,1.0,96.8
+5,周興哲 (Eric Chou),1.0,國語,KKBOX daily,100,259.054,0.8,True,周兴哲,以后别做朋友,word,4,50,1.52,網易雲,周兴哲,100,True,47.996535156,62.9953125,-0.0,True,True,True,0.2,False,以后别做朋友,以后别做朋友,以後別做朋友,1.0,87.0
+4,田馥甄 (Hebe),1.0,國語,KKBOX weekly,98,288.733,,True,田馥甄,无人知晓,line,4,23,1.35,QQ 音樂,,,,,,,False,False,,10.0,True,,,無人知曉,1.0,107.2
+4,田馥甄 (Hebe),1.0,國語,KKBOX weekly,100,227.747,1.7,True,田馥甄,要去什么地方,word,4,28,1.55,酷狗,田馥甄,100,True,119.9826875,134.9834375,0.0,True,True,True,0.2,False,要去什么地方,要去什么地方,要去什麼地方,1.0,85.4
+4,田馥甄 (Hebe),1.0,國語,KKBOX weekly,100,192.394,0.4,True,田馥甄,大船,word,4,32,1.12,酷狗,,,,,,,False,False,,10.0,True,,,大船,1.0,105.0
+3,陳勢安 (Andrew Tan),1.0,國語,KKBOX weekly,98,207.5,0.0,True,黄丽玲、陈势安,No More Cry,line,3,35,1.1,網易雲,A-Lin & 陈势安,96,True,47.996132812000006,,,True,False,True,0.2,True,No More Cry (原创影集《重生密码》片尾曲),,No More Cry - 原創影集《重生密碼》片尾曲,1.0,106.5
+4,田馥甄 (Hebe),1.0,國語,KKBOX weekly,100,265.522,0.2,True,田馥甄,小幸运,word,4,38,1.52,酷狗,田馥甄,98,True,44.976585937,59.983,0.01,True,True,True,0.2,False,小幸运 (电影《我的少女时代》主题曲),小幸运 (电影《我的少女时代》主题曲),小幸運 - 電影<我的少女時代>主題曲,1.0,87.2
+4,周杰倫 (Jay Chou),1.0,國語,KKBOX weekly,100,256.333,0.0,True,周杰伦,珊瑚海,word,3,43,0.84,酷狗,周杰伦,100,True,44.962675781,,,True,False,True,0.2,True,珊瑚海 (feat. 梁心颐),,珊瑚海,1.0,94.3
+4,田馥甄 (Hebe),1.0,國語,KKBOX weekly,100,280.524,0.5,True,田馥甄,你就不要想起我,word,3,47,1.02,酷狗,田馥甄,100,True,45.089765625,60.08909375,-0.0,True,True,True,0.2,False,你就不要想起我,你就不要想起我,你就不要想起我,1.0,87.1
+3,田馥甄 (Hebe),1.0,國語,KKBOX weekly,98,266.289,1.7,True,田馥甄,愛著愛著就永遠,line,3,49,1.54,LRCLIB,,,,,,,False,False,,10.0,True,,,愛著愛著就永遠 - 偶像劇 <上流俗女> 片尾曲,1.0,106.5
+0,McKayla H,0,國語,KKBOX weekly 2026-12-15,0,216.03,,False,,,,0,25,2.16,,Mckayla H,0,False,44.980976562,,,True,False,False,0.2,True,两个人的故事,,兩個人的故事,0,106.1
+4,徐佳瑩 (LaLa Hsu),1.0,國語,KKBOX weekly 2026-12-15,100,250.555,0.6,True,徐佳莹,燕子,word,4,41,1.43,酷狗,徐佳莹,100,True,145.9878125,160.98803125,0.0,True,True,True,0.2,False,燕子,燕子,燕子,1.0,85.7
+3,茄子蛋 (EggPlantEgg),1.0,國語,KKBOX weekly 2026-12-15,98,232.4,0.0,True,茄子蛋,爱情你比我想的阁较伟大,word,4,42,2.72,酷狗,茄子蛋,63,True,42.982105468,,,True,False,True,0.2,True,爱情你比我想的阁较伟大 (《当男人恋爱时》电影主题曲),,愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲),0.92,93.8
+2,林俊傑 (JJ Lin),1.0,國語,KKBOX weekly 2026-12-15,96,282.32,0.0,True,林俊杰,我对缘分小心翼翼,line,3,44,3.05,網易雲,林俊杰,96,True,44.983144531,59.983191405999996,0.0,True,True,True,0.2,False,我对缘分小心翼翼 (剧集《逐玉》主题曲),我对缘分小心翼翼 (剧集《逐玉》主题曲),我對緣分小心翼翼 (劇集《逐玉》主題曲),0.92,87.0
+5,孫燕姿 (Yanzi Sun),1.0,國語,KKBOX weekly 2026-12-15,100,271.493,0.0,True,孙燕姿,开始懂了,word,4,46,3.06,網易雲,,,,,,,False,False,,10.0,True,,,開始懂了,1.0,106.7
+0,李榮浩,1.0,國語,KKBOX weekly 2026-12-15,63,327.229,0.0,True,李荣浩、张惠妹,对等关系,line,2,47,1.92,網易雲,李荣浩,63,True,42.981683593,,,True,False,True,0.2,True,对等关系 (feat. 张惠妹),,對等關係 (feat. 張惠妹),1.0,105.8
+4,周杰倫 (Jay Chou),1.0,國語,KKBOX weekly 2026-12-15,100,239.347,0.1,True,周杰伦,青花瓷,word,4,49,1.72,酷狗,周杰伦,100,True,44.977601562000004,59.983847655999995,0.01,True,True,True,0.2,False,青花瓷,青花瓷,青花瓷,1.0,86.2
+2,李佳薇 (Jess Lee),1.0,國語,KKBOX weekly 2026-12-08,100,190.769,0.0,True,李佳薇,一万零一次沉溺,word,3,20,3.01,酷狗,李佳薇,100,True,44.981820312,,,True,False,False,0.2,True,一万零一次沉溺,,一萬零一次沉溺,1.0,93.8
+4,言承旭 (Jerry Yan),1.0,國語,KKBOX weekly 2026-12-08,100,201.905,,True,言承旭,失眠信,word,4,28,1.37,酷狗,言承旭,100,True,46.001015625,61.00325,0.0,True,True,True,0.2,False,失眠信,失眠信,失眠信,1.0,87.4
+2,徐佳瑩 (LaLa Hsu),1.0,國語,KKBOX weekly 2026-12-08,98,217.415,0.0,True,徐佳莹,纯友谊,line,4,37,1.76,網易雲,,,,,,,False,False,,10.0,True,,,純友誼,1.0,107.2
+3,芒果醬 (Mango Jump),1.0,國語,KKBOX weekly 2026-12-08,98,207.875,0.0,True,芒果酱 Mango Jump,我喜欢你,line,3,44,1.53,網易雲,芒果酱,98,True,44.983261718,,,True,False,True,0.2,True,我喜欢你,,我喜歡你,1.0,105.8
+5,孫燕姿 (Yanzi Sun),1.0,國語,KKBOX weekly 2026-12-08,100,320.4,0.0,True,孙燕姿,我不难过,word,4,45,1.66,網易雲,孙燕姿,100,True,42.980453125,,,True,False,True,0.2,True,我不难过,,我不難過,1.0,96.0
+2,承桓,1.0,國語,KKBOX weekly 2026-12-08,98,195.484,0.0,True,承桓,我会等,line,3,47,1.62,網易雲,,,,,,,False,False,,10.0,True,,,我會等,1.0,104.5
+3,告五人 (AccuseFive),1.0,國語,KKBOX weekly 2026-12-08,100,292.075,0.0,True,告五人,爱人错过,word,4,50,1.65,網易雲,,,,,,,False,False,,10.0,True,,,愛人錯過,1.0,96.0
+4,Ray 黃霆睿,1.0,國語,KKBOX weekly 2026-12-01,100,214.474,0.5,True,Ray黄霆睿,再一次爱你,word,4,19,1.5,酷狗,,,,,,,False,False,,10.0,True,,,再一次愛你 - 戲劇《新手上路》插曲,1.0,95.1
+0,滅火器 (Fire EX.),1.0,國語,KKBOX weekly 2026-12-01,73,252.687,0.7,True,滅火器,自信勇敢咱的名,plain,1,29,2.34,LRCLIB,,,,,,,False,False,,10.0,True,,,自信勇敢咱的名,1.0,95.2
+5,小宇 宋念宇,1.0,國語,KKBOX weekly 2026-12-01,100,275.64,0.0,True,小宇-宋念宇,过渡期,word,4,35,1.55,網易雲,,,,,,,False,False,,10.0,True,,,過渡期（吉他版）,1.0,96.0
+2,FEniX,1.0,國語,KKBOX weekly 2026-12-01,100,177.978,1.0,True,FEniX,盖亚,word,3,40,1.16,酷狗,,,,,,,False,False,,10.0,True,,,蓋亞,1.0,96.0
+4,周杰倫 (Jay Chou),1.0,國語,KKBOX weekly 2026-12-01,100,223.453,0.0,True,周杰伦,稻香,word,4,44,2.12,酷狗,,,,,,,False,False,,10.0,True,,,稻香,1.0,96.0
+4,周杰倫 (Jay Chou),1.0,國語,KKBOX weekly 2026-12-01,100,215.59,0.0,True,周杰伦,告白气球,word,3,49,1.77,酷狗,,,,,,,False,False,,10.0,True,,,告白氣球,1.0,96.0
+2,FEniX,1.0,國語,KKBOX weekly 2026-11-24,100,174.857,0.9,True,FEniX,都会客运,word,3,31,3.58,酷狗,,,,,,,False,False,,10.0,True,,,都會客運,1.0,96.0
+2,FEniX,1.0,國語,KKBOX weekly 2026-11-24,100,216.362,0.4,True,FEniX,弄坏,word,3,37,1.54,酷狗,,,,,,,False,False,,10.0,True,,,弄壞,1.0,96.0
+3,于冬然,1.0,國語,KKBOX weekly 2026-11-24,100,202.948,0.9,True,于冬然,是你没选我啊,word,4,38,1.59,酷狗,,,,,,,False,False,,10.0,True,,,是你沒選我啊 - 是我沒等你嗎,1.0,96.0
+2,FEniX,1.0,國語,KKBOX weekly 2026-11-24,100,192.0,0.0,True,FEniX,假想敌,word,3,42,1.28,酷狗,,,,,,,False,False,,10.0,True,,,假想敵,1.0,96.0
+5,G.E.M. 鄧紫棋,1.0,國語,KKBOX weekly 2026-11-24,98,296.901,0.0,True,G.E.M.邓紫棋,自由的你,line,4,43,2.65,網易雲,,,,,,,False,False,,10.0,True,,,自由的你,1.0,96.0
+0,天賜的聲音,0,國語,KKBOX weekly 2026-11-24,0,,,False,,,,0,44,3.64,,,,,,,,,,,,,,,甲乙丙丁 (你我怎麼兩清) - Live,0,4.1
+1,Various Artists,0,國語,KKBOX weekly 2026-11-24,81,246.0,0.0,True,五月天 阿信、言承旭、吴建豪、周渝民、刘宇宁,今夜让我带你高飞远走,line,2,47,1.44,網易雲,,,,,,,False,False,,10.0,True,,,今夜讓我帶你高飛遠走,1.0,91.9
+3,動力火車 (Power Station),1.0,國語,KKBOX weekly 2026-11-24,100,313.282,0.0,True,动力火车,我很好骗,word,3,49,3.07,網易雲,,,,,,,False,False,,10.0,True,,,我很好騙,1.0,96.0
+4,"吳克羣, 畢夏",1.0,國語,KKBOX weekly 2026-11-17,100,184.286,,True,吴克群,抱抱你自己,word,3,21,2.66,酷狗,,,,,,,False,False,,10.0,True,,,抱抱你自己 (聽，誰在唱歌2 第4期） - Live,1.0,96.0
+0,劉芯妤,1.0,國語,KKBOX weekly 2026-11-17,63,179.508,0.0,True,刘芯妤Roselyn,20Hz的呼吸,line,2,33,1.29,網易雲,,,,,,,False,False,,10.0,True,,,20Hz的呼吸,1.0,96.0
+2,TRASH,1.0,國語,KKBOX weekly 2026-11-17,98,281.346,,True,TRASH,只剩后悔在等待,line,4,38,1.33,QQ 音樂,,,,,,,False,False,,10.0,True,,,只剩後悔在等待,1.0,96.0
+3,玖壹壹,1.0,國語,KKBOX weekly 2026-11-17,98,180.625,0.0,True,玖壹壹,做你的格,line,4,39,1.7,網易雲,,,,,,,False,False,,10.0,True,,,做你的格,1.0,96.0
+4,AuZTIN,1.0,國語,KKBOX weekly 2026-11-17,100,230.164,0.2,True,AuZTIN,怎说,word,4,48,1.49,酷狗,,,,,,,False,False,,10.0,True,,,怎說,1.0,96.0
+0,周深,1.0,國語,KKBOX weekly 2026-11-10,81,229.001,1.0,True,周深,大梦归（电视剧《兰香如故》主题曲）,line,1,11,1.21,LRCLIB,,,,,,,False,False,,10.0,True,,,大梦归 (电视剧《兰香如故》主题曲),1.0,96.0
+0,蕭秉治Xiao Bing Chih,1.0,國語,KKBOX weekly 2026-11-10,63,232.156,,True,萧秉治/玖壹壹 洋葱,我爱你一句话,line,3,12,1.52,QQ 音樂,,,,,,,False,False,,10.0,True,,,我愛你一句話,1.0,96.0
+3,Tizzy Bac,1.0,國語,KKBOX weekly 2026-11-10,100,308.93,,True,Tizzy Bac,You'll See_XX,word,4,33,1.52,酷狗,,,,,,,False,False,,10.0,True,,,You'll See_XX,1.0,96.1
+4,閻奕格 Janice Yan,1.0,國語,KKBOX weekly 2026-11-10,100,174.911,0.9,True,阎奕格,All about you,word,4,37,1.47,酷狗,,,,,,,False,False,,10.0,True,,,All about you,1.0,96.1
+2,艾薇 Ivy,1.0,國語,KKBOX weekly 2026-11-10,98,206.207,0.0,True,艾薇 Ivy,艾薇塔 Evita《传说对决 艾薇塔主题曲》,line,3,48,1.57,網易雲,,,,,62.995539062000006,,False,True,,10.0,True,,艾薇塔 Evita《传说对决 艾薇塔主题曲》,艾薇塔 Evita《傳說對決 艾薇塔主題曲》,1.0,86.2
+2,8lak,1.0,國語,KKBOX weekly 2026-11-03,98,236.897,0.0,True,8lak、INHON,一遍两遍,line,2,28,1.57,網易雲,8lak 张钧 & INHON,98,True,47.996023437000005,,,True,False,True,0.2,True,一遍两遍,,一遍兩遍,1.0,97.1
+2,琳誼 Ring,1.0,國語,KKBOX weekly 2026-11-03,100,244.318,0.3,True,琳谊Ring,憨胆,word,3,35,0.9,酷狗,琳谊,81,True,79.999484375,94.9964375,-0.0,True,True,True,0.2,False,憨胆,憨胆,憨膽,1.0,87.1
+0,周興哲 (Eric Chou),1.0,國語,KKBOX weekly 2026-11-03,63,207.743,,True,Eric周兴哲,All For You,line,2,48,1.51,QQ 音樂,,,,,62.993972656,,False,True,,10.0,True,,Room for You,All For You - 《蜘蛛人：重生日》電影片尾曲,1.0,86.2
+3,理想混蛋 (Bestards),1.0,國語,KKBOX weekly 2026-11-03,100,248.734,0.7,True,理想混蛋,最后一个谎,word,4,49,3.21,酷狗,理想混蛋,82,True,119.97653125,,,True,False,True,0.2,True,最后一个谎,,最後一個謊,1.0,83.3

@@ -1,0 +1,79 @@
+name: build
+on:
+  push:
+    paths: ['main.py', 'xuegeben/**', 'ui/**', 'requirements-*.txt', '.github/workflows/build.yml']
+  workflow_dispatch:
+    inputs:
+      release: { description: '要發佈的版本號（例如 v0.1.0），空白就不發佈', default: '' }
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q -r requirements-core.txt -r requirements-app.txt
+      - name: 自我檢查（原始碼）
+        shell: pwsh
+        run: |
+          $env:XGB_DATA = "$pwd\data_py"
+          $p = Start-Process -FilePath "python" -ArgumentList "main.py","--selftest","selftest_py" -PassThru -NoNewWindow
+          if (-not $p.WaitForExit(600000)) { $p.Kill(); Write-Host "逾時" }
+          Get-Content selftest_py\selftest.json -Encoding utf8 -ErrorAction SilentlyContinue
+          Get-Content selftest_py\gui.json -Encoding utf8 -ErrorAction SilentlyContinue
+          Get-Content data_py\log.txt -Encoding utf8 -Tail 40 -ErrorAction SilentlyContinue
+        env: { PYTHONIOENCODING: utf-8 }
+      - name: 打包 EXE
+        run: pyinstaller --noconfirm --onedir --windowed --contents-directory 程式檔 --name 今天練歌了沒 --add-data "ui;ui" --collect-all faster_whisper --collect-all shazamio_core --collect-data opencc --hidden-import winrt.windows.media.control main.py
+      - name: 除錯版（有主控台）自我檢查
+        shell: pwsh
+        run: |
+          pyinstaller --noconfirm --onedir --console --contents-directory 程式檔 --name debug --distpath dist_dbg --workpath build_dbg --add-data "ui;ui" --collect-all faster_whisper --collect-all shazamio_core --collect-data opencc --hidden-import winrt.windows.media.control main.py | Out-Null
+          $env:PYTHONFAULTHANDLER = "1"
+          $p = Start-Process -FilePath "dist_dbg\debug\debug.exe" -ArgumentList "--selftest","selftest_dbg","--noselftest-gui" -PassThru -NoNewWindow -RedirectStandardOutput dbg_out.txt -RedirectStandardError dbg_err.txt
+          if (-not $p.WaitForExit(300000)) { $p.Kill(); Write-Host "逾時" }
+          Get-Content dbg_out.txt -Encoding utf8 -Tail 60
+          Get-Content dbg_err.txt -Encoding utf8 -Tail 80
+          Get-Content selftest_dbg\selftest.json.stack.txt -Tail 80 -ErrorAction SilentlyContinue
+        env: { PYTHONIOENCODING: utf-8 }
+      - name: 自我檢查（EXE 本身）
+        shell: pwsh
+        run: |
+          $env:XGB_DATA = "$pwd\data_exe"
+          $p = Start-Process -FilePath "dist\今天練歌了沒\今天練歌了沒.exe" -ArgumentList "--selftest","selftest_out" -PassThru
+          if (-not $p.WaitForExit(600000)) { $p.Kill(); Write-Host "逾時" }
+          Get-ChildItem selftest_out
+          Get-Content selftest_out\selftest.json -Encoding utf8
+          Get-Content selftest_out\gui.json -Encoding utf8
+          "{0:N0} MB" -f ((Get-ChildItem dist\今天練歌了沒 -Recurse | Measure-Object Length -Sum).Sum / 1MB)
+          $gui = Get-Content selftest_out\gui.json -Raw -Encoding utf8 | ConvertFrom-Json
+          if ($gui.flow -notmatch '"cur":1') { Write-Host "播歌到顯示歌詞的流程沒過"; exit 1 }
+        env: { PYTHONIOENCODING: utf-8 }
+      - name: 存回檢查結果
+        if: always()
+        shell: bash
+        run: |
+          git config user.name "build-bot"; git config user.email "build-bot@users.noreply.github.com"
+          mkdir -p build_check/py build_check/exe && cp -r selftest_py/* build_check/py/ 2>/dev/null; cp -r selftest_out/* build_check/exe/ 2>/dev/null; cp data_exe/log.txt build_check/ 2>/dev/null || true
+          git add build_check; git commit -m "建置檢查結果 [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: 打包 zip（要開的檔案放最上層）
+        if: github.event.inputs.release != ''
+        shell: pwsh
+        run: |
+          Copy-Item 使用說明.txt dist\今天練歌了沒\
+          Compress-Archive -Path dist\今天練歌了沒\* -DestinationPath "JinTianLianGe_${{ github.event.inputs.release }}.zip" -CompressionLevel Optimal
+          "{0:N0} MB" -f ((Get-Item "JinTianLianGe_${{ github.event.inputs.release }}.zip").Length / 1MB)
+      - name: 發佈到 GitHub Releases
+        if: github.event.inputs.release != ''
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.inputs.release }}
+          name: 今天練歌了沒 ${{ github.event.inputs.release }}
+          body_path: 版本紀錄.md
+          files: JinTianLianGe_${{ github.event.inputs.release }}.zip
+      - uses: actions/upload-artifact@v4
+        with: { name: xuegeben, path: dist/今天練歌了沒, retention-days: 7 }

@@ -1,0 +1,104 @@
+{
+ "import_core": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.0
+ },
+ "import_asr": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.06
+ },
+ "import_shazam": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.25
+ },
+ "import_audio": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.05
+ },
+ "lyrics": {
+  "ok": true,
+  "detail": [
+   [
+    "晴天",
+    true,
+    100,
+    "酷狗",
+    "word",
+    2.28
+   ],
+   [
+    "海闊天空",
+    true,
+    100,
+    "網易雲",
+    "word",
+    1.58
+   ],
+   [
+    "Shape of You",
+    true,
+    100,
+    "網易雲",
+    "word",
+    1.64
+   ]
+  ],
+  "sec": 5.51
+ },
+ "library": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.1
+ },
+ "media_read": {
+  "ok": true,
+  "detail": {
+   "winrt_player": [],
+   "chrome": [
+    [
+     "Chrome",
+     "晴天",
+     "周杰倫",
+     true,
+     7.3,
+     269.0,
+     true
+    ],
+    [
+     "今天練歌了沒.exe",
+     "晴天",
+     "周杰倫",
+     false,
+     0.0,
+     0.0,
+     false
+    ]
+   ],
+   "chrome_3s_later": [
+    [
+     "晴天",
+     10.3
+    ],
+    [
+     "晴天",
+     0.0
+    ]
+   ]
+  },
+  "sec": 14.49
+ },
+ "capture": {
+  "ok": true,
+  "detail": {
+   "device": "",
+   "err": "錄音失敗：Error 0x80070490",
+   "chunks": 0
+  },
+  "sec": 4.01
+ },
+ "all_ok": true
+}
