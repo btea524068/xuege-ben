@@ -7,16 +7,16 @@
  "import_asr": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.65
+  "sec": 0.09
  },
  "import_shazam": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.22
+  "sec": 0.35
  },
  "import_audio": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.04
+  "sec": 0.07
  }
 }

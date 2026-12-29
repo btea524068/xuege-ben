@@ -1,7 +1,6 @@
-Timeout (0:01:40)!
-Thread 0x00000bf0 (most recent call first):
+Timeout (0:01:00)!
+Thread 0x00000b68 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 196 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 214 in generate_func
@@ -10,58 +9,17 @@ Thread 0x00000bf0 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00000324 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001e7c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00002328 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000320 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\pathlib.py", line 1056 in iterdir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 144 in _cleanup_abandoned_marker_temps
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 163 in _ensure_shared_blobs_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 182 in _ensure_prefix_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 468 in publish_blob_to_shared_store
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1338 in _hf_hub_download_to_cache_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1081 in hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 532 in _inner_hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 59 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 93 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001a94 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x000021e4 (most recent call first):
+Thread 0x000025a8 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\tqdm\_monitor.py", line 69 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x000022dc (most recent call first):
+Thread 0x00002288 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 808 in create
 
-Thread 0x00001cd8 (most recent call first):
+Thread 0x000022a4 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
@@ -71,7 +29,7 @@ Thread 0x00001cd8 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00001cdc (most recent call first):
+Thread 0x000024a0 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 314 in _select
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 323 in select
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\socketserver.py", line 235 in serve_forever
@@ -82,574 +40,42 @@ Thread 0x00001cdc (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00001cf0 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 355 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\_base.py", line 243 in as_completed
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\tqdm.py", line 440 in hf_thread_map
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 552 in snapshot_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\utils.py", line 116 in download_model
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\transcribe.py", line 681 in __init__
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\verify.py", line 27 in load
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 177 in _asr_loop
+Thread 0x00002308 (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\transcribe.py", line 689 in __init__
+  File "D:\a\xuege-ben\xuege-ben\xuegeben\verify.py", line 28 in load
+  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 182 in _asr_loop
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x0000149c (most recent call first):
+Thread 0x00002224 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\window.py", line 43 in wrapper
   File "D:\a\xuege-ben\xuege-ben\main.py", line 34 in _push
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 217 in _ui_loop
+  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 222 in _ui_loop
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00001ce4 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 71 in _loop
+Thread 0x000021b4 (most recent call first):
+  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 72 in _loop
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00002118 (most recent call first):
+Thread 0x00002198 (most recent call first):
   File "D:\a\xuege-ben\xuege-ben\xuegeben\capture.py", line 44 in _run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00000b04 (most recent call first):
+Thread 0x00000e10 (most recent call first):
   <no Python frame>
 
-Thread 0x0000220c (most recent call first):
+Thread 0x00002578 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 834 in create_window
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\__init__.py", line 303 in start
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 91 in main
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 104 in <module>
-Timeout (0:01:40)!
-Thread 0x00000bf0 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 196 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 214 in generate_func
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 231 in generate_js_object
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000324 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001e7c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00002328 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000320 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\pathlib.py", line 1056 in iterdir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 144 in _cleanup_abandoned_marker_temps
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 163 in _ensure_shared_blobs_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 182 in _ensure_prefix_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 468 in publish_blob_to_shared_store
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1338 in _hf_hub_download_to_cache_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1081 in hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 532 in _inner_hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 59 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 93 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001a94 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x000021e4 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\tqdm\_monitor.py", line 69 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x000022dc (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 808 in create
-
-Thread 0x00001cd8 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\window.py", line 43 in wrapper
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 69 in gui_selftest
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001cdc (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 314 in _select
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 323 in select
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\socketserver.py", line 235 in serve_forever
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\http.py", line 72 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\bottle.py", line 4025 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\http.py", line 142 in <lambda>
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001cf0 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 355 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\_base.py", line 243 in as_completed
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\tqdm.py", line 440 in hf_thread_map
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 552 in snapshot_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\utils.py", line 116 in download_model
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\transcribe.py", line 681 in __init__
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\verify.py", line 27 in load
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 177 in _asr_loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x0000149c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\window.py", line 43 in wrapper
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 34 in _push
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 217 in _ui_loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001ce4 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 71 in _loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00002118 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\capture.py", line 44 in _run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000b04 (most recent call first):
-  <no Python frame>
-
-Thread 0x0000220c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 834 in create_window
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\__init__.py", line 303 in start
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 91 in main
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 104 in <module>
-Timeout (0:01:40)!
-Thread 0x00000bf0 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 196 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 214 in generate_func
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 231 in generate_js_object
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000324 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001e7c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00002328 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000320 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\pathlib.py", line 1056 in iterdir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 144 in _cleanup_abandoned_marker_temps
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 163 in _ensure_shared_blobs_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 182 in _ensure_prefix_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 468 in publish_blob_to_shared_store
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1338 in _hf_hub_download_to_cache_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1081 in hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 532 in _inner_hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 59 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 93 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001a94 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x000021e4 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\tqdm\_monitor.py", line 69 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x000022dc (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 808 in create
-
-Thread 0x00001cd8 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\window.py", line 43 in wrapper
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 69 in gui_selftest
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001cdc (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 314 in _select
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 323 in select
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\socketserver.py", line 235 in serve_forever
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\http.py", line 72 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\bottle.py", line 4025 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\http.py", line 142 in <lambda>
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001cf0 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 355 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\_base.py", line 243 in as_completed
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\tqdm.py", line 440 in hf_thread_map
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 552 in snapshot_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\utils.py", line 116 in download_model
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\transcribe.py", line 681 in __init__
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\verify.py", line 27 in load
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 177 in _asr_loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x0000149c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\window.py", line 43 in wrapper
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 34 in _push
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 217 in _ui_loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001ce4 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 71 in _loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00002118 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\capture.py", line 44 in _run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000b04 (most recent call first):
-  <no Python frame>
-
-Thread 0x0000220c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 834 in create_window
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\__init__.py", line 303 in start
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 91 in main
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 104 in <module>
-Timeout (0:01:40)!
-Thread 0x00000bf0 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 196 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 214 in generate_func
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 231 in generate_js_object
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000324 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001e7c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00002328 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000320 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\pathlib.py", line 1056 in iterdir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 144 in _cleanup_abandoned_marker_temps
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 163 in _ensure_shared_blobs_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 182 in _ensure_prefix_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 468 in publish_blob_to_shared_store
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1338 in _hf_hub_download_to_cache_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1081 in hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 532 in _inner_hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 59 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 93 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001a94 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x000021e4 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\tqdm\_monitor.py", line 69 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x000022dc (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 808 in create
-
-Thread 0x00001cd8 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\window.py", line 43 in wrapper
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 69 in gui_selftest
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001cdc (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 314 in _select
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 323 in select
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\socketserver.py", line 235 in serve_forever
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\http.py", line 72 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\bottle.py", line 4025 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\http.py", line 142 in <lambda>
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001cf0 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 355 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\_base.py", line 243 in as_completed
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\tqdm.py", line 440 in hf_thread_map
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 552 in snapshot_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\utils.py", line 116 in download_model
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\transcribe.py", line 681 in __init__
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\verify.py", line 27 in load
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 177 in _asr_loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x0000149c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\window.py", line 43 in wrapper
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 34 in _push
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 217 in _ui_loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001ce4 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 71 in _loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00002118 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\capture.py", line 44 in _run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000b04 (most recent call first):
-  <no Python frame>
-
-Thread 0x0000220c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 834 in create_window
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\__init__.py", line 303 in start
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 91 in main
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 104 in <module>
-Timeout (0:01:40)!
-Thread 0x00000bf0 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 196 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 206 in get_functions
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 214 in generate_func
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\util.py", line 231 in generate_js_object
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000324 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001e7c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00002328 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000320 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\pathlib.py", line 1056 in iterdir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 144 in _cleanup_abandoned_marker_temps
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 163 in _ensure_shared_blobs_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 182 in _ensure_prefix_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_shared_blobs.py", line 468 in publish_blob_to_shared_store
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1338 in _hf_hub_download_to_cache_dir
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\file_download.py", line 1081 in hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 532 in _inner_hf_hub_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 59 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 93 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001a94 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\thread.py", line 90 in _worker
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x000021e4 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\tqdm\_monitor.py", line 69 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x000022dc (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 808 in create
-
-Thread 0x00001cd8 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\window.py", line 43 in wrapper
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 69 in gui_selftest
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001cdc (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 314 in _select
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 323 in select
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\socketserver.py", line 235 in serve_forever
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\http.py", line 72 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\bottle.py", line 4025 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\http.py", line 142 in <lambda>
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001cf0 (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 355 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\concurrent\futures\_base.py", line 243 in as_completed
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\tqdm.py", line 440 in hf_thread_map
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 552 in snapshot_download
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_http.py", line 277 in _inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89 in _inner_fn
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\utils.py", line 116 in download_model
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\faster_whisper\transcribe.py", line 681 in __init__
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\verify.py", line 27 in load
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 177 in _asr_loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x0000149c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\event.py", line 69 in wait
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\window.py", line 43 in wrapper
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 34 in _push
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 217 in _ui_loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00001ce4 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 71 in _loop
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00002118 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\xuegeben\capture.py", line 44 in _run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
-
-Thread 0x00000b04 (most recent call first):
-  <no Python frame>
-
-Thread 0x0000220c (most recent call first):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 834 in create_window
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\__init__.py", line 303 in start
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 91 in main
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 104 in <module>
+  File "D:\a\xuege-ben\xuege-ben\main.py", line 92 in main
+  File "D:\a\xuege-ben\xuege-ben\main.py", line 105 in <module>
