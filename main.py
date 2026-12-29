@@ -117,6 +117,7 @@ def gui_selftest(api, out_dir):
         try:
             api._win.evaluate_js(f"go('{p}')"); time.sleep(1.5)
             ok = api._win.evaluate_js("document.querySelector('#main').innerText.length")
+            api._win.evaluate_js("document.querySelectorAll('#lyr, .lines').forEach(e => e.style.filter='blur(16px)')"); time.sleep(0.3)
             res[p] = ok
             try:
                 from PIL import ImageGrab
