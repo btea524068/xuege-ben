@@ -7,12 +7,12 @@
  "import_asr": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.19
+  "sec": 0.15
  },
  "import_shazam": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.47
+  "sec": 0.43
  },
  "import_audio": {
   "ok": true,
@@ -28,7 +28,7 @@
     100,
     "酷狗",
     "word",
-    3.31
+    3.57
    ],
    [
     "海闊天空",
@@ -36,7 +36,7 @@
     100,
     "網易雲",
     "word",
-    1.64
+    1.84
    ],
    [
     "Shape of You",
@@ -44,15 +44,15 @@
     100,
     "網易雲",
     "word",
-    1.73
+    1.94
    ]
   ],
-  "sec": 6.67
+  "sec": 7.35
  },
  "library": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.25
+  "sec": 0.2
  },
  "media_read": {
   "ok": true,
@@ -64,7 +64,7 @@
      "晴天",
      "周杰倫",
      true,
-     1.0,
+     1.6,
      269.0,
      true
     ],
@@ -81,7 +81,7 @@
    "chrome_3s_later": [
     [
      "晴天",
-     4.0
+     4.6
     ],
     [
      "晴天",
@@ -89,7 +89,7 @@
     ]
    ]
   },
-  "sec": 15.08
+  "sec": 15.03
  },
  "capture": {
   "ok": true,
