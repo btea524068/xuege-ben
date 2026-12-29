@@ -11,6 +11,9 @@ DATA = os.path.join(os.environ.get('LOCALAPPDATA', BASE), APP)
 os.makedirs(DATA, exist_ok=True)
 if sys.stdout is None or sys.stderr is None:   # 沒有主控台視窗時，把輸出導到記錄檔
     _lf = open(os.path.join(DATA, 'console.txt'), 'w', encoding='utf-8', buffering=1); sys.stdout = sys.stdout or _lf; sys.stderr = sys.stderr or _lf
+for _s in (sys.stdout, sys.stderr):   # 中文 Windows 主控台預設不是 UTF-8，印中文會出錯讓程式當掉
+    try: _s.reconfigure(encoding='utf-8', errors='replace')
+    except Exception: pass
 logging.basicConfig(filename=os.path.join(DATA, 'log.txt'), level=logging.INFO, format='%(asctime)s %(name)s %(message)s', encoding='utf-8')
 CFG_PATH = os.path.join(DATA, 'settings.json')
 DEFAULT = {'asr': 'auto', 'use_media': True, 'trad': True, 'autosave': True, 'overlay': False, 'font': 48, 'overlay_opacity': 0.62}
@@ -102,4 +105,14 @@ def main():
     api.eng.stop()
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except Exception:
+        import traceback
+        logging.error('程式錯誤\n' + traceback.format_exc())
+        if '--selftest' not in sys.argv:
+            try:
+                ctypes.windll.user32.MessageBoxW(0, '今天練歌了沒 發生錯誤，詳細記錄在：\n' + os.path.join(DATA, 'log.txt'), '今天練歌了沒', 0x10)
+            except Exception:
+                pass
+        sys.exit(1)
