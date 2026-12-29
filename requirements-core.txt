@@ -1,0 +1,6 @@
+requests
+rapidfuzz
+opencc-python-reimplemented
+shazamio
+av
+numpy

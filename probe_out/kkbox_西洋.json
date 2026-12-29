@@ -1,0 +1,1164 @@
+{
+ "code": "0",
+ "message": "",
+ "data": {
+  "date": "2026-12-28",
+  "charts": {
+   "song": [
+    {
+     "rankings": {
+      "this_period": 1,
+      "last_period": 2
+     },
+     "type": "song",
+     "song_id": "5-TAALVui4L5rvIV_C",
+     "is_auth": true,
+     "song_name": "The End Of The World - From “Avengers: Doomsday”",
+     "artist_name": "SIENNA SPIRO",
+     "artist_roles": "SIENNA SPIRO",
+     "album_name": "The End Of The World - From “Avengers: Doomsday”",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/302010855,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/302010855,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5-TAALVui4L5rvIV_C",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/5YXOnDMhDF8koBNYik",
+     "album_url": "https://www.kkbox.com/tw/tc/album/P_-Blaa-KjgS72rUho",
+     "is_artist_va": false,
+     "release_date": 1796313600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 2,
+      "last_period": 3
+     },
+     "type": "song",
+     "song_id": "CtWtITPVUSEGY_WMMt",
+     "is_auth": true,
+     "song_name": "Love is Blind (Feat. Jung Kook of BTS)",
+     "artist_name": "CODE KUNST",
+     "artist_roles": "CODE KUNST, Jung Kook",
+     "album_name": "Prankstar",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/302183046,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/302183046,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/CtWtITPVUSEGY_WMMt",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KkkDjhlinYMj9ZpJ07",
+     "album_url": "https://www.kkbox.com/tw/tc/album/SrDvK_2Qz6vWkvPsGw",
+     "is_artist_va": false,
+     "release_date": 1796227200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 3,
+      "last_period": 4
+     },
+     "type": "song",
+     "song_id": "HZ5thAdSEYKflhLn90",
+     "is_auth": true,
+     "song_name": "SWIM",
+     "artist_name": "BTS防彈少年團",
+     "artist_roles": "BTS防彈少年團",
+     "album_name": "ARIRANG",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/291366347,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/291366347,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/HZ5thAdSEYKflhLn90",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/PaE4NNTCBoelD0bYjc",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8ryOwwU7LZoqP67a7g",
+     "is_artist_va": false,
+     "release_date": 1773936000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 4,
+      "last_period": 1
+     },
+     "type": "song",
+     "song_id": "Gn-uxRzGJNIVLFDmPF",
+     "is_auth": true,
+     "song_name": "APT.",
+     "artist_name": "ROSÉ & Bruno Mars ROSÉ & Bruno Mars",
+     "artist_roles": "ROSÉ & Bruno Mars",
+     "album_name": "APT.",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/275491182,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/275491182,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Gn-uxRzGJNIVLFDmPF",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OmayglyN3wEMAJgGQs",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Om3qWDk4P4HnBERdOe",
+     "is_artist_va": false,
+     "release_date": 1729180800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 5,
+      "last_period": 5
+     },
+     "type": "song",
+     "song_id": "HXW6FeXIaXJ8YZgfUH",
+     "is_auth": true,
+     "song_name": "Dynamite",
+     "artist_name": "BTS防彈少年團",
+     "artist_roles": "BTS",
+     "album_name": "BE",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/145366435,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/145366435,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/HXW6FeXIaXJ8YZgfUH",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/PaE4NNTCBoelD0bYjc",
+     "album_url": "https://www.kkbox.com/tw/tc/album/GsFz-95zG1L3H1Rlr9",
+     "is_artist_va": false,
+     "release_date": 1605801600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 6,
+      "last_period": 7
+     },
+     "type": "song",
+     "song_id": "-mO1h-0jyaWqULP-YR",
+     "is_auth": true,
+     "song_name": "Butter",
+     "artist_name": "BTS防彈少年團",
+     "artist_roles": "BTS",
+     "album_name": "Butter (Hotter, Sweeter, Cooler)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/147020654,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/147020654,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/-mO1h-0jyaWqULP-YR",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/PaE4NNTCBoelD0bYjc",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4pJ8GNt83PHEZoN8D4",
+     "is_artist_va": false,
+     "release_date": 1622736000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 7,
+      "last_period": 9
+     },
+     "type": "song",
+     "song_id": "LY58cZJ0B5NipuN9xy",
+     "is_auth": true,
+     "song_name": "Hong Kong (feat. 王菲季候風)",
+     "artist_name": "The Weeknd (威肯)",
+     "artist_roles": "The Weeknd (威肯)",
+     "album_name": "Hong Kong (feat. 王菲季候風)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/300832471,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/300832471,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/LY58cZJ0B5NipuN9xy",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/1Yc6GaJNwJe8EJNtd1",
+     "album_url": "https://www.kkbox.com/tw/tc/album/HY3JBEiwU1EtWuMUGO",
+     "is_artist_va": false,
+     "release_date": 1793376000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 8,
+      "last_period": 15
+     },
+     "type": "song",
+     "song_id": "DafNj3MJK9m6GIsFnu",
+     "is_auth": true,
+     "song_name": "crushed",
+     "artist_name": "Freya Skye",
+     "artist_roles": "Freya Skye",
+     "album_name": "crushed",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/301955491,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/301955491,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/DafNj3MJK9m6GIsFnu",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/-rMo9xzjktQaV7Pbpf",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Kk8hi9QALfA_M23xPh",
+     "is_artist_va": false,
+     "release_date": 1796140800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 9,
+      "last_period": 8
+     },
+     "type": "song",
+     "song_id": "L_MEhkmZ_NyBrNGVtx",
+     "is_auth": true,
+     "song_name": "Love Story",
+     "artist_name": "Taylor Swift (泰勒絲)",
+     "artist_roles": "Taylor Swift",
+     "album_name": "Fearless - International Version",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/124243,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/124243,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/L_MEhkmZ_NyBrNGVtx",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KqGSBUJYQwYgkNtSSR",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4sHgCbsyxHs9B3juvj",
+     "is_artist_va": false,
+     "release_date": 1257868800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 10,
+      "last_period": 12
+     },
+     "type": "song",
+     "song_id": "0lD8K1_ns1XUf_O54h",
+     "is_auth": true,
+     "song_name": "Christmas Came Early",
+     "artist_name": "LISA",
+     "artist_roles": "LISA",
+     "album_name": "Christmas Came Early",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/302290388,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/302290388,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/0lD8K1_ns1XUf_O54h",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Gpl8JrPUBUDsgHoMyq",
+     "album_url": "https://www.kkbox.com/tw/tc/album/PZ3acaJY_n53XC21C7",
+     "is_artist_va": false,
+     "release_date": 1796227200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 11,
+      "last_period": 18
+     },
+     "type": "song",
+     "song_id": "KqVUob3R3UapHm-AY8",
+     "is_auth": true,
+     "song_name": "Enough",
+     "artist_name": "周深",
+     "artist_roles": "周深",
+     "album_name": "SHEN",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/303026281,0v4/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/303026281,0v4/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/KqVUob3R3UapHm-AY8",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OslwywUzyafhDSgZ6u",
+     "album_url": "https://www.kkbox.com/tw/tc/album/WsUHWHejjmG2AB9ptG",
+     "is_artist_va": false,
+     "release_date": 1797868800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 12,
+      "last_period": 13
+     },
+     "type": "song",
+     "song_id": "5aMnRTfjyKyO4roALJ",
+     "is_auth": true,
+     "song_name": "ADDICTED",
+     "artist_name": "JISOO",
+     "artist_roles": "JISOO",
+     "album_name": "ADDICTED",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/300570104,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/300570104,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5aMnRTfjyKyO4roALJ",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KmwUrMGvD7TqUivuf_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Ok686xgaH9M2v3Xj3k",
+     "is_artist_va": false,
+     "release_date": 1793203200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 13,
+      "last_period": 6
+     },
+     "type": "song",
+     "song_id": "WsNYGRs2ZsiE_0gLmU",
+     "is_auth": true,
+     "song_name": "Zoo",
+     "artist_name": "Disney, Shakira, Michael Giacchino",
+     "artist_roles": "Disney, Shakira (夏奇拉)",
+     "album_name": "Zootopia 2 (動物方城市2電影原聲帶) - Original Motion Picture Soundtrack",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/286646702,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/286646702,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/WsNYGRs2ZsiE_0gLmU",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/WnXAB75STvH994k8S8",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OtI_OCcREqbM95mPjM",
+     "is_artist_va": false,
+     "release_date": 1763654400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 14,
+      "last_period": 19
+     },
+     "type": "song",
+     "song_id": "GsIAexEUZ-QUYf1Wxx",
+     "is_auth": true,
+     "song_name": "Less than a Lover",
+     "artist_name": "JENNIE",
+     "artist_roles": "JENNIE",
+     "album_name": "Less than a Lover",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/296314901,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/296314901,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GsIAexEUZ-QUYf1Wxx",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OrdH1K6WblPkZLIMSR",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8qs2kKrFOgKcvQ63t7",
+     "is_artist_va": false,
+     "release_date": 1784822400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 15,
+      "last_period": 29
+     },
+     "type": "song",
+     "song_id": "D-heQARWldMiksCB0a",
+     "is_auth": true,
+     "song_name": "STRANGER THAN HEAVEN",
+     "artist_name": "Snoop Dogg, Tori Kelly, Satoshi Fujihara, Ado",
+     "artist_roles": "Snoop Dogg, Tori Kelly, Satoshi Fujihara, Ado",
+     "album_name": "STRANGER THAN HEAVEN",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/302473201,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/302473201,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/D-heQARWldMiksCB0a",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8lEw8EPuEe4fTnRVHY",
+     "album_url": "https://www.kkbox.com/tw/tc/album/9_j5AbxtrjpYbIGnYa",
+     "is_artist_va": false,
+     "release_date": 1797436800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 16,
+      "last_period": 25
+     },
+     "type": "song",
+     "song_id": "Cl0A1Y84FKtg0Iz2k6",
+     "is_auth": true,
+     "song_name": "Training Season",
+     "artist_name": "Dua Lipa",
+     "artist_roles": "Dua Lipa",
+     "album_name": "Training Season",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/266883828,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/266883828,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Cl0A1Y84FKtg0Iz2k6",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/9ZV-kPi6Jj_jJDIkeU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/_ZDGdj1VKVWPs96FQi",
+     "is_artist_va": false,
+     "release_date": 1707926400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 17,
+      "last_period": 11
+     },
+     "type": "song",
+     "song_id": "Gt0DxJP--2a5-4a5C4",
+     "is_auth": true,
+     "song_name": "Shape of You",
+     "artist_name": "Ed Sheeran (紅髮艾德)",
+     "artist_roles": "Ed Sheeran",
+     "album_name": "Shape of You",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/21672225,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/21672225,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Gt0DxJP--2a5-4a5C4",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZA5o1V1w4lbj0Rq2k",
+     "album_url": "https://www.kkbox.com/tw/tc/album/-s0uJEVVs6muskADVQ",
+     "is_artist_va": false,
+     "release_date": 1483632000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 18,
+      "last_period": 16
+     },
+     "type": "song",
+     "song_id": "LaW2XovZzEPTjm7P-A",
+     "is_auth": true,
+     "song_name": "Something Just Like This",
+     "artist_name": "The Chainsmokers & Coldplay",
+     "artist_roles": "The Chainsmokers (老菸槍雙人組), Coldplay (酷玩樂團)",
+     "album_name": "Something Just Like This",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/23004839,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/23004839,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/LaW2XovZzEPTjm7P-A",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/9Zx6dBi6Jj_jJ56hf2",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OrSa2e5OLG7iMpC871",
+     "is_artist_va": false,
+     "release_date": 1487692800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 19,
+      "last_period": 17
+     },
+     "type": "song",
+     "song_id": "4pjzH4CxiO7N7pHk8y",
+     "is_auth": true,
+     "song_name": "Way Back Home (feat. Conor Maynard) - Sam Feldt Edit",
+     "artist_name": "SHAUN",
+     "artist_roles": "SHAUN, Conor Maynard",
+     "album_name": "Way Back Home (feat. Conor Maynard) - Sam Feldt Edit",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/44459672,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/44459672,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4pjzH4CxiO7N7pHk8y",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/5-iiiWV88AiCLI1d7A",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gl_3XhUws-18CcVHMr",
+     "is_artist_va": false,
+     "release_date": 1545321600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 20,
+      "last_period": 23
+     },
+     "type": "song",
+     "song_id": "CkiF_xs6nNz6_O6o3h",
+     "is_auth": true,
+     "song_name": "Faded",
+     "artist_name": "Alan Walker (艾倫沃克)",
+     "artist_roles": "Alan Walker",
+     "album_name": "Faded",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/22034616,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/22034616,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/CkiF_xs6nNz6_O6o3h",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OqMr1R22THuFrUSWAy",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4s9d3KsixHs9DFQjcz",
+     "is_artist_va": false,
+     "release_date": 1449158400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 21,
+      "last_period": 14
+     },
+     "type": "song",
+     "song_id": "9a-GKKZN1jmuKSwdsz",
+     "is_auth": true,
+     "song_name": "STAY",
+     "artist_name": "The Kid LAROI, Justin Bieber",
+     "artist_roles": "The Kid LAROI, Justin Bieber (小賈斯汀)",
+     "album_name": "STAY",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/126432819,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/126432819,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/9a-GKKZN1jmuKSwdsz",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/StkwWp8BxUXeR-xGFa",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Klow-z55BqJm_I-KcH",
+     "is_artist_va": false,
+     "release_date": 1625760000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 22,
+      "last_period": 21
+     },
+     "type": "song",
+     "song_id": "PYoHHe6CNHxJuAgX4k",
+     "is_auth": true,
+     "song_name": "like JENNIE",
+     "artist_name": "JENNIE",
+     "artist_roles": "JENNIE",
+     "album_name": "Ruby",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/279094116,3v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/279094116,3v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/PYoHHe6CNHxJuAgX4k",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OrdH1K6WblPkZLIMSR",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4sKUY4oyxHs9DsNcO1",
+     "is_artist_va": false,
+     "release_date": 1741276800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 23,
+      "last_period": 20
+     },
+     "type": "song",
+     "song_id": "OrGbXAAVf78HXcesZa",
+     "is_auth": true,
+     "song_name": "toxic till the end",
+     "artist_name": "ROSÉ",
+     "artist_roles": "ROSÉ",
+     "album_name": "rosie",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/277006918,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/277006918,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/OrGbXAAVf78HXcesZa",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/-s1YWgkXlhBTxVtBgS",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4tsYVBeFtitQ80EHh8",
+     "is_artist_va": false,
+     "release_date": 1733414400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 24,
+      "last_period": 36
+     },
+     "type": "song",
+     "song_id": "CtCzxTO1USEGaIpr1C",
+     "is_auth": true,
+     "song_name": "NORMAL",
+     "artist_name": "BTS防彈少年團",
+     "artist_roles": "BTS防彈少年團",
+     "album_name": "ARIRANG",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/291366347,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/291366347,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/CtCzxTO1USEGaIpr1C",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/PaE4NNTCBoelD0bYjc",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8ryOwwU7LZoqP67a7g",
+     "is_artist_va": false,
+     "release_date": 1773936000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 25,
+      "last_period": 33
+     },
+     "type": "song",
+     "song_id": "Sr0tKWMefJsJh6MESN",
+     "is_auth": true,
+     "song_name": "Seven (feat. Latto) - Explicit Ver.",
+     "artist_name": "Jung Kook, Latto",
+     "artist_roles": "Jung Kook, Latto",
+     "album_name": "Seven (feat. Latto)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/257757203,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/257757203,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Sr0tKWMefJsJh6MESN",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Op7bRURiE_QnG7S0HI",
+     "album_url": "https://www.kkbox.com/tw/tc/album/H-xXmN6pibEcUncaxW",
+     "is_artist_va": false,
+     "release_date": 1689264000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 26,
+      "last_period": 34
+     },
+     "type": "song",
+     "song_id": "5Z2FoyPxsZjztw4Agl",
+     "is_auth": true,
+     "song_name": "Die With A Smile",
+     "artist_name": "Lady Gaga, Bruno Mars",
+     "artist_roles": "Lady Gaga, Bruno Mars (火星人布魯諾)",
+     "album_name": "Die With A Smile",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/273429241,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/273429241,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5Z2FoyPxsZjztw4Agl",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/HXUKZSLP8cmeHhMmGJ",
+     "album_url": "https://www.kkbox.com/tw/tc/album/SqnnolylKtRJQrpg45",
+     "is_artist_va": false,
+     "release_date": 1723737600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 27,
+      "last_period": 35
+     },
+     "type": "song",
+     "song_id": "0syg5mYyDz1b9whssV",
+     "is_auth": true,
+     "song_name": "Like Animals",
+     "artist_name": "BTS防彈少年團",
+     "artist_roles": "BTS防彈少年團",
+     "album_name": "ARIRANG",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/291366347,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/291366347,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/0syg5mYyDz1b9whssV",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/PaE4NNTCBoelD0bYjc",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8ryOwwU7LZoqP67a7g",
+     "is_artist_va": false,
+     "release_date": 1773936000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 28,
+      "last_period": 31
+     },
+     "type": "song",
+     "song_id": "DY5oU36rri5YTU9928",
+     "is_auth": true,
+     "song_name": "Always Remember Us This Way",
+     "artist_name": "Lady Gaga, Bradley Cooper",
+     "artist_roles": "Lady Gaga",
+     "album_name": "A Star Is Born Soundtrack (一個巨星的誕生電影原聲帶)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/40437627,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/40437627,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/DY5oU36rri5YTU9928",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/5Yi5EuMRDF8krpxBsh",
+     "album_url": "https://www.kkbox.com/tw/tc/album/WpQKviNreutVEVPQqg",
+     "is_artist_va": false,
+     "release_date": 1538668800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 29,
+      "last_period": 37
+     },
+     "type": "song",
+     "song_id": "5_Pivk6jMf04isiJFk",
+     "is_auth": true,
+     "song_name": "Closer",
+     "artist_name": "The Chainsmokers (老菸槍雙人組)",
+     "artist_roles": "The Chainsmokers, Halsey",
+     "album_name": "Closer",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/17070733,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/17070733,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5_Pivk6jMf04isiJFk",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/-sNQRbkXlhBTwoTD_S",
+     "album_url": "https://www.kkbox.com/tw/tc/album/-kX897LhzpOHQqPEHm",
+     "is_artist_va": false,
+     "release_date": 1469721600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 30,
+      "last_period": 24
+     },
+     "type": "song",
+     "song_id": "KrsB_ZRH6Il0Dcig-C",
+     "is_auth": true,
+     "song_name": "Baby - Album Version",
+     "artist_name": "Justin Bieber (小賈斯汀)",
+     "artist_roles": "Justin Bieber, Ludacris",
+     "album_name": "My Worlds - International Version",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/144382,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/144382,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/KrsB_ZRH6Il0Dcig-C",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/1Z1xBFRLSG0cBqgcv_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OpmLegMAB1A889gnbH",
+     "is_artist_va": false,
+     "release_date": 1262275200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 31,
+      "last_period": 32
+     },
+     "type": "song",
+     "song_id": "WoRj4Btj7FdqOZlAFW",
+     "is_auth": true,
+     "song_name": "See You Again (當我們再相見) - 玩命關頭7電影原聲帶搶先聽",
+     "artist_name": "Wiz Khalifa (威茲哈利法)",
+     "artist_roles": "Wiz Khalifa (威茲哈利法), Charlie Puth (CP查理)",
+     "album_name": "Furious 7: Original Motion Picture Soundtrack (玩命關頭7 電影原聲帶)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/5902157,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/5902157,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/WoRj4Btj7FdqOZlAFW",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/GpO3qfPEBUDsiCkkCq",
+     "album_url": "https://www.kkbox.com/tw/tc/album/KraN8bykQPhDCutc-O",
+     "is_artist_va": false,
+     "release_date": 1425916800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 32,
+      "last_period": 30
+     },
+     "type": "song",
+     "song_id": "Pa7QjkzaWKr82xnRa9",
+     "is_auth": true,
+     "song_name": "We Don't Talk Anymore (不再甜蜜)",
+     "artist_name": "Charlie Puth (CP查理)",
+     "artist_roles": "Charlie Puth (CP查理), Selena Gomez (席琳娜)",
+     "album_name": "Nine Track Mind (天馬行空)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/13095694,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/13095694,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Pa7QjkzaWKr82xnRa9",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/DYxi_1LLTDw-BQL1Xs",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8sIjkN6TI8uipTIcVa",
+     "is_artist_va": false,
+     "release_date": 1453996800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 33,
+      "last_period": 22
+     },
+     "type": "song",
+     "song_id": "L__rU7mZ_NyBofLPrG",
+     "is_auth": true,
+     "song_name": "Beauty And A Beat - Album Version",
+     "artist_name": "Justin Bieber (小賈斯汀)",
+     "artist_roles": "Justin Bieber, Nicki Minaj",
+     "album_name": "Believe",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/392277,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/392277,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/L__rU7mZ_NyBofLPrG",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/1Z1xBFRLSG0cBqgcv_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OlatXMxJCCud9wAPj1",
+     "is_artist_va": false,
+     "release_date": 1325347200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 34,
+      "last_period": 58
+     },
+     "type": "song",
+     "song_id": "Cpvp0XCvXVWGuDlzwr",
+     "is_auth": true,
+     "song_name": "BABY (Feat.CHANELLE MOON)",
+     "artist_name": "東海 (DONGHAE)",
+     "artist_roles": "東海 (DONGHAE), Chanelle Moon",
+     "album_name": "A:LIVE",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/298054549,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/298054549,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Cpvp0XCvXVWGuDlzwr",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OrEWvz6WblPkaPH4cT",
+     "album_url": "https://www.kkbox.com/tw/tc/album/-nd2HCAYNWEdaOARiH",
+     "is_artist_va": false,
+     "release_date": 1788364800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 35,
+      "last_period": 47
+     },
+     "type": "song",
+     "song_id": "DZt9MOlKM7Eso_iTmH",
+     "is_auth": true,
+     "song_name": "Mono (feat. skaiwater)",
+     "artist_name": "i-dle",
+     "artist_roles": "i-dle, Skaiwater",
+     "album_name": "Mono (feat. skaiwater)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/289094287,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/289094287,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/DZt9MOlKM7Eso_iTmH",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/DXQVoCQF1asjEu9yaW",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4q-zjTzlwYJTSsDQtg",
+     "is_artist_va": false,
+     "release_date": 1769443200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 36,
+      "last_period": 52
+     },
+     "type": "song",
+     "song_id": "Or-vhRUVf78HWGHgkN",
+     "is_auth": true,
+     "song_name": "Just Give Me A Reason",
+     "artist_name": "P!NK (紅粉佳人)",
+     "artist_roles": "P!NK (紅粉佳人)",
+     "album_name": "The Truth About Love (Fan Edition) (有愛有真相 歌迷獨佔版)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/652430,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/652430,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Or-vhRUVf78HWGHgkN",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/4oUO3ZodDH7zCdL1dI",
+     "album_url": "https://www.kkbox.com/tw/tc/album/_ZdsGC2lKVWPtF_bWZ",
+     "is_artist_va": false,
+     "release_date": 1357228800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 37,
+      "last_period": 28
+     },
+     "type": "song",
+     "song_id": "8rsWcqYU59bDS2knsl",
+     "is_auth": true,
+     "song_name": "Love Yourself (愛你自己)",
+     "artist_name": "Justin Bieber (小賈斯汀)",
+     "artist_roles": "Justin Bieber",
+     "album_name": "Purpose (我的決心) - Deluxe",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/10788262,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/10788262,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8rsWcqYU59bDS2knsl",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/1Z1xBFRLSG0cBqgcv_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Stp6OhOOyDQXwjFVtX",
+     "is_artist_va": false,
+     "release_date": 1447344000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 38,
+      "last_period": 38
+     },
+     "type": "song",
+     "song_id": "KtA2xxF1IXgP0a--pU",
+     "is_auth": true,
+     "song_name": "Payphone",
+     "artist_name": "Maroon 5 (魔力紅)",
+     "artist_roles": "Maroon 5, Wiz Khalifa",
+     "album_name": "Overexposed - Deluxe",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/349287,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/349287,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/KtA2xxF1IXgP0a--pU",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/GqcMIJigyaDAnAypxQ",
+     "album_url": "https://www.kkbox.com/tw/tc/album/GonWvutNzZWl9MKBmf",
+     "is_artist_va": false,
+     "release_date": 1325347200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 39,
+      "last_period": 55
+     },
+     "type": "song",
+     "song_id": "1-IkO5Z3WDhics7k2R",
+     "is_auth": true,
+     "song_name": "Permission to Dance",
+     "artist_name": "BTS防彈少年團",
+     "artist_roles": "BTS",
+     "album_name": "Permission to Dance",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/147020619,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/147020619,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/1-IkO5Z3WDhics7k2R",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/PaE4NNTCBoelD0bYjc",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4tvBQAYFtitQ8FUIro",
+     "is_artist_va": false,
+     "release_date": 1626969600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 40,
+      "last_period": 10
+     },
+     "type": "song",
+     "song_id": "GmK76PRz7q4F5comk9",
+     "is_auth": true,
+     "song_name": "All I Want for Christmas Is You",
+     "artist_name": "Mariah Carey (瑪麗亞凱莉)",
+     "artist_roles": "Mariah Carey",
+     "album_name": "Merry Christmas - Deluxe Anniversary Edition",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/64827530,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/64827530,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GmK76PRz7q4F5comk9",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/DZz5mgBozZZ2TvzYnW",
+     "album_url": "https://www.kkbox.com/tw/tc/album/5YfZVep3sLpPwYFXSI",
+     "is_artist_va": false,
+     "release_date": 1572537600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 41,
+      "last_period": 42
+     },
+     "type": "song",
+     "song_id": "H_6-qW_Y6JmyyO8Jrx",
+     "is_auth": true,
+     "song_name": "Cruel Summer",
+     "artist_name": "Taylor Swift (泰勒絲)",
+     "artist_roles": "Taylor Swift",
+     "album_name": "Lover",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/60919066,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/60919066,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/H_6-qW_Y6JmyyO8Jrx",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KqGSBUJYQwYgkNtSSR",
+     "album_url": "https://www.kkbox.com/tw/tc/album/P-8GgflTmaj9oZKu9i",
+     "is_artist_va": false,
+     "release_date": 1566489600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 42,
+      "last_period": 41
+     },
+     "type": "song",
+     "song_id": "5_XJ4Z4zMf04jQlLvc",
+     "is_auth": true,
+     "song_name": "Love Me Like You Do - From \"Fifty Shades Of Grey\"",
+     "artist_name": "Various Artists",
+     "artist_roles": "Ellie Goulding (艾麗高登)",
+     "album_name": "Fifty Shades Of Grey (格雷的五十道陰影電影原聲帶) - Original Motion Picture Soundtrack",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/5766509,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/5766509,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5_XJ4Z4zMf04jQlLvc",
+     "artist_url": "#",
+     "album_url": "https://www.kkbox.com/tw/tc/album/LZY2Rbgu2Z7b3plb01",
+     "is_artist_va": true,
+     "release_date": 1423497600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 43,
+      "last_period": 53
+     },
+     "type": "song",
+     "song_id": "9YkFxHR-tUrZ2vYRDj",
+     "is_auth": true,
+     "song_name": "FALLEN ANGEL",
+     "artist_name": "JENNIE",
+     "artist_roles": "JENNIE",
+     "album_name": "Fallen Angel - Digital EP",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/297976906,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/297976906,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/9YkFxHR-tUrZ2vYRDj",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OrdH1K6WblPkZLIMSR",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OoggGWeIhoFhFZ2tkB",
+     "is_artist_va": false,
+     "release_date": 1787846400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 44,
+      "last_period": 45
+     },
+     "type": "song",
+     "song_id": "Wr7UsUwXHVANJMndSV",
+     "is_auth": true,
+     "song_name": "Perfect",
+     "artist_name": "Ed Sheeran (紅髮艾德)",
+     "artist_roles": "Ed Sheeran",
+     "album_name": "÷ (Divide) - Deluxe",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/23164614,4v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/23164614,4v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Wr7UsUwXHVANJMndSV",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZA5o1V1w4lbj0Rq2k",
+     "album_url": "https://www.kkbox.com/tw/tc/album/CqPXRnABmpvC8fIhv8",
+     "is_artist_va": false,
+     "release_date": 1488470400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 45,
+      "last_period": 48
+     },
+     "type": "song",
+     "song_id": "HYZt6HCozKb7cN7yRS",
+     "is_auth": true,
+     "song_name": "Stars Align",
+     "artist_name": "R3HAB, Jolin Tsai",
+     "artist_roles": "R3HAB, JOLIN蔡依林",
+     "album_name": "Stars Align",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/109993730,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/109993730,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/HYZt6HCozKb7cN7yRS",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/0tLV8Me691sO9-lfj_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/KsVUVJM-dkIB-pEscs",
+     "is_artist_va": false,
+     "release_date": 1616256000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 46,
+      "last_period": 40
+     },
+     "type": "song",
+     "song_id": "GofRBPUAV7_OfxpyZG",
+     "is_auth": true,
+     "song_name": "Someone You Loved",
+     "artist_name": "Lewis Capaldi",
+     "artist_roles": "Lewis Capaldi",
+     "album_name": "Divinely Uninspired To A Hellish Extent",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/54787950,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/54787950,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GofRBPUAV7_OfxpyZG",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/0mxJRhdjA1bT6DvAnG",
+     "album_url": "https://www.kkbox.com/tw/tc/album/LYSHQLiSCNxEtjU0b7",
+     "is_artist_va": false,
+     "release_date": 1558022400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 47,
+      "last_period": 50
+     },
+     "type": "song",
+     "song_id": "Km5nMaSIR1boPUX8tQ",
+     "is_auth": true,
+     "song_name": "BIRDS OF A FEATHER",
+     "artist_name": "Billie Eilish (怪奇比莉)",
+     "artist_roles": "Billie Eilish",
+     "album_name": "HIT ME HARD AND SOFT",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/269993433,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/269993433,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Km5nMaSIR1boPUX8tQ",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Cna8zji5Ft4y70Elft",
+     "album_url": "https://www.kkbox.com/tw/tc/album/9YOGmawHpTG8L7vr_X",
+     "is_artist_va": false,
+     "release_date": 1715875200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 48,
+      "last_period": 39
+     },
+     "type": "song",
+     "song_id": "OmoVOUK9TsIBdvJKZa",
+     "is_auth": true,
+     "song_name": "number one girl",
+     "artist_name": "ROSÉ",
+     "artist_roles": "ROSÉ",
+     "album_name": "number one girl",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/276616784,4v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/276616784,4v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/OmoVOUK9TsIBdvJKZa",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/-s1YWgkXlhBTxVtBgS",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gs5PRr_zG1L3HpfegP",
+     "is_artist_va": false,
+     "release_date": 1732204800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 49,
+      "last_period": 83
+     },
+     "type": "song",
+     "song_id": "8p8czCOL2c2ek3LT8i",
+     "is_auth": true,
+     "song_name": "Lean - PUBG MOBILE 2026 THEME SONG",
+     "artist_name": "OneRepublic (共和世代)",
+     "artist_roles": "OneRepublic (共和世代)",
+     "album_name": "Lean - PUBG MOBILE 2026 THEME SONG",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/302883201,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/302883201,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8p8czCOL2c2ek3LT8i",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/4rYRf_ak_yCH_5tWlG",
+     "album_url": "https://www.kkbox.com/tw/tc/album/KqlNSW3qOnJP6Zz5gR",
+     "is_artist_va": false,
+     "release_date": 1797523200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 50,
+      "last_period": 51
+     },
+     "type": "song",
+     "song_id": "H_oOP04Y6JmywOOFQh",
+     "is_auth": true,
+     "song_name": "a thousand years",
+     "artist_name": "Twilight Soundtrack (暮光之城電影原聲帶)",
+     "artist_roles": "Christina Perri",
+     "album_name": "THE TWILIGHT SAGA: BREAKING DAWN - PART 1 (暮光之城:破曉Ⅰ電影原聲帶) - Original Motion Picture Soundtrack",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/311772,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/311772,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/H_oOP04Y6JmywOOFQh",
+     "artist_url": "#",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OnnwOVHers6Sp8rO8c",
+     "is_artist_va": true,
+     "release_date": 1320336000,
+     "status": 0
+    }
+   ]
+  },
+  "playlist_id": {
+   "song": "GsVT5R6zqlVemTtMj7"
+  }
+ }
+}

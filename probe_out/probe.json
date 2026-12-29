@@ -1,0 +1,105 @@
+{
+ "kkbox_api_華語_100": {
+  "status": 200,
+  "len": 37102,
+  "head": "(已移除)",
+  "n": 50
+ },
+ "kkbox_api_西洋_100": {
+  "status": 200,
+  "len": 36130,
+  "head": "(已移除)",
+  "n": 50
+ },
+ "kkbox_api_日語_100": {
+  "status": 200,
+  "len": 35363,
+  "head": "(已移除)",
+  "n": 50
+ },
+ "kkbox_api_台語_100": {
+  "status": 200,
+  "len": 37251,
+  "head": "(已移除)",
+  "n": 50
+ },
+ "kkbox_api_粵語_100": {
+  "status": 200,
+  "len": 36780,
+  "head": "(已移除)",
+  "n": 50
+ },
+ "kkbox_page": {
+  "status": 200,
+  "len": 179125,
+  "head": "(已移除)"
+ },
+ "apple_rss_tw": {
+  "status": 200,
+  "len": 73330,
+  "head": "(已移除)"
+ },
+ "apple_rss_hk": {
+  "status": 200,
+  "len": 75193,
+  "head": "(已移除)"
+ },
+ "apple_rss_jp": {
+  "status": 200,
+  "len": 66257,
+  "head": "(已移除)"
+ },
+ "apple_rss_us": {
+  "status": 200,
+  "len": 64539,
+  "head": "(已移除)"
+ },
+ "lrclib_search": {
+  "status": 200,
+  "len": 199036,
+  "head": "(已移除)"
+ },
+ "netease_search": {
+  "status": 200,
+  "len": 9508,
+  "head": "(已移除)"
+ },
+ "netease_lyric": {
+  "error": "TypeError(\"string indices must be integers, not 'str'\")"
+ },
+ "qq_search": {
+  "status": 500,
+  "len": 0,
+  "head": "(已移除)"
+ },
+ "qq_lyric": {
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ "kugou_search": {
+  "status": 200,
+  "len": 234,
+  "head": "(已移除)"
+ },
+ "kugou_download": {
+  "error": "IndexError('list index out of range')"
+ },
+ "musixmatch": {
+  "ok": false,
+  "sec": 1.9,
+  "head": "(已移除)"
+ },
+ "itunes": {
+  "n": 3,
+  "first": {
+   "trackName": "晴天",
+   "artistName": "周杰倫",
+   "trackTimeMillis": 269747,
+   "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/d0/e7/20d0e7db-9c12-795a-d738-2fc3dde4ac9a/mzaf_10317517925583301645.plus.aac.p.m4a"
+  },
+  "preview_bytes": 992309,
+  "wav_sec": 30.0
+ },
+ "shazam": {
+  "error": "Traceback (most recent call last):\n  File \"D:\\a\\xuege-ben\\xuege-ben\\tools\\probe.py\", line 82, in <module>\n    (OUT / 'preview.m4a').unlink(); (OUT / 'preview.wav').unlink()\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\pathlib.py\", line 1342, in unlink\n    os.unlink(self)\nPermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'probe_out\\\\preview.m4a'\n"
+ }
+}

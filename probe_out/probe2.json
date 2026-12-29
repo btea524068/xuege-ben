@@ -1,0 +1,181 @@
+{
+ "kkbox_daily_off50": {
+  "status": 200,
+  "len": 37102,
+  "head": "(已移除)",
+  "n": 50,
+  "first": {
+   "this_period": 1,
+   "last_period": 1
+  }
+ },
+ "kkbox_weekly_100": {
+  "status": 200,
+  "len": 37460,
+  "head": "(已移除)",
+  "n": 50,
+  "first": {
+   "this_period": 1,
+   "last_period": 1
+  }
+ },
+ "kkbox_daily_page2": {
+  "status": 200,
+  "len": 37102,
+  "head": "(已移除)",
+  "n": 50,
+  "first": {
+   "this_period": 1,
+   "last_period": 1
+  }
+ },
+ "ne_cloudsearch_pc": {
+  "status": 200,
+  "len": 8435,
+  "head": "(已移除)",
+  "pick": [
+   [
+    2668397359,
+    "晴天 (原唱 周杰伦)",
+    "RyaVocal",
+    270738
+   ],
+   [
+    3440441479,
+    "晴天",
+    "Jay",
+    112373
+   ],
+   [
+    3443412579,
+    "晴天",
+    "舟子",
+    252760
+   ],
+   [
+    1945894789,
+    "晴天 (钢琴版) [原唱: 周杰伦]",
+    "纪钧瀚 (Bryan Chi)",
+    238098
+   ],
+   [
+    2653714443,
+    "晴天 (女声版))",
+    "GYBeat",
+    268750
+   ]
+  ]
+ },
+ "ne_search_pc": {
+  "status": 200,
+  "len": 403,
+  "head": "(已移除)",
+  "parse": "KeyError('result')"
+ },
+ "ne_search_get": {
+  "status": 200,
+  "len": 3766,
+  "head": "(已移除)",
+  "pick": [
+   [
+    2668397359,
+    "晴天 (原唱 周杰伦)",
+    "RyaVocal",
+    270738
+   ],
+   [
+    3440441479,
+    "晴天",
+    "Jay",
+    112373
+   ],
+   [
+    3443412579,
+    "晴天",
+    "舟子",
+    252760
+   ],
+   [
+    1945894789,
+    "晴天 (钢琴版) [原唱: 周杰伦]",
+    "纪钧瀚 (Bryan Chi)",
+    238098
+   ],
+   [
+    2653714443,
+    "晴天 (女声版))",
+    "GYBeat",
+    268750
+   ]
+  ]
+ },
+ "ne_lyric": {
+  "status": 200,
+  "len": 2953,
+  "head": "(已移除)"
+ },
+ "ne_lyric_v1": {
+  "status": 200,
+  "len": 3059,
+  "head": "(已移除)",
+  "keys": [
+   "sgc",
+   "sfy",
+   "qfy",
+   "lyricUser",
+   "lrc",
+   "klyric",
+   "tlyric",
+   "romalrc",
+   "code"
+  ],
+  "yrc_head": "(已移除)"
+ },
+ "qq_musicu": {
+  "status": 200,
+  "len": 932,
+  "head": "(已移除)",
+  "parse": "IndexError('list index out of range')"
+ },
+ "kg_song_search": {
+  "error": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'mobilecdn.kugou.com\\', port=443): Max retries exceeded with url: /api/v3/search/song?keyword=%E5%91%A8%E6%9D%B0%E5%80%AB+%E6%99%B4%E5%A4%A9&page=1&pagesize=5&format=json&showtype=1 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for \\'mobilecdn.kugou.com\\'. (_ssl.c:1010)\")))'))"
+ },
+ "kg_err": "AttributeError(\"'NoneType' object has no attribute 'json'\")",
+ "shazam": {
+  "sec": 0.3,
+  "title": "Sunny Day",
+  "subtitle": "Jay Chou",
+  "matches": [
+   {
+    "id": "208007596",
+    "offset": 53.965046875,
+    "timeskew": 5.4717064e-05,
+    "frequencyskew": 0.0
+   }
+  ],
+  "keys": [
+   "matches",
+   "location",
+   "timestamp",
+   "timezone",
+   "track",
+   "tagid"
+  ],
+  "sections": [
+   "SONG",
+   "RELATED"
+  ]
+ },
+ "shazam_10s": {
+  "sec": 0.1,
+  "title": "Sunny Day",
+  "matches": [
+   {
+    "id": "208007596",
+    "offset": 56.981832030999996,
+    "timeskew": 0.00010550022,
+    "frequencyskew": 0.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "import_core": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.0
+ },
+ "import_asr": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.12
+ },
+ "import_shazam": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.43
+ },
+ "import_audio": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.11
+ }
+}

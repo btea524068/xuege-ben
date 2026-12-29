@@ -1,0 +1,101 @@
+﻿agree,artist,artist_sim,cat,chart,conf,dur,dur_diff,found,got_artist,got_title,kind,nsrc,rank,sec,src,sz_artist,sz_conf,sz_found,sz_off_a,sz_off_b,sz_off_err,sz_ok_a,sz_ok_b,sz_same,sz_sec,sz_timeout,sz_title,sz_title_b,title,title_sim,total_sec
+4,米津玄師,1.0,日文,KKBOX daily,100,256.116,0.2,True,米津玄師,Lemon,word,4,1,7.24,網易雲,,,,,72.75028125,,False,True,,10.0,True,,Lemon,Lemon,1.0,92.7
+4,米津玄師,1.0,日文,KKBOX daily,100,151.573,0.6,True,米津玄師,IRIS OUT,word,4,2,5.83,酷狗,米津玄师,98,True,17.995957031000003,32.99791406200001,0.0,True,True,True,0.1,False,IRIS OUT,IRIS OUT,IRIS OUT,1.0,81.7
+2,米津玄師,1.0,日文,KKBOX daily,98,204.776,0.1,True,米津玄師,春が灯り - When Spring Glows,line,2,3,5.68,網易雲,米津玄师,98,True,48.993257812,,,True,False,True,0.3,True,春が灯り - When Spring Glows,,春が灯り - When Spring Glows,1.0,68.5
+5,米津玄師,1.0,日文,KKBOX daily,100,245.227,1.3,True,米津玄師,LOSER,word,4,4,6.58,網易雲,米津玄师,100,True,59.979496093,,,True,False,True,0.2,False,LOSER,,LOSER,1.0,71.4
+6,宇多田光,1.0,日文,KKBOX daily,100,258.627,0.7,True,宇多田光,First Love,word,4,5,2.78,酷狗,,,,,59.172746093,,False,True,,10.0,True,,First Love (2004 Remastering),First Love,1.0,84.3
+5,米津玄師,1.0,日文,KKBOX daily,100,180.71,0.0,True,米津玄師,死神,word,4,6,2.29,網易雲,,,,,,,False,False,,10.0,True,,,死神,1.0,103.2
+3,"米津玄師, 宇多田ヒカル",1.0,日文,KKBOX daily,98,235.947,0.1,True,米津玄師、宇多田ヒカル,JANE DOE,line,3,7,1.84,網易雲,米津玄师 & 宇多田光,81,True,136.00303125,,,True,False,True,0.1,True,JANE DOE,,JANE DOE,1.0,106.7
+0,藝聲 (YESUNG),1.0,日文,KKBOX daily,53,,,True,Yesung,Shiroi Hoshi (MELO),plain,1,8,1.66,LRCLIB,,,,,,,,,,,,,,Sakihokoru Toki o Matsu no wa,0.4,1.9
+5,米津玄師,1.0,日文,KKBOX daily,100,193.495,0.1,True,米津玄師,KICK BACK,word,4,9,2.66,酷狗,米津玄师,98,True,50.995355468,65.994625,-0.0,True,True,True,0.1,False,KICK BACK,KICK BACK,KICK BACK,1.0,96.3
+3,米津玄師,1.0,日文,KKBOX daily,98,201.28,0.0,True,米津玄師,さよーならまたいつか！- Sayonara,line,3,10,1.89,網易雲,米津玄师,98,True,38.84565625,53.843945312,-0.0,True,True,True,0.1,False,さよーならまたいつか!- Sayonara,さよーならまたいつか!- Sayonara,さよーならまたいつか！- Sayonara,1.0,97.9
+5,米津玄師,1.0,日文,KKBOX daily,100,264.545,0.0,True,米津玄師,感電,word,4,11,2.05,網易雲,,,,,,,False,False,,10.0,True,,,感電,1.0,87.1
+0,米津玄師,1.0,日文,KKBOX daily,80,,,True,米津玄師,海の幽霊,word,1,12,1.55,網易雲,,,,,,,,,,,,,,海之幽靈,0.92,1.9
+4,Aoyama Thelma (青山黛瑪),1.0,日文,KKBOX daily,98,,,True,青山黛玛、华月酱,そばにいるね（留在我身边）,line,3,13,3.54,網易雲,,,,,,,,,,,,,,そばにいるね,1.0,4.0
+5,YOASOBI,1.0,日文,KKBOX daily,100,248.444,0.0,True,YOASOBI,群青,word,4,14,1.14,酷狗,,,,,53.985453125,,False,True,,10.0,True,,群青,群青,1.0,81.8
+5,YOASOBI,1.0,日文,KKBOX daily,100,258.667,0.0,True,YOASOBI,たぶん,word,4,15,1.12,酷狗,,,,,,,False,False,,10.0,True,,,たぶん,1.0,100.2
+5,米津玄師,1.0,日文,KKBOX daily,100,237.29,0.0,True,米津玄師,ピースサイン,word,4,16,1.1,酷狗,,,,,,,False,False,,10.0,True,,,ピースサイン - Peace Sign,1.0,104.0
+6,YOASOBI,1.0,日文,KKBOX daily,100,261.013,0.0,True,YOASOBI,夜に駆ける,word,4,17,1.71,酷狗,YOASOBI,100,True,-0.827464294,,,True,False,True,0.1,True,夜に駆ける,,夜に駆ける,1.0,105.9
+5,米津玄師,1.0,日文,KKBOX daily,100,208.107,0.0,True,米津玄師,LADY,word,4,18,1.1,酷狗,米津玄师,100,True,151.0039375,166.0023125,-0.0,True,True,True,0.1,False,LADY,LADY,LADY,1.0,97.1
+3,YOASOBI,1.0,日文,KKBOX daily,100,213.234,0.0,True,YOASOBI,Idol,word,4,19,1.15,網易雲,YOASOBI,100,True,54.058003905999996,68.99121093699999,-0.07,True,True,True,0.2,False,Idol,アイドル,Idol,1.0,87.9
+3,米津玄師,1.0,日文,KKBOX daily,98,332.132,0.2,True,米津玄師、菅田将暉,灰色と青,line,4,20,2.74,網易雲,米津玄师 & 菅田将晖,98,True,77.01082031199999,,,True,False,True,0.1,True,灰色と青 ( + 菅田将暉 ),,灰色と青 ( + 菅田将暉 ),1.0,99.2
+5,米津玄師,1.0,日文,KKBOX daily,100,259.394,0.0,True,米津玄師,打上花火,word,4,21,1.1,酷狗,,,,,,,False,False,,10.0,True,,,打上花火,1.0,95.1
+4,米津玄師,1.0,日文,KKBOX daily,100,175.727,0.0,True,米津玄師,BOW AND ARROW,word,4,22,1.12,酷狗,,,,,,,False,False,,10.0,True,,,BOW AND ARROW,1.0,104.9
+4,Ayumu Imazu,1.0,日文,KKBOX daily,100,206.999,0.0,True,Ayumu Imazu,結び,word,4,23,0.96,酷狗,,,,,,,False,False,,10.0,True,,,結び,1.0,104.1
+5,米津玄師,1.0,日文,KKBOX daily,100,288.888,0.1,True,米津玄師,春雷,word,4,24,1.14,網易雲,,,,,,,False,False,,10.0,True,,,春雷,1.0,92.9
+3,米津玄師,1.0,日文,KKBOX daily,100,210.545,0.0,True,米津玄師,クランベリーとパンケーキ,word,3,25,1.08,酷狗,,,,,,,False,False,,10.0,True,,,クランベリーとパンケーキ,1.0,95.9
+5,YOASOBI,1.0,日文,KKBOX daily,100,206.0,0.5,True,YOASOBI,怪物,word,4,26,1.08,網易雲,,,,,,,False,False,,10.0,True,,,怪物,1.0,96.0
+2,米津玄師,1.0,日文,KKBOX daily,98,,,True,米津玄師,烏 - Raven,line,2,27,1.0,網易雲,,,,,,,,,,,,,,烏 - Raven,1.0,1.6
+2,米津玄師,1.0,日文,KKBOX daily,100,,,True,米津玄師,地球儀,word,2,28,1.15,網易雲,,,,,,,,,,,,,,地球儀 - Spinning Globe,1.0,1.6
+0,米津玄師,1.0,日文,KKBOX daily,63,198.051,0.1,True,米津玄師,夜鷹,line,2,29,1.15,LRCLIB,,,,,,,False,False,,10.0,True,,,夜鷹 - Yodaka,1.0,92.8
+4,米津玄師,1.0,日文,KKBOX daily,100,227.392,0.4,True,米津玄師,1991,word,4,30,2.58,酷狗,,,,,,,False,False,,10.0,True,,,1991,1.0,96.0
+3,aespa,1.0,日文,KKBOX daily,100,166.0,0.0,True,aespa,KISS N TELL,word,4,31,1.12,酷狗,,,,,,,False,False,,10.0,True,,,KISS N TELL,1.0,96.0
+5,米津玄師,1.0,日文,KKBOX daily,100,195.293,0.1,True,米津玄師,Flamingo,word,4,32,1.05,網易雲,,,,,,,False,False,,10.0,True,,,Flamingo,1.0,96.0
+4,米津玄師,1.0,日文,KKBOX daily,100,305.107,0.3,True,米津玄師,ゆめうつつ - Daydream,word,4,33,1.15,網易雲,,,,,,,False,False,,10.0,True,,,ゆめうつつ - Daydream,1.0,96.0
+3,米津玄師,1.0,日文,KKBOX daily,100,172.52,0.0,True,米津玄師,YELLOW GHOST,word,4,34,2.98,酷狗,,,,,,,False,False,,10.0,True,,,YELLOW GHOST,1.0,96.0
+5,LiSA,1.0,日文,KKBOX daily,100,238.587,0.0,True,LiSA,紅蓮華,word,4,35,1.14,酷狗,,,,,,,False,False,,10.0,True,,,紅蓮華,1.0,96.0
+4,BTS防彈少年團,1.0,日文,KKBOX daily,100,299.707,0.6,True,BTS,Let Go,word,4,36,2.88,酷狗,,,,,,,False,False,,10.0,True,,,Let Go,1.0,96.0
+5,imase,1.0,日文,KKBOX daily,100,210.948,0.0,True,imase,NIGHT DANCER,word,4,37,1.85,酷狗,,,,,,,False,False,,10.0,True,,,NIGHT DANCER,1.0,96.0
+2,藝聲 (YESUNG),1.0,日文,KKBOX daily,98,,,True,艺声,MATADAYO,line,4,38,2.01,QQ 音樂,,,,,,,,,,,,,,MATADAYO,1.0,2.4
+3,宇多田光,1.0,日文,KKBOX daily,98,216.923,0.9,True,宇多田光,Intentions,line,3,39,1.06,QQ 音樂,,,,,,,False,False,,10.0,True,,,Intentions,1.0,93.6
+6,DAOKO,1.0,日文,KKBOX daily,100,289.335,0.0,True,DAOKO,打上花火,word,4,40,0.96,酷狗,,,,,,,False,False,,10.0,True,,,打上花火,1.0,96.0
+4,Ayumu Imazu,1.0,日文,KKBOX daily,100,217.176,0.2,True,Ayumu Imazu,告白,word,4,41,1.1,酷狗,,,,,,,False,False,,10.0,True,,,告白,1.0,96.0
+0,AiNA THE END,1.0,日文,KKBOX daily,72,,,True,AiNA THE END,革命道中 - On The Way (革命途中 - On The Way),line,1,42,0.84,LRCLIB,,,,,,,,,,,,,,革命途中 - On The Way (TV動畫「膽大黨」第二季片頭曲),0.75,1.3
+5,YOASOBI,1.0,日文,KKBOX daily,100,213.24,0.0,True,YOASOBI,優しい彗星,word,4,43,1.14,網易雲,,,,,,,False,False,,10.0,True,,,優しい彗星,1.0,94.7
+0,厲旭 (RYEOWOOK),1.0,日文,KKBOX daily,78,,,True,厉旭,僕のほし／Boku no Hoshi,line,1,44,3.25,網易雲,,,,,,,,,,,,,,Boku no Hoshi,0.92,3.7
+6,tuki.,1.0,日文,KKBOX daily,98,224.56,,True,tuki.,晩餐歌,line,4,45,1.13,QQ 音樂,,,,,56.984007812,,False,True,,10.0,True,,晩餐歌 - Live,晩餐歌 - Bansanka,1.0,82.4
+5,米津玄師,1.0,日文,KKBOX daily,100,268.76,0.0,True,米津玄師,馬と鹿,word,4,46,1.12,酷狗,,,,,59.976027343,,False,True,,10.0,True,,馬と鹿,馬と鹿,1.0,86.1
+5,YOASOBI,1.0,日文,KKBOX daily,100,242.667,1.9,True,YOASOBI,あの夢をなぞって,word,4,47,1.13,網易雲,,,,,,,False,False,,10.0,True,,,あの夢をなぞって,1.0,96.0
+4,BTS防彈少年團,1.0,日文,KKBOX daily,98,290.96,0.0,True,BTS (防弹少年团),Lights,line,4,48,1.45,網易雲,防弹少年团,98,True,44.927578125,,,True,False,True,0.2,True,Lights,,Lights,1.0,97.1
+0,Ryosuke Yamada & JEONGHAN,1.0,日文,KKBOX daily,81,232.167,0.2,True,Ryosuke Yamada,Afterglow,line,1,49,1.97,LRCLIB,Ryosuke Yamada & JEONGHAN,81,True,34.997871093,,,True,False,True,0.2,True,Afterglow,,Afterglow,1.0,95.9
+5,YOASOBI,1.0,日文,KKBOX daily,100,194.164,0.1,True,YOASOBI,勇者,word,4,50,1.09,酷狗,YOASOBI,100,True,57.206050780999995,72.205882812,-0.0,True,True,True,0.1,False,勇者,勇者,勇者,1.0,97.1
+3,Official鬍子男dism,1.0,日文,KKBOX weekly,98,326.44,0.0,True,Official髭男dism,Pretender,line,3,30,1.92,網易雲,Official髭男dism,98,True,31.002074218,46.002445312000006,0.0,True,True,True,0.1,False,Pretender,Pretender,Pretender,1.0,87.5
+5,LiSA,1.0,日文,KKBOX weekly,100,274.412,0.0,True,LiSA,炎,word,4,32,1.12,網易雲,,,,,,,False,False,,10.0,True,,,炎,1.0,106.9
+4,WANDS,1.0,日文,KKBOX weekly,100,316.573,0.4,True,WANDS,世界が終るまでは···,word,4,33,1.12,網易雲,,,,,,,False,False,,0.2,False,,,世界が終るまでは… [WANDS 第5期 ver.],1.0,84.2
+5,優里,1.0,日文,KKBOX weekly,100,285.587,0.1,True,優里,ドライフラワー,word,4,35,1.15,網易雲,,,,,,,False,False,,10.0,True,,,ドライフラワー,1.0,104.8
+4,9Lana,1.0,日文,KKBOX weekly,98,190.421,0.0,True,9Lana,螺旋 - RASEN,line,3,37,0.99,網易雲,9Lana,98,True,62.997636718,,,True,False,True,0.1,True,螺旋 - RASEN,,螺旋 - RASEN - Acoustic Ver. -,1.0,105.5
+5,ONE OK ROCK,1.0,日文,KKBOX weekly,100,295.6,0.1,True,ONE OK ROCK,Wherever you are,word,4,38,1.02,酷狗,ONE OK ROCK,100,True,11.984,26.984003906,0.0,True,True,True,0.1,False,Wherever you are,Wherever you are,Wherever you are,1.0,87.2
+5,King Gnu,1.0,日文,KKBOX weekly,100,233.857,0.1,True,King Gnu,SPECIALZ,word,4,39,1.0,網易雲,King Gnu,100,True,50.994046875,,,True,False,True,0.1,True,SPECIALZ,,SPECIALZ,1.0,95.0
+5,back number,1.0,日文,KKBOX weekly,100,340.267,0.2,True,back number,クリスマスソング,word,4,40,1.1,酷狗,back number,100,True,72.98515625,87.98444531199999,-0.0,True,True,True,0.1,False,Christmas Song,Christmas Song,クリスマスソング,1.0,88.0
+5,BTS防彈少年團,1.0,日文,KKBOX weekly,100,226.48,0.6,True,BTS,Don't Leave Me,word,4,41,2.71,酷狗,,,,,,,False,False,,10.0,True,,,Don't Leave Me,1.0,106.9
+3,BTS防彈少年團,1.0,日文,KKBOX weekly,98,322.627,0.0,True,BTS (防弹少年团),Crystal Snow,line,4,42,3.68,網易雲,防弹少年团,98,True,44.970855468,,,True,False,True,0.1,True,Crystal Snow,,Crystal Snow,1.0,105.9
+0,Vaundy,1.0,日文,KKBOX weekly,63,,,True,VAUNDY,odoriko,line,2,43,1.12,LRCLIB,,,,,,,,,,,,,,odoriko,1.0,1.6
+0,生物股長,1.0,日文,KKBOX weekly,80,,,True,生物股长,青鸟,word,1,44,0.99,酷狗,,,,,,,,,,,,,,青鳥 (第10張單曲，動畫【火影忍者NARUTO 疾風傳】片頭曲),0.92,1.4
+4,藤井風,1.0,日文,KKBOX weekly,100,310.997,0.0,True,藤井風,満ちてゆく,word,4,45,1.07,酷狗,藤井风,56,True,159.99159375,174.9916875,0.0,True,True,True,0.1,False,Michi Teyu Ku (Overflowing),Michi Teyu Ku (Overflowing),満ちてゆく,1.0,84.9
+2,King Gnu,1.0,日文,KKBOX weekly,100,215.858,0.9,True,King Gnu,AIZO,word,4,46,0.91,酷狗,King Gnu,100,True,20.994986328,,,True,False,True,0.1,True,AIZO,,AIZO,1.0,93.1
+3,BTS防彈少年團,1.0,日文,KKBOX weekly,100,215.053,1.4,True,BTS (防弹少年团),血、汗、涙 (Japanese ver.),word,3,47,2.34,網易雲,防弹少年团,81,True,45.415945312000005,60.414730468,-0.0,True,True,False,0.1,False,Blood Sweat & Tears,Blood Sweat & Tears,血、汗、涙 - Japanese ver.,1.0,75.4
+5,YOASOBI,1.0,日文,KKBOX weekly,100,196.235,0.2,True,YOASOBI,祝福,word,4,48,1.76,酷狗,,,,,,,False,False,,10.0,True,,,祝福,1.0,107.0
+5,米津玄師,1.0,日文,KKBOX weekly 2026-12-15,100,281.904,0.1,True,米津玄師,orion,word,4,48,10.33,網易雲,米津玄师,100,True,58.984144531,73.984875,0.0,True,True,True,0.2,False,orion,orion,orion,1.0,106.3
+5,米津玄師,1.0,日文,KKBOX weekly 2026-12-08,100,297.213,0.6,True,米津玄師,Pale Blue,word,4,31,2.55,網易雲,米津玄师,100,True,95.84659375,110.844515625,-0.0,True,True,True,0.1,False,Pale Blue,Pale Blue,Pale Blue,1.0,86.1
+4,YOASOBI,1.0,日文,KKBOX weekly 2026-12-08,100,184.584,0.6,True,YOASOBI,KILLA,word,4,32,2.66,酷狗,,,,,,,False,False,,10.0,True,,,KILLA,1.0,104.6
+5,米津玄師,1.0,日文,KKBOX weekly 2026-12-08,100,263.16,0.0,True,米津玄師,M八七,word,4,37,2.07,酷狗,米津玄师,100,True,53.802597655999996,68.798875,-0.0,True,True,True,0.1,False,M八七,M八七,M八七,1.0,87.8
+4,米津玄師,1.0,日文,KKBOX weekly 2026-12-08,100,180.833,0.0,True,米津玄師,Plazma,word,4,44,1.22,酷狗,,,,,,,False,False,,10.0,True,,,Plazma,1.0,104.7
+3,米津玄師,1.0,日文,KKBOX weekly 2026-12-08,98,237.6,0.1,True,米津玄師,がらくた - JUNK,line,3,50,1.69,網易雲,米津玄师,81,True,1.001608215,,,True,False,True,0.2,True,がらくた - JUNK,,がらくた - JUNK,1.0,105.9
+3,BTS防彈少年團,1.0,日文,KKBOX weekly 2026-12-01,98,285.067,0.0,True,BTS (防弹少年团),FOR YOU,line,4,31,2.4,網易雲,,,,,,,False,False,,1.4,True,,,FOR YOU,1.0,96.0
+4,ヨルシカ,1.0,日文,KKBOX weekly 2026-12-01,100,238.398,0.4,True,ヨルシカ,雲を抜け風下へ私だけ,word,4,38,1.76,酷狗,,,,,,,False,False,,10.0,True,,,雲を抜け風下へ私だけ - 動畫《藥師少女的獨語》第三季片頭曲,1.0,104.2
+5,BTS防彈少年團,1.0,日文,KKBOX weekly 2026-12-01,100,243.8,0.0,True,BTS,Stay Gold,word,4,39,1.56,酷狗,,,,,,,False,False,,10.0,True,,,Stay Gold,1.0,96.0
+5,米津玄師,1.0,日文,KKBOX weekly 2026-11-24,100,203.032,0.2,True,米津玄師,パプリカ,word,4,45,2.01,網易雲,,,,,,,False,False,,10.0,True,,,パプリカ,1.0,94.9
+4,米津玄師,1.0,日文,KKBOX weekly 2026-11-24,100,235.723,0.0,True,米津玄師,カムパネルラ,word,4,47,2.03,酷狗,,,,,,,False,False,,10.0,True,,,カムパネルラ,1.0,96.0
+4,YOASOBI,1.0,日文,KKBOX weekly 2026-11-17,100,246.851,0.9,True,YOASOBI,咲き誇れ,word,4,22,2.2,酷狗,,,,,,,False,False,,10.0,True,,,咲き誇れ,1.0,96.0
+6,藤井風,1.0,日文,KKBOX weekly 2026-11-17,100,185.573,0.0,True,藤井風,死ぬのがいいわ,word,4,33,9.72,網易雲,,,,,,,False,False,,10.0,True,,,死ぬのがいいわ,1.0,96.0
+5,優里,1.0,日文,KKBOX weekly 2026-11-17,100,230.394,0.1,True,優里,ベテルギウス,word,4,35,1.64,網易雲,,,,,,,False,False,,10.0,True,,,ベテルギウス,1.0,96.0
+3,yao,1.0,日文,KKBOX weekly 2026-11-17,98,252.801,,True,YAO,ありふれた世界の果てに,line,3,36,1.99,QQ 音樂,,,,,,,False,False,,10.0,True,,,"ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",1.0,96.0
+5,藤井風,1.0,日文,KKBOX weekly 2026-11-17,99,321.112,3.1,True,藤井風,"""青春病""",word,4,48,2.04,酷狗,,,,,,,False,False,,10.0,True,,,青春病,1.0,96.0
+1,"mahiru, RINZO",1.0,日文,KKBOX weekly 2026-11-17,82,205.625,0.0,True,茉ひる、RINZO,フレグランス,word,2,49,1.91,網易雲,,,,,,,False,False,,10.0,True,,,フレグランス,1.0,96.0
+4,藤井風,1.0,日文,KKBOX weekly 2026-11-10,100,246.7,0.0,True,藤井風,花,word,4,27,1.56,酷狗,,,,,,,False,False,,10.0,True,,,花,1.0,96.0
+5,藤井風,1.0,日文,KKBOX weekly 2026-11-10,100,231.883,0.0,True,藤井風,きらり,word,4,32,2.49,網易雲,,,,,,,False,False,,10.0,True,,,きらり,1.0,96.0
+4,高瀬統也,1.0,日文,KKBOX weekly 2026-11-10,100,194.925,0.9,True,高瀬統也,どうして,word,4,33,2.99,酷狗,,,,,,,False,False,,10.0,True,,,どうして (feat. 野田愛実),1.0,96.0
+5,藤井風,1.0,日文,KKBOX weekly 2026-11-10,100,225.924,0.0,True,藤井風,まつり,word,4,37,1.49,網易雲,,,,,,,False,False,,10.0,True,,,まつり,1.0,96.0
+4,Vaundy,1.0,日文,KKBOX weekly 2026-11-10,100,224.805,0.0,True,Vaundy,怪獣の花唄,word,4,47,1.89,酷狗,,,,,,,False,False,,10.0,True,,,怪獣の花唄 - replica -,1.0,96.0
+5,YOASOBI,1.0,日文,KKBOX weekly 2026-11-10,100,220.201,1.3,True,YOASOBI,もう少しだけ,word,4,49,1.42,網易雲,,,,,,,False,False,,10.0,True,,,もう少しだけ,1.0,96.0
+3,藤井風,1.0,日文,KKBOX weekly 2026-11-03,100,277.333,0.0,True,藤井風,旅路,word,3,27,1.4,網易雲,,,,,,,False,False,,10.0,True,,,旅路 - 《虹色病歷簿》日劇主題曲,1.0,96.0
+4,藤井風,1.0,日文,KKBOX weekly 2026-11-03,100,229.335,0.0,True,藤井風,ガーデン,word,4,36,1.45,網易雲,,,,,,,False,False,,10.0,True,,,ガーデン,1.0,96.0
+6,藤井風,1.0,日文,KKBOX weekly 2026-11-03,100,320.64,0.0,True,藤井風,何なんw,word,4,40,2.1,網易雲,,,,,,,False,False,,10.0,True,,,何なんw,1.0,96.0
+5,Vaundy,1.0,日文,KKBOX weekly 2026-11-03,100,201.973,0.0,True,Vaundy,裸の勇者,word,4,49,1.54,網易雲,,,,,,,False,False,,10.0,True,,,裸の勇者,1.0,96.0
+0,ONI,0,日文,KKBOX weekly 2026-10-27,0,176.986,,False,,,,0,32,2.0,,,,,,,,False,False,,10.0,True,,,Oiran Demon,0,96.0
+5,YOASOBI,1.0,日文,KKBOX weekly 2026-10-27,100,198.0,0.0,True,YOASOBI,ハルジオン,word,4,42,1.84,網易雲,,,,,,,False,False,,10.0,True,,,ハルジオン,1.0,96.0
+5,YOASOBI,1.0,日文,KKBOX weekly 2026-10-27,100,243.613,0.0,True,YOASOBI,ハルカ,word,4,43,1.01,酷狗,,,,,,,False,False,,10.0,True,,,ハルカ,1.0,96.0
+1,藝聲 (YESUNG),1.0,日文,KKBOX weekly 2026-10-27,78,,,True,艺声,"Fire 〜灰になっても、燃え付く僕ら～／Fire ~Hai ni Nattemo, Moetsuku Bokura~",line,2,44,1.96,QQ 音樂,,,,,,,,,,,,,,"Fire ~Hai ni Nattemo, Moetsuku Bokura~",0.92,2.5
+2,松原みき,1.0,日文,KKBOX weekly 2026-10-27,98,312.293,0.3,True,松原みき,Mayonaka no Door / Stay With Me,line,2,45,2.73,LRCLIB,,,,,,,False,False,,10.0,True,,,Mayonaka no Door~stay with me,1.0,93.5
+4,RADWIMPS,1.0,日文,KKBOX weekly 2026-10-27,100,275.653,1.1,True,RADWIMPS,すずめ,word,4,46,1.62,酷狗,,,,,94.997671875,,False,True,,10.0,True,,Tears of Suzume,すずめ (feat. 十明),1.0,62.2
+0,藝聲 (YESUNG),1.0,日文,KKBOX weekly 2026-10-27,55,,,True,Yesung,Shiroi Hoshi (MELO),plain,2,47,5.16,LRCLIB,,,,,,,,,,,,,,Shiroi Hoshi (MELO),1.0,5.6
