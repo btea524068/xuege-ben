@@ -8,7 +8,8 @@ from .library import Library
 from .textnorm import key, parse_media_title, split_suffix, to_trad
 
 log = logging.getLogger('engine')
-SHAZAM_EVERY = 25        # 秒：沒換歌時多久用聲紋再對一次時間
+SHAZAM_EVERY = 20        # 秒：沒換歌時多久用聲紋再對一次時間
+SHAZAM_BACKOFF = 45      # 秒：聲紋服務沒回應時先等多久再試（實測短時間連續查會被限速約 1 分鐘）
 SILENCE = 0.004          # 小於這個音量當成沒聲音
 
 def detect_lang(text):
@@ -32,7 +33,7 @@ class Engine:
         self.on_update = on_update; self.cfg = settings
         self.cap = Loopback(); self.song = None
         self.clock = None          # (歌曲秒數, 當時 time.time()) 用來推算現在唱到哪
-        self.playing = True; self.last_sz = 0; self.media_key = None; self.sz_fail = 0
+        self.playing = True; self.last_sz = 0; self.media_key = None; self.sz_fail = 0; self.sz_wait_until = 0
         self._stop = threading.Event(); self.busy = set(); self.status = {}
 
     # ---------- 對外 ----------
@@ -89,7 +90,7 @@ class Engine:
             self.playing = lv > SILENCE
         # 聲紋：換歌後立刻做一次，之後定時再對
         need = self.song is None or self.song.state == 'unknown' or (time.time() - self.last_sz > SHAZAM_EVERY)
-        if need and lv > SILENCE and 'sz' not in self.busy and time.time() - self.last_sz > 4:
+        if need and lv > SILENCE and 'sz' not in self.busy and time.time() - self.last_sz > 4 and time.time() > self.sz_wait_until:
             self.busy.add('sz'); threading.Thread(target=self._shazam, daemon=True).start()
 
     def _new_song_from_media(self, np_):
@@ -118,7 +119,11 @@ class Engine:
                 return
             self.last_sz = time.time()
             res = recognize(pcm)
-            if not res or not res.get('title'):
+            if res is None:            # 沒回應：被限速或網路斷，先等一下
+                self.sz_wait_until = time.time() + SHAZAM_BACKOFF; self.status['shazam'] = '聲紋服務忙碌，稍後再試'
+                return
+            self.status['shazam'] = 'ok'
+            if not res.get('title'):
                 self.sz_fail += 1
                 if self.song and self.song.via == 'shazam' and self.sz_fail >= 3:
                     self.song.state = 'unknown'
@@ -199,9 +204,9 @@ class Engine:
             tries += 1
             sims = []
             for c in s.cands or []:
-                sim, shift = verify.score(segs, c.lyric, clip_start)
+                sim, shift = verify.score(segs, c.lyric, clip_start, lang=verify.LANG.get(s.lang))
                 sims.append((sim, shift, c))
-            cur_sim, cur_shift = verify.score(segs, s.lyric, clip_start - s.offset)
+            cur_sim, cur_shift = verify.score(segs, s.lyric, clip_start + s.offset, lang=verify.LANG.get(s.lang))
             s.asr_sim = round(cur_sim, 2)
             best = max(sims, key=lambda x: x[0]) if sims else None
             if best and best[2].lyric is not s.lyric and best[0] > cur_sim + 0.15 and best[0] >= 0.5:
@@ -238,7 +243,7 @@ def recognize(pcm16k):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE); w.writeframes(pcm16k.tobytes())
     try:
         async def go():
-            return await asyncio.wait_for(Shazam(language='zh-TW', endpoint_country='TW').recognize(wav), 15)
+            return await asyncio.wait_for(Shazam(language='zh-TW', endpoint_country='TW').recognize(wav), 8)
         out = asyncio.run(go())
     except Exception:
         return None
@@ -246,5 +251,5 @@ def recognize(pcm16k):
         try: os.remove(wav)
         except Exception: pass
     tr = out.get('track') or {}; m = (out.get('matches') or [{}])[0]
-    if not tr: return None
+    if not tr: return {'title': None}
     return {'title': tr.get('title'), 'artist': tr.get('subtitle'), 'offset': m.get('offset') or 0.0, 'cover': (tr.get('images') or {}).get('coverart')}

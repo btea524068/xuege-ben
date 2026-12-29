@@ -27,9 +27,9 @@ for cat in CATS:
         pcm = decode(it['previewUrl'])
         a = {'offset': float(r['sz_off_a'])}   # 用實測時 Shazam 給的秒數（試聽片段開頭在歌裡的位置）
         t = time.time(); segs = verify.transcribe(pcm, verify.LANG[cat]); asr_sec = time.time() - t
-        good, shift = verify.score(segs, lyr[r['title']], a['offset'])
+        good, shift = verify.score(segs, lyr[r['title']], a['offset'], lang=verify.LANG[cat])
         others = [x for x in titles if x != r['title']]
-        bad = max(verify.score(segs, lyr[o], None)[0] for o in random.sample(others, min(3, len(others)))) if others else 0
+        bad = max(verify.score(segs, lyr[o], None, lang=verify.LANG[cat])[0] for o in random.sample(others, min(5, len(others)))) if others else 0
         row = {'cat': cat, 'title': r['title'], 'asr_sec': round(asr_sec, 1), 'good': round(good, 3), 'bad': round(bad, 3), 'shift': None if shift is None else round(shift, 2),
                'nseg': len(segs), 'src': r['src'], 'kind': r['kind']}
         res.append(row); print(json.dumps(row, ensure_ascii=False), flush=True)
