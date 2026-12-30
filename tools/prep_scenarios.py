@@ -29,16 +29,20 @@ FMT = [lambda t, a: (f'{a} - {t}【動態歌詞Lyrics】', 'Music Channel TW'),
 tracks = []
 for i, r in enumerate(pick):
     it = r['_it']; data = requests.get(it['previewUrl'], timeout=30).content
-    (OUT / f't{i}.m4a').write_bytes(data)
-    import io, av
-    pcm = []
+    import io, av, wave
+    pcm = []; st = []
     with av.open(io.BytesIO(data)) as c:
         rs = av.AudioResampler(format='s16', layout='mono', rate=16000)
+        rs2 = av.AudioResampler(format='s16', layout='stereo', rate=44100)
         for fr in c.decode(audio=0):
             for f2 in rs.resample(fr): pcm.append(f2.to_ndarray().reshape(-1))
+            for f3 in rs2.resample(fr): st.append(f3.to_ndarray().reshape(-1))
     np.save(OUT / f't{i}.npy', np.concatenate(pcm))
+    # 測試機（Windows Server）沒有 AAC 解碼元件，Chrome 放不出 m4a，所以轉成 WAV 給 Chrome 播
+    with wave.open(str(OUT / f't{i}.wav'), 'wb') as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(44100); w.writeframes(np.concatenate(st).astype(np.int16).tobytes())
     title, ch = FMT[i % len(FMT)](r['title'], r['artist'].split(',')[0].split('(')[0].strip())
-    tracks.append({'file': f't{i}.m4a', 'npy': f't{i}.npy', 'title': title, 'artist': ch, 'expect_title': r['title'], 'expect_artist': r['artist'],
+    tracks.append({'file': f't{i}.wav', 'npy': f't{i}.npy', 'title': title, 'artist': ch, 'expect_title': r['title'], 'expect_artist': r['artist'],
                    'cat': r['cat'], 'kind': r['kind'], 'base': float(r['sz_off_a']), 'dur': float(r['dur']), 'delta': 0.0, 'role': 'song'})
 # 特別情境
 if len(tracks) >= 3:

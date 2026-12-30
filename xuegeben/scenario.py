@@ -60,6 +60,8 @@ def run(api, out_dir, scen_dir):
     def note(msg):
         log.append(f"{time.strftime('%H:%M:%S')} {msg}"); print(msg, flush=True)
     def check(name, ok, **detail):
+        n = eng.np
+        detail['media_seen'] = (n.title[:30], n.playing, round(n.position, 1)) if n else None
         R['checks'].append({'name': name, 'ok': bool(ok), **detail}); note(('通過 ' if ok else '沒過 ') + name + ' ' + json.dumps(detail, ensure_ascii=False, default=str)[:300])
         json.dump(R, open(os.path.join(out_dir, 'scenario.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)
     def shot(name, mask=True):
@@ -115,8 +117,20 @@ def run(api, out_dir, scen_dir):
             eng.control('next'); time.sleep(1.2)
     try:
         api._win.evaluate_js("go('now')")
+        # ---------- 0. 先確認讀得到播放程式（Chrome）的歌名和秒數 ----------
+        t0 = time.time(); seen = None
+        while time.time() - t0 < 30:
+            n = eng.np
+            if n and n.title == tracks[0]['title'] and n.playing: seen = n; break
+            time.sleep(0.5)
+        p1 = seen.position if seen else None; time.sleep(3); p2 = eng.np.position + (time.time() - eng.np.read_at) if eng.np else None
+        check('讀得到 Chrome 正在播的影片標題、播放中、秒數會往前走', seen is not None and p2 is not None and 2 < p2 - p1 < 4.5,
+              seconds=round(time.time() - t0, 1), pos=[p1, p2])
+        shot('start', mask=False)
+        if not seen:
+            raise RuntimeError('讀不到 Chrome 的播放資訊，後面的測試沒有意義')
         # ---------- 1. 每一首都要認對、標題要乾淨、歌詞要找到 ----------
-        time.sleep(3)
+        time.sleep(1)
         for k, tr in enumerate(tracks):
             if k > 0: go_track(k)
             t0 = time.time()
@@ -138,13 +152,13 @@ def run(api, out_dir, scen_dir):
                 check(f'第 {k + 1} 首顯示的歌名是正式歌名，不是影片標題', clean, shown_title=s.title, shown_artist=s.artist)
             if tr.get('sz_override'):
                 time.sleep(20); s2 = eng.song
-                check(f'第 {k + 1} 首：聲紋說是「{tr["sz_override"]["title"]}」時，不會被換掉', s2 is s and same(s2.title, tr['expect_title']),
+                check(f'第 {k + 1} 首：聲紋說是「{tr["sz_override"]["title"]}」時，不會被換掉', s2 is not None and s2 is s and same(s2.title, tr['expect_title']),
                       title_after_20s=s2 and s2.title, conflict_note=eng.status.get('shazam_conflict'))
             if tr['delta']:
                 t1 = time.time()
                 # 影片秒數比原曲多 delta 秒 → 歌詞要往回補 delta 秒（vid_off = -delta）
                 while time.time() - t1 < 40 and abs((eng.song.vid_off if eng.song else 0) + tr['delta']) > 0.5: time.sleep(1)
-                check(f'第 {k + 1} 首：影片前奏比原曲長 {tr["delta"]} 秒，歌詞時間自動補上', eng.song and abs(eng.song.vid_off + tr['delta']) <= 0.5,
+                check(f'第 {k + 1} 首：影片前奏比原曲長 {tr["delta"]} 秒，歌詞時間自動補上', bool(eng.song) and abs(eng.song.vid_off + tr['delta']) <= 0.5,
                       vid_off=eng.song and eng.song.vid_off, seconds=round(time.time() - t1, 1))
             # 換歌後 20 秒內不能被換回上一首（v0.2.0 的錯誤）
             if k > 0 and ok:
