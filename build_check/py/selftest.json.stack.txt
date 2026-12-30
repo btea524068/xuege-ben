@@ -1,21 +1,21 @@
 Timeout (0:01:00)!
-Thread 0x00001b38 (most recent call first):
+Thread 0x00001354 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\tqdm\_monitor.py", line 69 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00000880 (most recent call first):
+Thread 0x00000524 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 808 in create
 
-Thread 0x00001d60 (most recent call first):
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 132 in gui_selftest
+Thread 0x000012d4 (most recent call first):
+  File "D:\a\xuege-ben\xuege-ben\main.py", line 146 in gui_selftest
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00001fbc (most recent call first):
+Thread 0x0000076c (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 314 in _select
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\selectors.py", line 323 in select
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\socketserver.py", line 235 in serve_forever
@@ -26,25 +26,25 @@ Thread 0x00001fbc (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00000ebc (most recent call first):
+Thread 0x00000ea4 (most recent call first):
   File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 222 in _asr_loop
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00002334 (most recent call first):
+Thread 0x00000a14 (most recent call first):
   File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 266 in _ui_loop
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x000023bc (most recent call first):
+Thread 0x00000724 (most recent call first):
   File "D:\a\xuege-ben\xuege-ben\xuegeben\engine.py", line 89 in _loop
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1012 in run
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00000830 (most recent call first):
+Thread 0x000009b8 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 359 in wait
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 655 in wait
   File "D:\a\xuege-ben\xuege-ben\xuegeben\capture.py", line 115 in _run
@@ -52,11 +52,11 @@ Thread 0x00000830 (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
 
-Thread 0x00000cb0 (most recent call first):
+Thread 0x000008ac (most recent call first):
   <no Python frame>
 
-Thread 0x000027d8 (most recent call first):
+Thread 0x0000112c (most recent call first):
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\platforms\winforms.py", line 834 in create_window
   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\webview\__init__.py", line 303 in start
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 196 in main
-  File "D:\a\xuege-ben\xuege-ben\main.py", line 210 in <module>
+  File "D:\a\xuege-ben\xuege-ben\main.py", line 210 in main
+  File "D:\a\xuege-ben\xuege-ben\main.py", line 224 in <module>
