@@ -247,7 +247,7 @@ window.addEventListener('keydown', async e => {
 async function setOv(k,v){ cfg[k]=v; await api().set(k,v); await api().overlay_apply(); render(); }
 async function loadSet(){ cfg = await api().settings(); DEV = await api().devices(); HK = await api().hotkey_list(); render(); }
 async function setIn(v){ cfg.in_dev=v; await api().set_input(v); AMSG=''; render(); }
-function setKey(k,v){ cfg[k]=v; api().set(k,v); render(); }
+function setKey(k,v){ cfg[k]=v; api().set(k,v); if(k==='trad') lyKey=''; render(); }
 async function scanIn(){ SCAN='run'; render(); SCAN = await api().scan_inputs(); render(); }
 async function testOut(){ AMSG='播放中…'; render(); AMSG=(await api().test_output()).msg; render(); }
 async function replay(){ const r = await api().replay_line(); toast(r.msg); }
