@@ -1,0 +1,45 @@
+{
+ "device": "cpu",
+ "model": "large-v3-turbo",
+ "load_sec": 14.8,
+ "日文": {
+  "n": 25,
+  "good_mean": 0.84,
+  "bad_mean": 0.424,
+  "separable_pct": 96.0,
+  "asr_sec_mean": 15.0,
+  "shift_n": 25,
+  "shift_median": 0.54,
+  "shift_within_0_5": 44.0,
+  "shift_within_1_0": 64.0
+ },
+ "全部": {
+  "n": 25,
+  "good_mean": 0.84,
+  "bad_mean": 0.424,
+  "separable_pct": 96.0,
+  "asr_sec_mean": 15.0,
+  "shift_n": 25,
+  "shift_median": 0.54,
+  "shift_within_0_5": 44.0,
+  "shift_within_1_0": 64.0
+ },
+ "ja_sudachi": {
+  "n": 25,
+  "separable_pct": 96.0,
+  "good_mean": 0.84,
+  "bad_mean": 0.418
+ },
+ "ja_chars": {
+  "n": 25,
+  "separable_pct": 92.0,
+  "good_mean": 0.786,
+  "bad_mean": 0.391
+ },
+ "ja_kakasi": {
+  "n": 25,
+  "separable_pct": 92.0,
+  "good_mean": 0.83,
+  "bad_mean": 0.424
+ }
+}
