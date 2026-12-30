@@ -1,29 +1,59 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><title>桌面歌詞</title>
-<link rel="stylesheet" href="style.css">
 <style>
-html,body{background:transparent!important;overflow:hidden}
-.ovl{position:fixed;left:8px;right:8px;top:8px;bottom:8px;transform:none;min-width:0;padding:10px 28px;display:flex;flex-direction:column;justify-content:center;cursor:move}
-.ovl .a{background:linear-gradient(90deg,var(--a1),var(--a2) var(--p,0%),#fff var(--p,0%));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3;padding:2px 0}
-.ovl .b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html,body{margin:0;background:transparent!important;overflow:hidden;height:100%;font-family:"Microsoft JhengHei UI","Microsoft JhengHei","PingFang TC",sans-serif;user-select:none}
+.ovl{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;cursor:move;padding:6px 18px;box-sizing:border-box;text-align:center}
+.a,.b{max-width:100%;line-height:1.28;font-weight:800;letter-spacing:.5px}
+.a{color:#fff;white-space:nowrap}
+.a.wrap{white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
+.b{color:rgba(255,255,255,.78);font-weight:600;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.w.d{color:var(--c1)}
+.w.p{background:linear-gradient(90deg,var(--c1) 0,var(--c1) var(--p,0%),#fff var(--p,0%));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* 字的描邊：背景透明時看得清楚 */
+body.outline .a,body.outline .b{text-shadow:0 0 2px #000,0 0 2px #000,0 0 4px #000,1px 1px 2px #000}
+body.outline .w.p{text-shadow:none;-webkit-text-stroke:.6px rgba(0,0,0,.7)}
+.gap{opacity:.75;font-weight:600;letter-spacing:4px}
 </style></head>
-<body><div class="ovl pywebview-drag-region"><div class="a" id="a">今天練歌了沒</div><div class="b" id="b">等待播放…</div></div>
+<body class="outline"><div class="ovl pywebview-drag-region" id="box"><div class="a" id="a">今天練歌了沒</div><div class="b" id="b">等待播放…</div></div>
 <script>
-let S={}, LY=null, k='', at=0, C={font:40,opacity:.55,lines:2};
-async function cfg(){ try{ C = await pywebview.api.overlay_cfg(); }catch(e){}
-  document.querySelector('.ovl').style.background = `rgba(10,10,16,${C.opacity})`;
-  a.style.fontSize = C.font+'px'; b.style.fontSize = Math.round(C.font*0.62)+'px'; b.style.display = C.lines==1?'none':'block'; }
-window.addEventListener('pywebviewready', ()=>{ cfg(); setInterval(cfg, 2000); });
+let S={}, LY=null, k='', at=0, C={font:40,lines:2,color:'#ffb15c'}, cur=-9;
+const a=document.getElementById('a'), b=document.getElementById('b');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function spans(l){
+  if(l.words && l.words.length) return l.words.map(([st,du,tx])=>`<span class="w" data-s="${st}" data-e="${st+du}">${esc(tx)}</span>`).join('');
+  const ch=[...l.text], n=ch.filter(c=>c.trim()).length||1, end=l.end??(l.t+4), dur=Math.max(.3,end-l.t); let i=0;
+  return ch.map(c=>{ if(!c.trim()) return ' '; const s=l.t+dur*i/n, e=l.t+dur*(i+1)/n; i++; return `<span class="w" data-s="${s.toFixed(2)}" data-e="${e.toFixed(2)}">${esc(c)}</span>`; }).join('');
+}
+// 字太長就縮小，縮到 6 成還放不下就換成兩行，絕不截掉
+function fit(el, base){
+  el.classList.remove('wrap'); el.style.fontSize = base+'px';
+  let f = base;
+  while(el.scrollWidth > el.clientWidth + 1 && f > base*0.6){ f -= 2; el.style.fontSize = f+'px'; }
+  if(el.scrollWidth > el.clientWidth + 1) el.classList.add('wrap');
+}
+async function cfg(){
+  try{ C = await pywebview.api.overlay_cfg(); }catch(e){ return; }
+  document.body.style.setProperty('--c1', C.color||'#ffb15c');
+  document.body.classList.toggle('outline', C.outline !== false);
+  b.style.display = C.lines==1 ? 'none' : 'block';
+  cur = -9;
+}
 window.onState = async d => { S=d; at=performance.now();
   const kk = d.song ? `${d.song.id}|${d.song.title}|${d.song.source}|${d.song.state}` : '';
-  if(kk!==k){ k=kk; LY = d.song && d.song.state==='ready' ? await pywebview.api.lyric() : null; } };
-function f(){ requestAnimationFrame(f); if(!LY||S.t==null) return;
-  const t = S.t + (S.playing?(performance.now()-at)/1000:0); const L=LY.lines; let i=-1;
+  if(kk!==k){ k=kk; LY = d.song && d.song.state==='ready' ? await pywebview.api.lyric() : null; cur=-9;
+    if(!LY){ a.textContent = d.song ? (d.song.state==='searching'?'正在找歌詞…':'找不到這首的歌詞') : '今天練歌了沒'; b.textContent = d.song ? d.song.title : '等待播放…'; fit(a, C.font); } } };
+function frame(){ requestAnimationFrame(frame); if(!LY||S.t==null) return;
+  const t = S.t + (S.playing?(performance.now()-at)/1000:0), L=LY.lines; let i=-1;
   for(let j=0;j<L.length;j++){ if(L[j].t<=t) i=j; else break; }
-  const cur=L[Math.max(i,0)], nx=L[i+1];
-  a.textContent = i>=0?cur.text:'♪'; b.textContent = nx?nx.text:'';
-  if(i>=0){ const end=cur.end??cur.t+4; let p=(t-cur.t)/(end-cur.t)*100;
-    if(cur.words&&cur.words.length){ let done=0; for(const [st,du,tx] of cur.words){ if(t>=st+du) done+=tx.length; else if(t>st){done+=tx.length*(t-st)/du;break;} else break; } p=done/(cur.text.length||1)*100; }
-    a.style.setProperty('--p', Math.min(100,Math.max(0,p))+'%'); } }
-const a=document.getElementById('a'), b=document.getElementById('b'); f();
+  const gap = i>=0 && t > (L[i].end ?? L[i].t+6) + 0.4 && (i+1>=L.length || L[i+1].t - t > 2.5);
+  const key = i + (gap?'g':'');
+  if(key!==cur){ cur=key;
+    if(gap || i<0){ a.innerHTML = '<span class="gap">♪</span>'; b.textContent = L[i+1] ? L[i+1].text : ''; }
+    else { a.innerHTML = spans(L[i]); b.textContent = L[i+1] ? L[i+1].text : ''; }
+    fit(a, C.font); b.style.fontSize = Math.round(C.font*0.6)+'px'; }
+  if(i>=0 && !gap) for(const sp of a.querySelectorAll('.w')){ const st=+sp.dataset.s, e=+sp.dataset.e;
+    if(t>=e) sp.className='w d'; else if(t>st){ sp.className='w p'; sp.style.setProperty('--p', ((t-st)/(e-st)*100).toFixed(1)+'%'); } else sp.className='w'; } }
+window.addEventListener('pywebviewready', ()=>{ cfg(); setInterval(cfg, 1500); });
+window.addEventListener('resize', ()=>{ cur=-9; });
+frame();
 </script></body></html>

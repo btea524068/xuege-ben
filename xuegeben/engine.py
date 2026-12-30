@@ -26,6 +26,10 @@ class Song:
         self.id = None; self.lyric = None; self.conf = 0; self.cands = []; self.lang = ''
         self.offset = 0.0         # 歌詞整首要再加幾秒
         self.asr_sim = None; self.state = 'searching'
+        self.vid_off = 0.0        # 影片版本跟原曲的時間差（影片前奏比較長等），由聲紋自動量出
+
+    def off(self):
+        return self.offset + self.vid_off
 
 class Engine:
     def __init__(self, data_dir, on_update, settings):
@@ -36,6 +40,9 @@ class Engine:
         self.playing = True; self.last_sz = 0; self.media_key = None; self.sz_fail = 0; self.sz_wait_until = 0
         self._stop = threading.Event(); self.busy = set(); self.status = {}
         self.np = None             # 目前跟隨的播放程式（媒體資訊）
+        self.recognizer = recognize   # 聲紋辨識（自我檢查時可換成假的）
+        self.on_save_cfg = None
+        self.changed_at = 0.0
         self.ab = None             # A-B 循環：(A, B) 歌詞時間；B 為 None 表示只設了 A
         self.drill = None          # 跟著唸：{'i','n','left','gap','phase','until'}
 
@@ -72,7 +79,7 @@ class Engine:
 
     def lyr_t(self):
         s = self.song; pos = self.position()
-        return None if (not s or pos is None) else pos + s.offset
+        return None if (not s or pos is None) else pos + s.off()
 
     def cur_index(self):
         s = self.song; t = self.lyr_t()
@@ -92,7 +99,7 @@ class Engine:
         return t0, max(t0 + 0.5, min(t1, t0 + 15))
 
     def seek_lyr(self, t):
-        return self.control('seek', max(0.0, t - (self.song.offset if self.song else 0)))
+        return self.control('seek', max(0.0, t - (self.song.off() if self.song else 0)))
 
     def ab_step(self):
         """按一下設 A（這句開頭）、再按一下設 B（這句結尾）、第三下取消"""
@@ -106,6 +113,23 @@ class Engine:
             self.ab = (self.ab[0], b)
             return {'ok': True, 'msg': 'A-B 循環開始' + ('' if self.caps()['seek'] else '（這個播放程式不能跳回去，只能標出段落）')}
         self.ab = None; return {'ok': True, 'msg': '已取消 A-B 循環'}
+
+    def ab_set(self, i, which):
+        """不用播到那裡：直接選某一句當 A 點或 B 點"""
+        if not (self.song and self.song.lyric): return {'ok': False, 'msg': '還沒對到歌詞'}
+        i = max(0, min(i, len(self.song.lyric.lines) - 1))
+        a, b = (self.ab or (None, None))
+        if which == 'a':
+            a = self.line_span(i)[0]
+            if b is not None and b <= a + 1: b = None
+        else:
+            b = self.line_span(i)[1]
+            if a is None: a = self.line_span(0)[0]
+            if b <= a + 1: return {'ok': False, 'msg': 'B 點要在 A 點後面'}
+        self.ab = (a, b)
+        if b is not None and self.caps()['seek'] and not (a - 1 <= (self.lyr_t() or -9) <= b):
+            self.seek_lyr(a - 0.4)
+        return {'ok': True, 'msg': (f'A 點設在第 {i + 1} 句' if which == 'a' else f'B 點設在第 {i + 1} 句，A-B 循環開始')}
 
     def again(self):
         """重唱這句：跳回這句開頭；播放程式不能跳時回傳 None，讓畫面改用重聽錄音"""
@@ -159,7 +183,7 @@ class Engine:
         s = self.song; pos = self.position()
         if not (s and s.lyric and pos is not None):
             return None, '還沒對到歌詞'
-        t = pos + s.offset; L = s.lyric.lines; now = time.time()
+        t = pos + s.off(); L = s.lyric.lines; now = time.time()
         i = max([k for k, l in enumerate(L) if l.t <= t] or [-1])
         if i < 0:
             return None, '還沒唱到第一句'
@@ -214,7 +238,7 @@ class Engine:
         else:
             self.playing = lv > SILENCE
         # 聲紋：換歌後立刻做一次，之後定時再對
-        need = self.song is None or self.song.state == 'unknown' or (time.time() - self.last_sz > SHAZAM_EVERY)
+        need = self.song is None or self.song.state in ('unknown', 'notfound', 'notsong') or (time.time() - self.last_sz > SHAZAM_EVERY)
         if need and lv > SILENCE and 'sz' not in self.busy and time.time() - self.last_sz > 4 and time.time() > self.sz_wait_until:
             self.busy.add('sz'); threading.Thread(target=self._shazam, daemon=True).start()
 
@@ -224,7 +248,8 @@ class Engine:
         if np_.artist and np_.album:   # 音樂軟體（Spotify 等）給的歌名歌手可直接用
             t, a = np_.title, np_.artist
         s = Song(t, a, np_.duration or None, media.app_label(np_.app), 'media')
-        s.guesses = guesses
+        s.guesses = guesses; s.media_title = np_.title
+        self.changed_at = time.time()
         self._set_song(s)
         if np_.has_timeline:
             self.clock = (np_.position, time.time())
@@ -239,35 +264,61 @@ class Engine:
     # ---------- 聲紋 ----------
     def _shazam(self):
         try:
-            pcm, t_end = self.cap.last(10)
+            since = time.time() - getattr(self, 'changed_at', 0) - 0.5
+            sec = min(10.0, since)
+            if sec < 6:          # 換歌後還沒錄滿 6 秒新歌的聲音：先不辨識，免得拿到上一首的聲音
+                return
+            pcm, t_end = self.cap.last(sec)
             if len(pcm) < RATE * 6:
                 return
             self.last_sz = time.time()
-            res = recognize(pcm)
+            res = self.recognizer(pcm)
             if res is None:            # 沒回應：被限速或網路斷，先等一下
                 self.sz_wait_until = time.time() + SHAZAM_BACKOFF; self.status['shazam'] = '聲紋服務忙碌，稍後再試'
                 return
             self.status['shazam'] = 'ok'
+            s = self.song
+            if s is None or time.time() - getattr(self, 'changed_at', 0) < sec:   # 辨識途中換歌了：結果作廢
+                return
             if not res.get('title'):
                 self.sz_fail += 1
-                if self.song and self.song.via == 'shazam' and self.sz_fail >= 3:
-                    self.song.state = 'unknown'
+                if s.via == 'shazam' and self.sz_fail >= 3:
+                    s.state = 'unknown'
                 return
             self.sz_fail = 0
             pos_now = res['offset'] + len(pcm) / RATE + (time.time() - t_end)
-            s = self.song
-            same = s and (fuzz.partial_ratio(key(res['title']), key(s.title)) >= 80 or fuzz.partial_ratio(key(s.title), key(res['title'])) >= 80
-                          or any(fuzz.partial_ratio(key(g[0]), key(res['title'])) >= 80 for g in getattr(s, 'guesses', [])))
-            if same:
-                s.sz = res
+            def same_as(song):
+                ts = [song.title] + [g[0] for g in getattr(song, 'guesses', [])] + [getattr(song, 'media_title', '')]
+                return any(t and (fuzz.partial_ratio(key(res['title']), key(t)) >= 80 or fuzz.partial_ratio(key(t), key(res['title'])) >= 80) for t in ts)
+            if same_as(s):
+                s.sz = res; s.sz_votes = []
                 if s.via == 'media': s.via = 'media+shazam'
                 media_tl = self.clock is not None and s.via.startswith('media') and self._media_has_tl()
                 if not media_tl:
                     self.clock = (pos_now, time.time())
-            else:
-                ns = Song(res['title'], res['artist'] or '', s.dur if (s and s.via.startswith('media')) else None, s.app if s else '', 'shazam')
-                ns.sz = res; ns.guesses = getattr(s, 'guesses', []) if s else []
+                else:
+                    # 播放程式的秒數是「影片」的秒數；影片前奏長短跟原曲不一樣時，用聲紋量出的差距自動補（連續兩次一致才補）
+                    mp = self.position()
+                    if mp is not None:
+                        d = pos_now - mp
+                        prev = getattr(s, 'vid_prev', None); s.vid_prev = d
+                        if prev is not None and abs(prev - d) < 0.5 and abs((prev + d) / 2 - s.vid_off) > 0.4 and abs(d) < 60:
+                            s.vid_off = round((prev + d) / 2, 2)
+                return
+            # 聲紋說是別首：媒體資訊有歌名、而且找到可信的歌詞時，以媒體為準（YouTube 影片前奏、伴奏版常被聲紋認錯）
+            if s.via.startswith('media') and s.state in ('searching', 'ready') and (s.state == 'searching' or (s.conf or 0) >= 60):
+                self.status['shazam_conflict'] = f"聲紋聽到「{res['title']}」，但播放程式顯示的是「{s.title}」，以播放程式為準"
+                return
+            if re.search(r'instrumental|karaoke|伴奏|純音樂|纯音乐|off vocal', res['title'], re.I) and s.via.startswith('media'):
+                return
+            # 媒體沒有可信的答案（找不到歌詞、不是歌的標題、或根本沒有媒體資訊）：聲紋連續兩次都說同一首才換
+            votes = getattr(s, 'sz_votes', [])
+            votes.append(key(res['title'])); s.sz_votes = votes[-2:]
+            if s.via == 'shazam' or (len(s.sz_votes) == 2 and s.sz_votes[0] == s.sz_votes[1]):
+                ns = Song(res['title'], res['artist'] or '', s.dur if s.via.startswith('media') else None, s.app, 'shazam')
+                ns.sz = res; ns.guesses = getattr(s, 'guesses', []); ns.media_title = getattr(s, 'media_title', '')
                 self.clock = (pos_now, time.time())
+                self.changed_at = time.time() - sec   # 同一段聲音，不必重錄
                 self._set_song(ns)
         finally:
             self.busy.discard('sz')
@@ -278,43 +329,57 @@ class Engine:
 
     # ---------- 找歌詞 ----------
     def _find_lyric(self, s):
-        row = self.lib.find(s.title, s.artist)
+        row = self.lib.find(s.title, s.artist) or (self.lib.find_alias(s.media_title) if getattr(s, 'media_title', '') else None)
         if row:
             s.id = row['id']; lyr = self.lib.load_lyric(s.id)
             if lyr:
+                s.title, s.artist = row['title'], row['artist']
                 s.lyric = lyr; s.conf = lyr.meta.get('conf') or 0; s.offset = lyr.meta.get('offset', 0.0); s.lang = row['lang']
                 s.state = 'ready'; self.lib.played(s.id, s.app)
                 if lyr.meta.get('user'):
                     return
                 # 存過的歌詞先顯示；背景再查一次，讓「換來源」有候選可選，分數不夠高的就換成更好的
                 s.from_lib = True
-        alt_t = [g[0] for g in getattr(s, 'guesses', [])[1:3]]
+        # 每一種拆法（「歌手 - 歌名」或「歌名 - 歌手」）都查，取最可信的那組
+        tries = []
+        for g in ([(s.title, s.artist)] + [tuple(x) for x in getattr(s, 'guesses', [])])[:4]:
+            if g[0] and all(key(g[0]) != key(t[0]) or key(g[1]) != key(t[1]) for t in tries):
+                tries.append(g)
         sz = getattr(s, 'sz', None)
-        if sz: alt_t.insert(0, sz['title'])
-        r = matcher.find(s.title, s.artist, s.dur, alt_titles=tuple(t for t in alt_t if t and key(t) != key(s.title)))
+        if sz and sz.get('title'):
+            tries.insert(0, (sz['title'], sz.get('artist') or ''))
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(4) as ex:
+            res = list(ex.map(lambda g: (g, matcher.find(g[0], g[1], s.dur)), tries))
         if self.song is not s:
             return
+        g, r = max(res, key=lambda x: (x[1]['conf'] if x[1]['best'] else -1))
         s.cands = r['cands']
         if getattr(s, 'from_lib', False):
             if r['best'] and r['conf'] > (s.conf or 0) + 5 and (s.conf or 0) < 80:
                 s.lyric = r['best'].lyric; s.conf = r['conf']; s.offset = 0.0
                 self.lib.save_lyric(s.id, s.lyric, s.conf)
             return
-        if r['best']:
-            s.lyric = r['best'].lyric; s.conf = r['conf']; s.state = 'ready'
+        if r['best'] and r['conf'] >= 35:
+            b = r['best']
+            s.title, s.artist = (b.title or g[0]), (b.artist or g[1])      # 顯示歌詞庫裡的正式歌名歌手，不是影片標題
+            s.lyric = b.lyric; s.conf = r['conf']; s.state = 'ready'
             s.lang = detect_lang(s.lyric.text())
-            s.id = self.lib.upsert_song(s.title, s.artist, r['best'].album, s.lang, s.dur)
+            s.id = self.lib.upsert_song(s.title, s.artist, b.album, s.lang, s.dur)
+            if getattr(s, 'media_title', ''): self.lib.add_alias(s.media_title, s.id)
             self.lib.save_lyric(s.id, s.lyric, s.conf)
             self.lib.played(s.id, s.app)
         else:
-            s.state = 'notfound'
-            s.id = self.lib.upsert_song(s.title, s.artist, '', '', s.dur)
+            # 找不到歌詞：不存進歌曲庫（可能不是歌，例如新聞、講話的影片）；聲紋會繼續聽，認出是哪首歌再換
+            s.state = 'notfound'; s.cands = r['cands']
 
     # ---------- 歌聲比對 ----------
     def _asr_loop(self):
         self.status['asr_state'] = '準備歌聲比對（第一次要下載語音模型約 1.6 GB）'
         if self.cfg.get('asr') == 'cpu':
             verify.FORCE_CPU = True
+        else:
+            verify.GPU_OK = self._probe_gpu()
         try:
             verify.load(self.cfg.get('model_dir'))
             self.status['asr_state'] = '歌聲比對已就緒'
@@ -344,7 +409,7 @@ class Engine:
             for c in s.cands or []:
                 sim, shift = verify.score(segs, c.lyric, clip_start, lang=verify.LANG.get(s.lang))
                 sims.append((sim, shift, c))
-            cur_sim, cur_shift = verify.score(segs, s.lyric, clip_start + s.offset, lang=verify.LANG.get(s.lang))
+            cur_sim, cur_shift = verify.score(segs, s.lyric, clip_start + s.off(), lang=verify.LANG.get(s.lang))
             s.asr_sim = round(cur_sim, 2)
             best = max(sims, key=lambda x: x[0]) if sims else None
             if best and best[2].lyric is not s.lyric and best[0] > cur_sim + 0.15 and best[0] >= 0.5:
@@ -362,6 +427,32 @@ class Engine:
             else:
                 s.asr_prev_shift = None
 
+    def _probe_gpu(self):
+        """先用另外一個行程試跑顯示卡：顯示卡驅動或元件不合時，有時會讓整個程式直接關掉，所以不在主程式裡試"""
+        import subprocess, sys
+        try:
+            import ctranslate2
+            if ctranslate2.get_cuda_device_count() <= 0:
+                self.status['gpu_probe'] = '沒有 NVIDIA 顯示卡，用處理器'; return False
+            ver = ctranslate2.__version__
+        except Exception as e:
+            self.status['gpu_probe'] = f'讀不到顯示卡：{e}'; return False
+        saved = self.cfg.get('gpu_probe') or {}
+        if saved.get('ver') == ver and 'ok' in saved:
+            return saved['ok']
+        self.status['asr_state'] = '正在試顯示卡能不能用（只有第一次）'
+        cmd = [sys.executable] + ([] if getattr(sys, 'frozen', False) else [os.path.abspath(sys.argv[0])]) + ['--probe-gpu']
+        try:
+            r = subprocess.run(cmd, timeout=300, capture_output=True, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+            ok = r.returncode == 0
+        except Exception:
+            ok = False
+        self.cfg['gpu_probe'] = {'ver': ver, 'ok': ok}
+        try: self.on_save_cfg and self.on_save_cfg()
+        except Exception: pass
+        self.status['gpu_probe'] = '顯示卡可以用' if ok else '顯示卡跑不起來，改用處理器'
+        return ok
+
     # ---------- 推畫面 ----------
     def _ui_loop(self):
         while not self._stop.is_set():
@@ -376,10 +467,10 @@ class Engine:
         if s:
             zh = self.cfg.get('trad', True) and not re.search(r'[\u3040-\u30ff]', s.title + s.artist)
             d['song'] = {'title': to_trad(s.title) if zh else s.title, 'artist': to_trad(s.artist) if zh else s.artist, 'app': s.app, 'via': s.via,
-                         'state': s.state, 'conf': s.conf, 'lang': s.lang, 'offset': round(s.offset, 2), 'dur': s.dur, 'asr': s.asr_sim,
+                         'state': s.state, 'conf': s.conf, 'lang': s.lang, 'offset': round(s.offset, 2), 'vid_off': round(s.vid_off, 2), 'dur': s.dur, 'asr': s.asr_sim,
                          'source': s.lyric.source if s.lyric else '', 'kind': s.lyric.kind if s.lyric else '', 'id': s.id}
             if s.lyric and pos is not None:
-                t = pos + s.offset; lines = s.lyric.lines
+                t = pos + s.off(); lines = s.lyric.lines
                 i = max([k for k, l in enumerate(lines) if l.t <= t] or [-1])
                 d['idx'] = i; d['t'] = t
         return d

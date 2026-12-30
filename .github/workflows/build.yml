@@ -10,7 +10,7 @@ permissions:
 jobs:
   build:
     runs-on: windows-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,22 +20,25 @@ jobs:
         shell: pwsh
         run: |
           @{ date = (Get-Date).AddHours(8).ToString('yyyy-MM-dd HH:mm'); sha = '${{ github.sha }}' } | ConvertTo-Json | Set-Content ui\build.json -Encoding utf8
+      - name: 準備真實情境測試資料（真人唱歌的試聽、YouTube 式標題；不存進專案）
+        run: python tools/prep_scenarios.py scen
+        env: { PYTHONIOENCODING: utf-8 }
       - name: 自我檢查（原始碼）
         shell: pwsh
         run: |
           $env:XGB_DATA = "$pwd\data_py"
-          $p = Start-Process -FilePath "python" -ArgumentList "main.py","--selftest","selftest_py" -PassThru -NoNewWindow
+          $p = Start-Process -FilePath "python" -ArgumentList "main.py","--selftest","selftest_py","--noselftest-gui" -PassThru -NoNewWindow
           if (-not $p.WaitForExit(600000)) { $p.Kill(); Write-Host "逾時" }
           Get-Content selftest_py\selftest.json -Encoding utf8 -ErrorAction SilentlyContinue
           Get-Content selftest_py\gui.json -Encoding utf8 -ErrorAction SilentlyContinue
           Get-Content data_py\log.txt -Encoding utf8 -Tail 40 -ErrorAction SilentlyContinue
         env: { PYTHONIOENCODING: utf-8 }
       - name: 打包 EXE
-        run: pyinstaller --noconfirm --onedir --windowed --contents-directory 程式檔 --name 今天練歌了沒 --add-data "ui;ui" --add-data "docs;docs" --add-data "LICENSE.txt;." --add-data "版本紀錄.md;." --collect-all sudachipy --collect-data sudachidict_small --collect-all ToJyutping --collect-all faster_whisper --collect-all shazamio_core --collect-data opencc --hidden-import winrt.windows.media.control main.py
+        run: pyinstaller --noconfirm --onedir --windowed --contents-directory 程式檔 --name 今天練歌了沒 --icon assets\\icon.ico --add-data "ui;ui" --add-data "assets;assets" --add-data "docs;docs" --add-data "LICENSE.txt;." --add-data "版本紀錄.md;." --collect-all sudachipy --collect-data sudachidict_small --collect-all ToJyutping --collect-all faster_whisper --collect-all shazamio_core --collect-data opencc --hidden-import winrt.windows.media.control main.py
       - name: 除錯版（有主控台）自我檢查
         shell: pwsh
         run: |
-          pyinstaller --noconfirm --onedir --console --contents-directory 程式檔 --name debug --distpath dist_dbg --workpath build_dbg --add-data "ui;ui" --add-data "docs;docs" --add-data "LICENSE.txt;." --add-data "版本紀錄.md;." --collect-all sudachipy --collect-data sudachidict_small --collect-all ToJyutping --collect-all faster_whisper --collect-all shazamio_core --collect-data opencc --hidden-import winrt.windows.media.control main.py | Out-Null
+          pyinstaller --noconfirm --onedir --console --contents-directory 程式檔 --name debug --distpath dist_dbg --workpath build_dbg --icon assets\\icon.ico --add-data "ui;ui" --add-data "assets;assets" --add-data "docs;docs" --add-data "LICENSE.txt;." --add-data "版本紀錄.md;." --collect-all sudachipy --collect-data sudachidict_small --collect-all ToJyutping --collect-all faster_whisper --collect-all shazamio_core --collect-data opencc --hidden-import winrt.windows.media.control main.py | Out-Null
           $env:PYTHONFAULTHANDLER = "1"
           $p = Start-Process -FilePath "dist_dbg\debug\debug.exe" -ArgumentList "--selftest","selftest_dbg","--noselftest-gui" -PassThru -NoNewWindow -RedirectStandardOutput dbg_out.txt -RedirectStandardError dbg_err.txt
           if (-not $p.WaitForExit(300000)) { $p.Kill(); Write-Host "逾時" }
@@ -47,14 +50,17 @@ jobs:
         shell: pwsh
         run: |
           $env:XGB_DATA = "$pwd\data_exe"
+          $env:XGB_SCEN = "$pwd\scen"
           $p = Start-Process -FilePath "dist\今天練歌了沒\今天練歌了沒.exe" -ArgumentList "--selftest","selftest_out" -PassThru
-          if (-not $p.WaitForExit(600000)) { $p.Kill(); Write-Host "逾時" }
+          if (-not $p.WaitForExit(1500000)) { $p.Kill(); Write-Host "逾時" }
           Get-ChildItem selftest_out
           Get-Content selftest_out\selftest.json -Encoding utf8
           Get-Content selftest_out\gui.json -Encoding utf8
           "{0:N0} MB" -f ((Get-ChildItem dist\今天練歌了沒 -Recurse | Measure-Object Length -Sum).Sum / 1MB)
           $gui = Get-Content selftest_out\gui.json -Raw -Encoding utf8 | ConvertFrom-Json
-          if ($gui.flow -notmatch '"cur":1') { Write-Host "播歌到顯示歌詞的流程沒過"; exit 1 }
+          Get-Content selftest_out\scenario_log.txt -Encoding utf8 -ErrorAction SilentlyContinue
+          Write-Host "情境測試：$($gui.scenario)"
+          if ($gui.flow -notmatch '"cur":1') { Write-Host "真實情境測試沒有全部通過"; exit 1 }
           if ([int]$gui.about -lt 300) { Write-Host "關於頁沒畫出來"; exit 1 }
         env: { PYTHONIOENCODING: utf-8 }
       - name: 存回檢查結果

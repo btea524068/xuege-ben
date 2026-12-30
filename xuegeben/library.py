@@ -10,6 +10,7 @@ CREATE TABLE IF NOT EXISTS songs(id INTEGER PRIMARY KEY, k TEXT UNIQUE, title TE
 CREATE TABLE IF NOT EXISTS lyrics(song_id INTEGER PRIMARY KEY, source TEXT, kind TEXT, data TEXT, offset REAL DEFAULT 0, user_edited INTEGER DEFAULT 0, conf INTEGER, updated REAL);
 CREATE TABLE IF NOT EXISTS marks(song_id INTEGER, idx INTEGER, state TEXT, PRIMARY KEY(song_id, idx));
 CREATE TABLE IF NOT EXISTS history(song_id INTEGER, ts REAL, app TEXT);
+CREATE TABLE IF NOT EXISTS alias(k TEXT PRIMARY KEY, song_id INTEGER);
 """
 
 def song_key(title, artist):
@@ -60,6 +61,18 @@ class Library:
 
     def find(self, title, artist):
         return self.q('SELECT * FROM songs WHERE k=?', (song_key(title, artist),), one=True)
+
+    def add_alias(self, media_title, song_id):
+        """記住影片標題對到哪首歌，下次同一支影片直接用"""
+        if media_title: self.q('INSERT OR REPLACE INTO alias VALUES(?,?)', (key(media_title), song_id))
+
+    def find_alias(self, media_title):
+        r = self.q('SELECT song_id FROM alias WHERE k=?', (key(media_title),), one=True)
+        return self.q('SELECT * FROM songs WHERE id=?', (r['song_id'],), one=True) if r else None
+
+    def delete(self, song_id):
+        for t in ('songs WHERE id=?', 'lyrics WHERE song_id=?', 'marks WHERE song_id=?', 'history WHERE song_id=?', 'alias WHERE song_id=?'):
+            self.q('DELETE FROM ' + t, (song_id,))
 
     def set_offset(self, song_id, off):
         self.q('UPDATE lyrics SET offset=? WHERE song_id=?', (off, song_id))

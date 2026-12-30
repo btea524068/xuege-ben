@@ -10,7 +10,7 @@ function toast(m){ const e=$('#toast'); e.textContent=m; e.classList.add('on'); 
 
 function side(){
   const st = S.status||{}, ok = !st.capture_err;
-  return `<div class="brand"><div class="logo">${ic('note')}</div><div><b>今天練歌了沒</b><small>聽到就會唱</small></div></div>
+  return `<div class="brand"><img class="logo img" src="logo.png" alt=""><div><b>今天練歌了沒</b><small>聽到就會唱</small></div></div>
   ${NAV.map(([k,t,i])=>`<div class="nav ${k===page?'on':''}" onclick="go('${k}')">${ic(i)}${t}</div>`).join('')}
   <div class="grow"></div>
   <div class="listen"><div class="row"><span class="dot" style="${ok?'':'background:var(--bad)'}"></span>${ok?'正在聽電腦的聲音':'錄不到電腦聲音'}
@@ -27,6 +27,7 @@ function nowPage(){
   const viaTxt = {media:'媒體資訊', shazam:'聲紋辨識', 'media+shazam':'已確認是這首'}[s.via]||'';
   const conf = s.conf||0, ringC = conf>=85?'var(--ok)':conf>=60?'var(--warn)':'var(--bad)';
   const stTxt = {searching:'正在找歌詞…', notfound:'找不到這首的歌詞', unknown:'認不出這首歌'}[s.state];
+  const vo = s.vid_off ? `（影片和原曲差 ${s.vid_off>0?'+':''}${s.vid_off} 秒，已自動補）` : '';
   return `<div class="top"><h1>正在播放</h1><span class="sp"></span>
     <span class="pill info">${ic('globe')}${esc(s.app||'電腦聲音')}</span>
     <span class="pill ${s.via==='media+shazam'?'ok':''}">${ic('shield')}${viaTxt}</span>
@@ -37,7 +38,7 @@ function nowPage(){
       <div><div class="np-title">${esc(s.title)}</div><div class="np-artist">${esc(s.artist)}</div></div>
       <div class="chips">${s.lang?`<span class="pill hot">${s.lang}</span>`:''}${s.kind?`<span class="pill info">${{word:'逐字歌詞',line:'逐句歌詞',plain:'只有文字'}[s.kind]}</span>`:''}${s.source?`<span class="pill">${esc(s.source)}</span>`:''}</div>
       <div class="glass conf"><div class="ring" style="--v:${conf};background:conic-gradient(${ringC} ${conf}%,rgba(255,255,255,.08) 0)"><b>${conf}</b></div>
-        <div><div class="t">歌詞正確度 ${conf} 分</div><div class="d">${LY&&LY.cands?`找到 ${LY.cands.length} 份候選，${(LY.cands[0]?.why?.agree||0)+1} 份內容一致`:'計算中'}</div></div></div>
+        <div><div class="t">${s.state==='notfound'?'找不到歌詞':s.state==='searching'?'正在找歌詞':`歌詞正確度 ${conf} 分`}</div><div class="d">${LY&&LY.cands?`找到 ${LY.cands.length} 份候選，${(LY.cands[0]?.why?.agree||0)+1} 份內容一致`:s.state==='notfound'?'會繼續用聲紋聽，認出是哪首就自動換':'請稍候'}</div></div></div>
     </div>
     <div class="lyrics live" id="lyr">${stTxt?`<div class="empty"><b>${stTxt}</b>${s.state==='notfound'?'可以到「歌詞不對？」貼上歌詞，程式會自動對時':''}</div>`:'<div class="lyw" id="lyw"></div>'}</div>
     <div class="glass side-card" id="songcard">${songCard()}</div>
@@ -68,11 +69,11 @@ function songCard(){
       <button class="act" onclick="exportLy('txt')">${ic('text')}匯出歌詞（純文字）</button>
     </div>
     <textarea class="note" placeholder="筆記：例如副歌第二句換氣要早一點" onchange="api().save_note(this.value);toast('筆記已存')">${esc(I.note||'')}</textarea>
-    <div class="memo">時間差：${s.offset>0?'+':''}${s.offset??0} 秒${(S.caps||{}).seek?'．這個播放程式可以跳回某一句':'．這個播放程式不能跳回，重唱會改成重聽錄音'}</div>`;
+    <div class="memo">時間差：${s.offset>0?'+':''}${s.offset??0} 秒${s.vid_off?`．影片和原曲差 ${s.vid_off} 秒（已自動補）`:''}${(S.caps||{}).seek?'．這個播放程式可以跳回某一句':'．這個播放程式不能跳回，重唱會改成重聽錄音'}</div>`;
 }
 function markers(){
   if(!LY||!INFO||!S.song||!S.song.dur) return '';
-  const m=INFO.marks||{}, off=S.song.offset||0;
+  const m=INFO.marks||{}, off=(S.song.offset||0)+(S.song.vid_off||0);
   return Object.entries(m).filter(([i,v])=>v==='hard'&&LY.lines[i]).map(([i])=>`<em style="left:${Math.min(100,Math.max(0,(LY.lines[i].t-off)/S.song.dur*100))}%" title="難句：${esc(LY.lines[i].text)}"></em>`).join('') +
     (S.ab?`<i class="abseg" style="left:${(S.ab[0]-off)/S.song.dur*100}%;width:${S.ab[1]?((S.ab[1]-S.ab[0])/S.song.dur*100):0.4}%"></i>`:'');
 }
@@ -85,34 +86,51 @@ async function favToggle(){ await api().toggle_fav(); loadInfo(); }
 async function markHard(){ const i=S.idx; if(i==null||i<0){ toast('還沒唱到第一句'); return; } const cur=(INFO&&INFO.marks||{})[i]; await api().set_mark(i, cur==='hard'?'':'hard'); toast(cur==='hard'?`第 ${i+1} 句取消難句`:`第 ${i+1} 句標成難句`); loadInfo(); }
 async function exportLy(k){ const r=await api().export_lyric(k); toast(r.msg); if(r.ok) api().open_folder(r.path); }
 function seekBar(ev){ if(!(S.caps||{}).seek||!S.song||!S.song.dur) return; const r=ev.currentTarget.getBoundingClientRect(); api().ctl('seek', (ev.clientX-r.left)/r.width*S.song.dur); }
+// 每一句拆成一個個字（逐字歌詞照每個字的時間；逐句歌詞把時間平均分給每個字），換行時也只會亮到真的唱到的字
+function spansOf(l){
+  if(l.words && l.words.length){
+    return l.words.map(([st,du,tx])=>`<span class="w" data-s="${st}" data-e="${st+du}">${esc(tx)}</span>`).join('');
+  }
+  const ch=[...l.text], n=ch.filter(c=>c.trim()).length||1, end=l.end??(l.t+4), dur=Math.max(0.3,end-l.t);
+  let k=0; return ch.map(c=>{ if(!c.trim()) return c===' '?' ':esc(c); const st=l.t+dur*k/n, e=l.t+dur*(k+1)/n; k++; return `<span class="w" data-s="${st.toFixed(2)}" data-e="${e.toFixed(2)}">${esc(c)}</span>`; }).join('');
+}
 function buildLyrics(){
   const w = $('#lyw'); if(!w || !LY) return;
-  w.innerHTML = LY.lines.map((l,i)=>`<div class="ly" data-i="${i}">${esc(l.text)}${l.trans?`<span class="tr2">${esc(l.trans)}</span>`:''}</div>`).join('');
-  w._cur = -2;
+  w.innerHTML = LY.lines.map((l,i)=>`<div class="ly" data-i="${i}" onclick="clickLine(${i})">${spansOf(l)}${l.trans?`<span class="tr2">${esc(l.trans)}</span>`:''}</div>`).join('') + '<div class="gapmark" id="gapm">♪ 間奏</div>';
+  w._cur = -2; w._gap = null;
+}
+function clickLine(i){ if((S.caps||{}).seek){ api().seek_line(i); toast(`從第 ${i+1} 句開始播`); } else toast('這個播放程式不能跳到某一句'); }
+function lyrT(){ let t = S.t; if(t==null) return null; if(S.playing) t += (performance.now()-lastSnapAt)/1000; return t; }
+function curLine(L, t){
+  let i=-1; for(let k=0;k<L.length;k++){ if(L[k].t <= t) i=k; else break; }
+  // 這句已經唱完、下一句還要等一陣子：算間奏，不再把這句當成正在唱
+  const gap = i>=0 && t > (L[i].end ?? L[i].t+6) + 0.4 && (i+1>=L.length || L[i+1].t - t > 2.5);
+  return {i, gap};
+}
+function fillSpans(el, t){
+  for(const sp of el.querySelectorAll('.w')){
+    const st=+sp.dataset.s, e=+sp.dataset.e;
+    if(t>=e){ if(sp.className!=='w d'){ sp.className='w d'; sp.style.removeProperty('--p'); } }
+    else if(t>st){ sp.className='w p'; sp.style.setProperty('--p', ((t-st)/(e-st)*100).toFixed(1)+'%'); }
+    else if(sp.className!=='w'){ sp.className='w'; sp.style.removeProperty('--p'); }
+  }
 }
 function frame(){
   requestAnimationFrame(frame);
   if(page!=='now' || !S.song || !LY) return;
   const w = $('#lyw'); if(!w) return;
   if(!w.children.length) buildLyrics();
-  let t = S.t; if(t==null) return;
-  if(S.playing) t += (performance.now()-lastSnapAt)/1000;
-  const L = LY.lines; let i = -1;
-  for(let k=0;k<L.length;k++){ if(L[k].t <= t) i=k; else break; }
-  if(i !== w._cur){
-    [...w.children].forEach((e,k)=>{ e.className = 'ly' + (k===i?' cur':Math.abs(k-i)>2?' far':''); e.style.setProperty('--p','0%'); });
-    w._cur = i;
-    const box = $('#lyr').clientHeight, el = w.children[Math.max(i,0)];
+  const t = lyrT(); if(t==null) return;
+  const L = LY.lines, {i, gap} = curLine(L, t);
+  const key = i + (gap?'g':'');
+  if(key !== w._cur){
+    [...w.querySelectorAll('.ly')].forEach((e,k)=>{ e.className = 'ly' + (k===i&&!gap?' cur':k===i&&gap?' past':Math.abs(k-i)>2?' far':''); if(!(k===i&&!gap)) e.querySelectorAll('.w').forEach(x=>{x.className='w';x.style.removeProperty('--p');}); });
+    w._cur = key;
+    const gm=$('#gapm'); if(gm) gm.style.display = gap?'block':'none';
+    const box = $('#lyr').clientHeight, el = w.querySelectorAll('.ly')[gap?Math.min(i+1,L.length-1):Math.max(i,0)];
     if(el) w.style.transform = `translateY(${box/2 - el.offsetTop - el.offsetHeight/2}px)`;
   }
-  if(i>=0){ // 逐字填色
-    const l = L[i], el = w.children[i]; let p;
-    if(l.words && l.words.length){ const tot = l.text.length||1; let done=0;
-      for(const [st,du,tx] of l.words){ if(t>=st+du) done+=tx.length; else if(t>st){ done += tx.length*(t-st)/du; break;} else break; }
-      p = done/tot*100;
-    } else { const end = l.end ?? (l.t+4); p = Math.min(100, Math.max(0,(t-l.t)/(end-l.t)*100)); }
-    el.style.setProperty('--p', p.toFixed(1)+'%');
-  }
+  if(i>=0 && !gap) fillSpans(w.querySelectorAll('.ly')[i], t);
   const pb=$('#pb'), pt=$('#pt'); const pos=(S.pos||0)+(S.playing?(performance.now()-lastSnapAt)/1000:0);
   if(pt) pt.textContent = fmt(pos); if(pb && S.song.dur) pb.style.width = Math.min(100,pos/S.song.dur*100)+'%';
 }
@@ -131,7 +149,7 @@ function srcPage(){
   <div class="glass editor" id="editor" tabindex="0" onkeydown="edKey(event)">
     <h3>${ic('edit')}自己校正<span class="pill" style="margin-left:6px">改過的版本以後都優先用</span></h3>
     <p>點一下這個區塊，再邊聽邊按<b>空白鍵</b>：每按一下就把選取的那句對準現在的時間，並跳到下一句。↑↓ 選句子，錯字直接點文字修改。</p>
-    <div class="tls">${ED.map((l,i)=>`<div class="tl ${i===EDI?'on':''} ${l.set?'':'no'}" onclick="EDI=${i};render();$('#editor').focus()"><span class="t">${l.t==null?'--:--.--':fmtMs(l.t-(S.song.offset||0))}</span><span contenteditable="true" onblur="ED[${i}].text=this.textContent">${esc(l.text)}</span><span class="ed">${l.set?(i===EDI?'選取中':'已對準'):'等你按'}</span></div>`).join('')}</div>
+    <div class="tls">${ED.map((l,i)=>`<div class="tl ${i===EDI?'on':''} ${l.set?'':'no'}" onclick="EDI=${i};render();$('#editor').focus()"><span class="t">${l.t==null?'--:--.--':fmtMs(l.t-(S.song.offset||0)-(S.song.vid_off||0))}</span><span contenteditable="true" onblur="ED[${i}].text=this.textContent">${esc(l.text)}</span><span class="ed">${l.set?(i===EDI?'選取中':'已對準'):'等你按'}</span></div>`).join('')}</div>
     <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><button class="btn pri" onclick="edTap()"><span class="key" style="background:rgba(0,0,0,.15);color:#1a0d12">空白鍵</span>對準這句</button>
       <button class="btn" onclick="edShift(-0.5)">整首 −0.5 秒</button><button class="btn" onclick="edShift(0.5)">整首 +0.5 秒</button><button class="btn" onclick="edInit();render()">還原</button><span style="flex:1"></span><button class="btn" onclick="edSave()">${ic('check')}存成我的版本</button></div>
   </div>
@@ -144,11 +162,13 @@ function nowLyrT(){ return S.t==null?null:S.t+(S.playing?(performance.now()-last
 function edTap(){ const t=nowLyrT(); if(t==null){ toast('現在讀不到播放時間'); return; } ED[EDI].t=Math.max(0,t-0.15); ED[EDI].set=true; EDI=Math.min(ED.length-1,EDI+1); render(); $('#editor')&&$('#editor').focus(); }
 function edKey(e){ if(e.target.isContentEditable) return; if(e.code==='Space'){ e.preventDefault(); edTap(); } else if(e.key==='ArrowDown'){ e.preventDefault(); EDI=Math.min(ED.length-1,EDI+1); render(); $('#editor').focus(); } else if(e.key==='ArrowUp'){ e.preventDefault(); EDI=Math.max(0,EDI-1); render(); $('#editor').focus(); } }
 function edShift(v){ ED.forEach(l=>{ if(l.t!=null) l.t=Math.max(0,l.t+v); }); render(); }
-async function edSave(){ document.activeElement&&document.activeElement.blur&&document.activeElement.blur(); const off=S.song.offset||0; const r=await api().save_user_lyric(ED.filter(l=>l.text.trim()).map(l=>({t:(l.t??0)-off, text:l.text}))); toast(r.msg); ED=null; lyKey=''; }
-async function edPaste(){ const r=await api().align_paste($('#paste').value); toast(r.msg); if(r.ok){ const off=(S.song&&S.song.offset)||0; ED=r.lines.map(l=>({t:l.t+off, text:l.text, set:l.ok})); EDI=Math.max(0,ED.findIndex(l=>!l.set)); if(!LY) LY={lines:[],cands:[],source:''}; render(); } }
+async function edSave(){ document.activeElement&&document.activeElement.blur&&document.activeElement.blur(); const off=(S.song.offset||0)+(S.song.vid_off||0); const r=await api().save_user_lyric(ED.filter(l=>l.text.trim()).map(l=>({t:(l.t??0)-off, text:l.text}))); toast(r.msg); ED=null; lyKey=''; }
+async function edPaste(){ const r=await api().align_paste($('#paste').value); toast(r.msg); if(r.ok){ const off=((S.song&&S.song.offset)||0)+((S.song&&S.song.vid_off)||0); ED=r.lines.map(l=>({t:l.t+off, text:l.text, set:l.ok})); EDI=Math.max(0,ED.findIndex(l=>!l.set)); if(!LY) LY={lines:[],cands:[],source:''}; render(); } }
 
 // ---------- 歌曲庫 ----------
 let LIB = [], libLang='', libText='', libFav=false;
+async function delSong(btn, id){ if(!btn.classList.contains('sure')){ btn.classList.add('sure'); btn.textContent='確定刪除？'; setTimeout(()=>{ if(btn.isConnected){ btn.classList.remove('sure'); btn.textContent='刪除'; } },3000); return; } await api().delete_song(id); toast('已刪除'); loadLib(); }
+async function delNF(){ const n = await api().delete_notfound(); toast(n?`已刪除 ${n} 筆找不到歌詞的`:'沒有找不到歌詞的歌'); loadLib(); }
 async function loadLib(){ LIB = await api().songs(libLang, libText, libFav); if(page==='lib') render(); }
 function libPage(){
   const cnt = l => LIB.filter(x=>!l||x.lang===l).length;
@@ -156,11 +176,12 @@ function libPage(){
   <div class="tools"><input class="search" placeholder="搜尋歌名、歌手，或記得的一句歌詞" value="${esc(libText)}" onchange="libText=this.value;loadLib()" style="color:var(--ink);outline:none">
     <div class="seg"><button class="${libLang?'':'on'}" onclick="libLang='';loadLib()">全部</button>${LANGS.map(l=>`<button class="${libLang===l?'on':''}" onclick="libLang='${l}';loadLib()">${l}</button>`).join('')}</div>
     <div class="seg"><button class="${libFav?'on':''}" onclick="libFav=!libFav;loadLib()">${ic('star')}只看收藏</button></div></div>
-  <div class="glass table"><div class="thead"><span></span><span>歌名</span><span>歌手</span><span>語言</span><span>歌詞</span><span>正確度</span><span>熟練度</span><span>聽過</span><span>最後播放</span></div>
+  <div style="display:flex;justify-content:flex-end;margin:-6px 0 10px"><button class="btn sm" onclick="delNF()">${ic('x')}刪除所有找不到歌詞的</button></div>
+  <div class="glass table"><div class="thead"><span></span><span>歌名</span><span>歌手</span><span>語言</span><span>歌詞</span><span>正確度</span><span>熟練度</span><span>聽過</span><span>最後播放</span><span></span></div>
   ${LIB.map(s=>`<div class="trow"><div class="cover" style="width:42px;height:42px"></div><div class="nm"><b>${s.fav?'★ ':''}${esc(s.title)}</b></div><div class="ar">${esc(s.artist)}</div>
     <div><span class="lang">${s.lang||'—'}</span></div><div><span class="pill ${s.user_edited?'info':s.kind?'ok':'bad'}">${s.user_edited?'我校正過':{word:'逐字',line:'逐句',plain:'文字'}[s.kind]||'找不到'}</span></div>
     <div class="num">${s.conf!=null?s.conf+' 分':'—'}</div><div class="meter"><i><b style="width:${s.mastery*20}%"></b></i>${s.mastery*20}%</div>
-    <div class="num">${s.plays} 次</div><div class="num">${new Date(s.last_played*1000).toLocaleDateString('zh-TW')}</div></div>`).join('') || '<div class="empty" style="height:200px">還沒有歌，放一首歌就會自動存進來</div>'}</div>`;
+    <div class="num">${s.plays} 次</div><div class="num">${new Date(s.last_played*1000).toLocaleDateString('zh-TW')}</div><div><button class="del" onclick="delSong(this,${s.id})">刪除</button></div></div>`).join('') || '<div class="empty" style="height:200px">還沒有歌，放一首歌就會自動存進來</div>'}</div>`;
 }
 
 // ---------- 學歌練習 ----------
@@ -194,19 +215,35 @@ function learnPage(){
       <div class="tg">顯示翻譯<div class="switch ${SHOW_TR?'on':''}" onclick="SHOW_TR=!SHOW_TR;render()"></div></div>
       <div style="display:flex;gap:10px;margin-top:4px"><button class="btn" style="flex:1" onclick="setMark(${sel},'ok')">${ic('check')}這句我會了</button><button class="btn" style="flex:1" onclick="setMark(${sel},'hard')">${ic('flag')}標成難句</button></div>
       <div style="display:flex;gap:10px"><button class="btn" style="flex:1" ${caps.seek?'':'disabled'} onclick="api().seek_line(${sel})">${ic('redo')}從這句開始播</button></div>
+      <div style="display:flex;gap:10px"><button class="btn" style="flex:1" onclick="abSet(${sel},'a')">${ic('ab')}這句設為 A 點</button><button class="btn" style="flex:1" onclick="abSet(${sel},'b')">${ic('ab')}這句設為 B 點</button>${S.ab?`<button class="btn" onclick="abClear()">取消循環</button>`:''}</div>
       <div style="margin-top:6px"><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--ink2);margin-bottom:8px"><span>整首進度</span><span>已會 ${okN} 句．共 ${n} 句</span></div>
         <div class="meter"><i style="height:8px;width:100%"><b style="width:${n?okN/n*100:0}%"></b></i></div></div>
       <div style="font-size:12px;color:var(--ink3);line-height:1.6;margin-top:4px">${romanNote}${romanNote?'<br>':''}點句子選取、點兩下從那句開始播；點右邊標籤切換練習狀態</div>
     </div>
   </div>`;
 }
+async function abSet(i,w){ const r=await api().ab_set(i,w); toast(r.msg); }
+async function abClear(){ if(S.ab){ await api().ab(); if(S.ab&&S.ab[1]==null) await api().ab(); } toast('已取消 A-B 循環'); }
 async function cycleMark(i){ const cur=((INFO&&INFO.marks)||{})[i]||''; const nx={'':'practice',practice:'ok',ok:'',hard:'practice'}[cur]; await api().set_mark(i,nx); loadInfo(); }
 async function setMark(i,v){ const cur=((INFO&&INFO.marks)||{})[i]||''; await api().set_mark(i, cur===v?'':v); loadInfo(); }
 async function drill(i){ const r=await api().drill_start(i,LREP,LGAP); toast(r.msg); }
 
 // ---------- 設定 ----------
 let DEV = {out:[], in:[], apps:[]}, SCAN = null, AMSG = '';
-let HK = [];
+let HK = [], HKREC = null;
+function hkRec(a){ HKREC = a; render(); }
+window.addEventListener('keydown', async e => {
+  if(!HKREC) return; e.preventDefault();
+  if(['Control','Alt','Shift','Meta'].includes(e.key)) return;
+  if(e.key==='Escape'){ HKREC=null; render(); return; }
+  const m=[]; if(e.ctrlKey) m.push('CTRL'); if(e.altKey) m.push('ALT'); if(e.shiftKey) m.push('SHIFT');
+  if(!m.length){ toast('要按住 Ctrl、Alt 或 Shift 其中一個再按'); return; }
+  const k = {ArrowLeft:'LEFT',ArrowRight:'RIGHT',ArrowUp:'UP',ArrowDown:'DOWN',' ':'SPACE',Home:'HOME',End:'END',PageUp:'PAGEUP',PageDown:'PAGEDOWN'}[e.key] || (e.code.startsWith('Key')?e.code.slice(3):e.code.startsWith('Digit')?e.code.slice(5):/^F\d+$/.test(e.key)?e.key:null);
+  if(!k){ toast('這個鍵不能用，換一個'); return; }
+  const act=HKREC; HKREC=null; HK = await api().set_hotkey(act, [...m,k].join('+'));
+  const it = HK.find(x=>x.action===act); toast(it && it.ok ? '已改好' : '這組被別的程式佔用了，換一組試試'); render();
+});
+async function setOv(k,v){ cfg[k]=v; await api().set(k,v); await api().overlay_apply(); render(); }
 async function loadSet(){ cfg = await api().settings(); DEV = await api().devices(); HK = await api().hotkey_list(); render(); }
 async function setIn(v){ cfg.in_dev=v; await api().set_input(v); AMSG=''; render(); }
 function setKey(k,v){ cfg[k]=v; api().set(k,v); render(); }
@@ -243,13 +280,18 @@ function setPage(){
       <div class="tg">簡體歌詞轉成繁體<div class="switch ${cfg.trad!==false?'on':''}" onclick="setKey('trad',${cfg.trad===false})"></div></div>
       <div class="tg">播過的歌自動存進歌曲庫<div class="switch ${cfg.autosave!==false?'on':''}" onclick="setKey('autosave',${cfg.autosave===false})"></div></div></div>
     <div class="glass sec"><h3>${ic('monitor')}桌面歌詞</h3>
+      <div class="kv"><span>背景</span><div class="seg"><button class="${(cfg.ov_bg||'color')==='none'?'on':''}" onclick="setOv('ov_bg','none')">透明（只有字）</button><button class="${(cfg.ov_bg||'color')==='color'?'on':''}" onclick="setOv('ov_bg','color')">色塊</button></div></div>
+      ${(cfg.ov_bg||'color')==='color'?`<div class="kv"><span>背景顏色</span><div style="display:flex;gap:8px;align-items:center">${['#101018','#000000','#1b2a4a','#3a1430','#ffffff'].map(c=>`<span class="sw ${(cfg.ov_bg_color||'#101018')===c?'on':''}" style="background:${c}" onclick="setOv('ov_bg_color','${c}')"></span>`).join('')}<input type="color" value="${cfg.ov_bg_color||'#101018'}" onchange="setOv('ov_bg_color',this.value)"></div></div>
+      <div class="kv"><span>背景透明度</span><div style="display:flex;gap:10px;align-items:center"><input type="range" min="0" max="100" value="${Math.round((cfg.ov_opacity??0.55)*100)}" oninput="this.nextElementSibling.textContent=this.value+'%'" onchange="setOv('ov_opacity',this.value/100)"><b style="min-width:44px">${Math.round((cfg.ov_opacity??0.55)*100)}%</b></div></div>`:''}
+      <div class="kv"><span>唱到的字的顏色</span><div style="display:flex;gap:8px;align-items:center">${['#ffb15c','#ff5e7e','#4ee6a4','#69c7ff','#ffe45c'].map(c=>`<span class="sw ${(cfg.ov_color||'#ffb15c')===c?'on':''}" style="background:${c}" onclick="setOv('ov_color','${c}')"></span>`).join('')}</div></div>
+      <div class="tg">字加黑色描邊（背景透明時比較看得清楚）<div class="switch ${cfg.ov_outline!==false?'on':''}" onclick="setOv('ov_outline',${cfg.ov_outline===false})"></div></div>
       <div class="kv"><span>字體大小</span><div class="stepper"><button onclick="setKey('ov_font',Math.max(20,(cfg.ov_font||40)-4))">−</button><b>${cfg.ov_font||40}</b><button onclick="setKey('ov_font',Math.min(96,(cfg.ov_font||40)+4))">+</button></div></div>
-      <div class="kv"><span>背景透明度</span><div class="stepper"><button onclick="setKey('ov_opacity',Math.max(0,+((cfg.ov_opacity??0.55)-0.1).toFixed(2)))">−</button><b>${Math.round((cfg.ov_opacity??0.55)*100)}%</b><button onclick="setKey('ov_opacity',Math.min(1,+((cfg.ov_opacity??0.55)+0.1).toFixed(2)))">+</button></div></div>
       <div class="kv"><span>顯示幾行</span><div class="seg"><button class="${(cfg.ov_lines||2)==1?'on':''}" onclick="setKey('ov_lines',1)">單行</button><button class="${(cfg.ov_lines||2)==2?'on':''}" onclick="setKey('ov_lines',2)">雙行</button></div></div>
       <div style="display:flex;gap:10px;margin-top:10px"><button class="btn" onclick="overlay()">${ic('monitor')}開／關桌面歌詞</button><button class="btn" onclick="lockOv()">${ic('lock')}鎖定／解鎖</button></div>
-      <div class="memo">鎖定後滑鼠可以直接點到下面的視窗；要再拖動時按 Ctrl+Alt+K 解鎖。字體大小和行數重開桌面歌詞後生效。</div></div>
+      <div class="memo">背景、顏色、透明度改了馬上生效；字體大小和行數重開桌面歌詞後生效。鎖定後滑鼠可以直接點到下面的視窗，要再拖動時用快速鍵解鎖。歌詞太長會自動縮小，再放不下就換行，不會被截掉。</div></div>
     <div class="glass sec"><h3>${ic('keyb')}快速鍵（在別的程式裡也能按）</h3>
-      ${HK.map(h=>`<div class="tg">${esc(h.desc)}<span>${h.keys.map(k=>`<span class="key">${esc(k)}</span>`).join(' ')}${h.ok===false?' <em style="color:var(--bad);font-style:normal;font-size:12px">被別的程式佔用</em>':''}</span></div>`).join('')}</div></div>`;
+      <div class="memo" style="margin-bottom:8px">點按鍵就可以改，再按下新的組合（至少要有 Ctrl、Alt 或 Shift 其中一個）。</div>
+      ${HK.map(h=>`<div class="tg">${esc(h.desc)}<span class="hkbtn ${HKREC===h.action?'rec':''}" onclick="hkRec('${h.action}')">${HKREC===h.action?'請按下新的組合鍵…':h.keys.map(k=>`<span class="key">${esc(k)}</span>`).join(' ')}${h.ok===false&&HKREC!==h.action?' <em style="color:var(--bad);font-style:normal;font-size:12px">被別的程式佔用，點這裡改</em>':''}</span></div>`).join('')}</div></div>`;
 }
 
 // ---------- 關於 ----------
@@ -260,7 +302,7 @@ function aboutPage(){
   if(!AB) return '<div class="top"><h1>關於</h1></div>';
   const b = AB.build||{};
   return `<div class="top"><h1>關於</h1></div><div class="about">
-    <div class="glass sec ahead"><div class="logo big">${ic('note')}</div><div><h2>${esc(AB.app)}</h2><p class="slogan">聽到就會唱</p>
+    <div class="glass sec ahead"><img class="logo big img" src="logo.png" alt=""><div><h2>${esc(AB.app)}</h2><p class="slogan">聽到就會唱</p>
       <div class="kv"><span>版本</span><b>v${esc(AB.version)}</b><span>建置日期</span><b>${esc(b.date||'開發版')}</b><span>程式碼版本</span><b>${esc((b.sha||'—').slice(0,7))}</b><span>歌聲比對</span><b>${esc(AB.asr==='cuda'?'顯示卡模式':AB.asr==='cpu'?'處理器模式':AB.asr||'—')}</b><span>資料存放位置</span><b class="path">${esc(AB.data_dir)}</b></div></div></div>
     <div class="glass sec notice"><h3>${ic('shield')}使用聲明</h3><p class="em">本軟體僅供個人免費使用，不得販售或用於任何營利用途。</p><pre>${esc(AB.terms)}</pre></div>
     <div class="glass sec"><h3>${ic('list')}版本紀錄</h3><div class="log">${mdLite(AB.changelog)}</div></div>
@@ -295,4 +337,5 @@ async function overlay(){ const on = await api().toggle_overlay(); toast(on?'桌
 async function lockOv(){ const on = await api().lock_overlay(); toast(on?'桌面歌詞已鎖定，滑鼠可點到下面的視窗':'桌面歌詞已解鎖（或還沒開啟）'); }
 document.body.insertAdjacentHTML('beforeend','<div class="toast" id="toast"></div>');
 window.addEventListener('pywebviewready', ()=>{ render(); });
+window.addEventListener('resize', ()=>{ const w=$('#lyw'); if(w) w._cur=-2; });
 render(); requestAnimationFrame(frame);

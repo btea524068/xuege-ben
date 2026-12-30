@@ -92,9 +92,12 @@ svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stro
   -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%)}
 .ly{font-size:25px;font-weight:600;color:var(--ink3);padding:9px 0;transition:.4s;filter:blur(.3px)}
 .ly.far{font-size:21px;color:var(--ink4);filter:blur(1.2px)}
-.ly.cur{font-size:48px;font-weight:800;letter-spacing:1px;filter:none;padding:16px 0 4px;
-  background:linear-gradient(90deg,var(--a1) 0,var(--a2) var(--p,55%),rgba(255,255,255,.92) var(--p,55%),rgba(255,255,255,.92) 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(255,140,110,.18)}
+.ly.cur{font-size:48px;font-weight:800;letter-spacing:1px;filter:none;padding:16px 0 4px;color:rgba(255,255,255,.92);text-shadow:0 0 40px rgba(255,140,110,.18)}
+/* 一個字一個字填色：換行也只亮唱到的字 */
+.ly.cur .w.d{color:var(--a1);background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ly.cur .w.p{background:linear-gradient(90deg,var(--a2) 0,var(--a2) var(--p,0%),rgba(255,255,255,.92) var(--p,0%));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ly.past{color:var(--ink3)}
+.gapmark{display:none;font-size:18px;color:var(--ink3);letter-spacing:4px;padding:8px 0;order:0}
 .ly.tr{font-size:16px;color:var(--ink2);font-weight:400;padding:0 0 14px}
 .ly.gap{font-size:14px;color:var(--ink3);letter-spacing:4px}
 .ly.gap::before,.ly.gap::after{content:"·  ·  ·";margin:0 10px;color:var(--ink4)}
@@ -137,7 +140,7 @@ svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stro
 .seg button.on{background:var(--glass2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 .seg button em{font-style:normal;font-size:11px;color:var(--ink3);margin-left:5px}
 .table{overflow:hidden}
-.thead,.trow{display:grid;grid-template-columns:46px 2.3fr 1.3fr 80px 128px 120px 150px 64px 108px;align-items:center;gap:12px;padding:0 18px}
+.thead,.trow{display:grid;grid-template-columns:46px minmax(0,2.3fr) minmax(0,1.3fr) 70px 100px 80px 130px 60px 96px 92px;align-items:center;gap:12px;padding:0 18px}
 .thead{height:44px;font-size:12.5px;color:var(--ink3);border-bottom:1px solid var(--line)}
 .trow{height:62px;border-bottom:1px solid rgba(255,255,255,.045);font-size:14px}
 .trow:hover{background:rgba(255,255,255,.035)}
@@ -334,3 +337,20 @@ textarea.paste{min-height:140px}
   .bar{grid-template-columns:auto auto auto;gap:10px;padding:0 14px}
   .bar .offset span{font-size:12px}
 }
+
+/* 歌曲庫：長標題不撐破表格；刪除 */
+.trow .nm,.trow .ar{min-width:0;overflow:hidden}
+.trow .nm b,.trow .ar{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.del{border:1px solid var(--line);background:transparent;color:var(--ink3);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:12.5px}
+.del:hover,.del.sure{color:#fff;background:var(--bad);border-color:var(--bad)}
+.hkbtn{cursor:pointer;border:1px dashed transparent;border-radius:8px;padding:2px 4px}
+.hkbtn:hover{border-color:var(--line)}
+.hkbtn.rec{border-color:var(--a1)}
+
+.logo.img{background:none;padding:0;object-fit:cover;box-shadow:0 6px 18px rgba(120,80,255,.35)}
+
+.sw{width:22px;height:22px;border-radius:6px;border:2px solid rgba(255,255,255,.25);cursor:pointer;display:inline-block}
+.sw.on{border-color:#fff;box-shadow:0 0 0 2px var(--a1)}
+input[type=range]{accent-color:var(--a1);width:160px}
+input[type=color]{width:30px;height:24px;border:0;background:none;padding:0;cursor:pointer}
+@media (max-width:1320px){ .thead,.trow{grid-template-columns:40px minmax(0,2fr) minmax(0,1.2fr) 60px 90px 70px 54px 90px} .thead>:nth-child(7),.trow>:nth-child(7),.thead>:nth-child(9),.trow>:nth-child(9){display:none} }

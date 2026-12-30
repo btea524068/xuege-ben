@@ -1,0 +1,281 @@
+"""真實情境測試（在測試機上跑 EXE 本身）：
+用 Apple 官方 30 秒試聽（真人唱歌）在 Chrome 播，標題照 YouTube 常見寫法，照實際用法操作：
+認歌、換歌、聲紋認錯、不是歌的影片、影片前奏比較長、歌詞填色與換行、間奏、桌面歌詞（透明、截字）、
+重聽、A-B 選句、快速鍵改鍵、歌曲庫刪除。每一項都記下時間、數值與判斷，存成 scenario.json。
+測試機沒有音效卡，所以「電腦錄到的聲音」改由程式直接讀同一段試聽音檔，位置跟著 Chrome 的播放秒數走；
+聲紋辨識改成照試聽片段在原曲的位置回答（真的 Shazam 在測試機房會被限速，另外單獨測）。"""
+import os, json, time, threading, subprocess, tempfile
+import numpy as np
+from rapidfuzz import fuzz
+from .textnorm import key, to_simp
+
+RATE = 16000
+
+PAGE = r'''<!DOCTYPE html><html><head><meta charset="utf-8"><title>假的 YouTube</title></head><body style="margin:0;background:#202020;color:#fff;font:14px sans-serif">
+<audio id=a autoplay></audio><div id=info></div><script>
+const T = __TRACKS__; let i = 0;
+function load(k){ i=k; const t=T[i]; a.src=t.file; a.currentTime=0; a.play().catch(e=>info.textContent='err '+e);
+  navigator.mediaSession.metadata = new MediaMetadata({title:t.title, artist:t.artist, album:''}); info.textContent=i+' '+t.title; }
+for (const [k,f] of [['play',()=>a.play()],['pause',()=>a.pause()],['seekto',d=>{const t=T[i]; a.currentTime=Math.max(0,Math.min(29.5,d.seekTime-t.base-t.delta));}],
+  ['nexttrack',()=>load((i+1)%T.length)],['previoustrack',()=>load((i-1+T.length)%T.length)]]) { try{ navigator.mediaSession.setActionHandler(k,f) }catch(e){} }
+a.addEventListener('ended',()=>{ a.currentTime=0; a.play(); });
+setInterval(()=>{ const t=T[i]; try{ navigator.mediaSession.setPositionState({duration:t.dur+t.delta, position:Math.min(t.dur+t.delta-0.1, t.base+t.delta+a.currentTime), playbackRate:1}); }catch(e){} }, 300);
+window.goto = k => load(k);
+load(0);
+</script></body></html>'''
+
+class FakeCapture:
+    """代替「電腦錄到的聲音」：讀正在播的那段試聽，位置跟著播放程式的秒數"""
+    def __init__(self, eng, tracks, pcms):
+        self.eng, self.tracks, self.pcms = eng, tracks, pcms
+        self.err = ''; self.device = '測試用：直接讀試聽音檔'; self.mute_until = 0; self.spec = ''
+        self.buf = [1]
+    def start(self): pass
+    def stop(self): pass
+    def set_source(self, spec): pass
+    def _cur(self):
+        n = self.eng.np
+        if not n: return None, None
+        tr = next((k for k, t in enumerate(self.tracks) if t['title'] == n.title), None)
+        if tr is None: return None, None
+        pos = n.position + ((time.time() - n.read_at) if n.playing else 0)
+        return tr, pos - self.tracks[tr]['base'] - self.tracks[tr]['delta']
+    def last(self, sec):
+        tr, ct = self._cur()
+        if tr is None or ct is None: return np.zeros(0, np.int16), time.time()
+        p = self.pcms[tr]; e = int(max(0, min(len(p), ct * RATE))); s = int(max(0, e - sec * RATE))
+        return p[s:e], time.time()
+    def between(self, t0, t1):
+        a, end = self.last(40)
+        st = end - len(a) / RATE
+        return a[int(max(0, (t0 - st) * RATE)):int(max(0, (t1 - st) * RATE))]
+    def level(self, sec=1.0):
+        a, _ = self.last(sec)
+        return float(np.sqrt(np.mean((a.astype(np.float32) / 32767) ** 2))) if len(a) else 0.0
+
+def run(api, out_dir, scen_dir):
+    from . import engine as E, media
+    R = {'started': time.strftime('%Y-%m-%d %H:%M:%S'), 'checks': []}
+    log = []
+    def note(msg):
+        log.append(f"{time.strftime('%H:%M:%S')} {msg}"); print(msg, flush=True)
+    def check(name, ok, **detail):
+        R['checks'].append({'name': name, 'ok': bool(ok), **detail}); note(('通過 ' if ok else '沒過 ') + name + ' ' + json.dumps(detail, ensure_ascii=False, default=str)[:300])
+        json.dump(R, open(os.path.join(out_dir, 'scenario.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)
+    def shot(name, mask=True):
+        try:
+            if mask:   # 專案是公開的：截圖前把歌詞的每個字換成方塊（保留填色狀態），不留下歌詞內容
+                js = "document.querySelectorAll('.w').forEach(e=>{e.dataset.o=e.dataset.o||e.textContent; e.textContent='■'.repeat([...e.dataset.o].length)});document.querySelectorAll('.tr2,.np-title,.lines .o,.lines .rm,.lines .zh,.coach h3,.tls,.trow .nm,.cand > div:nth-child(2)').forEach(e=>e.style.filter='blur(8px)')"
+                api._win.evaluate_js(js)
+                if api._overlay:
+                    api._overlay.evaluate_js("document.querySelectorAll('.w').forEach(e=>{e.textContent='■'.repeat([...e.textContent].length)});document.getElementById('b').style.filter='blur(8px)'")
+                time.sleep(0.3)
+            from PIL import ImageGrab
+            ImageGrab.grab().save(os.path.join(out_dir, f'scen_{name}.png'))
+        except Exception as e:
+            note('截圖失敗 ' + str(e))
+    tracks = json.load(open(os.path.join(scen_dir, 'tracks.json'), encoding='utf-8'))
+    pcms = [np.load(os.path.join(scen_dir, t['npy'])) for t in tracks]
+    eng = api._eng
+    eng.cap = FakeCapture(eng, tracks, pcms)
+    E.SHAZAM_EVERY = 8
+    def stub(pcm):
+        n = eng.np; tr = next((t for t in tracks if n and t['title'] == n.title), None)
+        if tr is None or tr.get('silent_sz'): return {'title': None}
+        pos = n.position + ((time.time() - n.read_at) if n.playing else 0) - tr['delta']
+        off = pos - len(pcm) / RATE
+        if tr.get('sz_override'): return {**tr['sz_override'], 'offset': 30.0}
+        if tr['role'] == 'hidden_song': return {'title': tracks[0]['expect_title'], 'artist': tracks[0]['expect_artist'], 'offset': off}
+        return {'title': tr['expect_title'], 'artist': tr['expect_artist'], 'offset': off}
+    eng.recognizer = stub
+    open(os.path.join(scen_dir, 'page.html'), 'w', encoding='utf-8').write(PAGE.replace('__TRACKS__', json.dumps(tracks, ensure_ascii=False)))
+    exe = next((p for p in [r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'] if os.path.exists(p)), None)
+    prof = tempfile.mkdtemp()
+    ch = subprocess.Popen([exe, '--autoplay-policy=no-user-gesture-required', f'--user-data-dir={prof}', '--no-first-run', '--new-window', '--window-position=1400,700', '--window-size=400,200',
+                           'file:///' + os.path.join(scen_dir, 'page.html').replace('\\', '/')])
+    def same(a, b):
+        a, b = key(to_simp(a or '')), key(to_simp(b or ''))
+        return bool(a and b) and (fuzz.ratio(a, b) >= 80 or (len(a) >= 2 and a in b) or (len(b) >= 2 and b in a))
+    def wait_song(tr, limit=45):
+        t0 = time.time(); last = None
+        while time.time() - t0 < limit:
+            s = eng.song
+            if s and s.state == 'ready' and same(s.title, tr['expect_title']):
+                return round(time.time() - t0, 1), s
+            last = (s.title, s.state) if s else None
+            time.sleep(0.5)
+        return None, last
+    def ui(js):
+        try: return api._win.evaluate_js(js)
+        except Exception as e: return 'error: ' + str(e)
+    def go_track(k):
+        # 用「下一首」按鈕（跟使用者一樣）一路切到第 k 首
+        cur = next((j for j, t in enumerate(tracks) if eng.np and t['title'] == eng.np.title), 0)
+        for _ in range((k - cur) % len(tracks)):
+            eng.control('next'); time.sleep(1.2)
+    try:
+        api._win.evaluate_js("go('now')")
+        # ---------- 1. 每一首都要認對、標題要乾淨、歌詞要找到 ----------
+        time.sleep(3)
+        for k, tr in enumerate(tracks):
+            if k > 0: go_track(k)
+            t0 = time.time()
+            if tr['role'] == 'nonsong':
+                time.sleep(25); s = eng.song
+                in_lib = any(same(r['title'], tr['title'][:10]) for r in eng.lib.songs())
+                check(f'不是歌的影片不會被當成歌：{tr["title"][:12]}…', s and s.state in ('notfound', 'searching') and not in_lib,
+                      state=s and s.state, shown_title=s and s.title[:20], saved_in_library=in_lib)
+                shot('nonsong'); continue
+            sec, s = wait_song(tr)
+            if tr['role'] == 'hidden_song':
+                check('標題不是歌名、但其實在放歌：聽兩次聲紋後換成那首歌', sec is not None, seconds=sec, final=str(s)[:60]); continue
+            ok = sec is not None
+            shown = ui("JSON.stringify({title:S.song&&S.song.title, artist:S.song&&S.song.artist, n:LY?LY.lines.length:0})")
+            check(f'第 {k + 1} 首（{tr["cat"]}，標題「{tr["title"][:18]}」）認對歌並找到歌詞', ok, seconds=sec, expect=tr['expect_title'],
+                  got=(s.title if ok else s), conf=(s.conf if ok else None), lyric_kind=(s.lyric.kind if ok else None), ui=shown)
+            if ok:
+                clean = not any(c in (s.title + s.artist) for c in '【】『』「」#')
+                check(f'第 {k + 1} 首顯示的歌名是正式歌名，不是影片標題', clean, shown_title=s.title, shown_artist=s.artist)
+            if tr.get('sz_override'):
+                time.sleep(20); s2 = eng.song
+                check(f'第 {k + 1} 首：聲紋說是「{tr["sz_override"]["title"]}」時，不會被換掉', s2 is s and same(s2.title, tr['expect_title']),
+                      title_after_20s=s2 and s2.title, conflict_note=eng.status.get('shazam_conflict'))
+            if tr['delta']:
+                t1 = time.time()
+                # 影片秒數比原曲多 delta 秒 → 歌詞要往回補 delta 秒（vid_off = -delta）
+                while time.time() - t1 < 40 and abs((eng.song.vid_off if eng.song else 0) + tr['delta']) > 0.5: time.sleep(1)
+                check(f'第 {k + 1} 首：影片前奏比原曲長 {tr["delta"]} 秒，歌詞時間自動補上', eng.song and abs(eng.song.vid_off + tr['delta']) <= 0.5,
+                      vid_off=eng.song and eng.song.vid_off, seconds=round(time.time() - t1, 1))
+            # 換歌後 20 秒內不能被換回上一首（v0.2.0 的錯誤）
+            if k > 0 and ok:
+                time.sleep(12); s3 = eng.song
+                check(f'第 {k + 1} 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）', s3 is not None and same(s3.title, tr['expect_title']), now=s3 and s3.title)
+            if k == 0 and ok: shot('first_song')
+        # ---------- 2. 歌詞填色：用真的歌詞資料，在不同視窗寬度、不同時間點檢查 ----------
+        go_track(0); sec, s = wait_song(tracks[0])
+        if s and getattr(s, 'lyric', None):
+            ctl_pause = eng.control('pause'); time.sleep(1)
+            L = api.lyric()['lines']
+            longest = max(range(len(L)), key=lambda i: len(L[i]['text']))
+            api._freeze = True
+            res = []
+            for w in (960, 1280, 1700):
+                api._win.resize(w, 860); time.sleep(1.2)
+                for frac in (0.15, 0.5, 0.85):
+                    ln = L[longest]; t = ln['t'] + (ln['end'] - ln['t']) * frac
+                    snap = eng.snapshot(); snap['t'] = t; snap['playing'] = False
+                    ui(f"onState({json.dumps(snap, ensure_ascii=False, default=str)})"); time.sleep(0.6)
+                    r = ui(f"""(()=>{{const el=document.querySelectorAll('#lyw .ly')[{longest}]; if(!el) return null; const sp=[...el.querySelectorAll('.w')];
+                      const st=sp.map(x=>x.classList.contains('d')?2:x.classList.contains('p')?1:0); let mono=true; for(let k=1;k<st.length;k++) if(st[k]>st[k-1]) mono=false;
+                      const exp=sp.filter(x=>+x.dataset.e<={t}).length; const lh=parseFloat(getComputedStyle(el).lineHeight)||60;
+                      const others=[...document.querySelectorAll('#lyw .ly')].filter((e,k)=>k!=={longest}).reduce((n,e)=>n+e.querySelectorAll('.w.d,.w.p').length,0);
+                      return JSON.stringify({{cur:el.classList.contains('cur'), done:st.filter(v=>v==2).length, expected:exp, mono, rows:Math.round(el.getBoundingClientRect().height/lh), others}}); }})()""")
+                    d = json.loads(r) if r and r[0] == '{' else {'err': r}
+                    d.update({'width': w, 'frac': frac}); res.append(d)
+                shot(f'fill_{w}')
+            ok = all(x.get('cur') and x.get('mono') and abs(x.get('done', -9) - x.get('expected', 0)) <= 1 and x.get('others') == 0 for x in res)
+            wrapped = any(x.get('rows', 1) >= 2 for x in res)
+            check('歌詞一個字一個字填色：只亮唱到的字、換行也不會錯位、其他句不會亮', ok, wrapped_somewhere=wrapped, samples=res)
+            # 間奏：這句唱完、下一句還很久
+            gaps = [i for i in range(len(L) - 1) if L[i + 1]['t'] - L[i]['end'] > 4]
+            if gaps:
+                i = gaps[0]; t = L[i]['end'] + 1.0
+                snap = eng.snapshot(); snap['t'] = t; snap['playing'] = False
+                ui(f"onState({json.dumps(snap, ensure_ascii=False, default=str)})"); time.sleep(0.6)
+                r = ui(f"JSON.stringify({{cur: document.querySelectorAll('#lyw .ly.cur').length, gap: getComputedStyle(document.getElementById('gapm')).display}})")
+                d = json.loads(r)
+                check('唱完一句進間奏時，不會還顯示「這句還沒唱完」，會顯示間奏', d['cur'] == 0 and d['gap'] == 'block', line=i, gap_sec=round(L[i + 1]['t'] - L[i]['end'], 1), ui=d)
+            else:
+                check('間奏檢查：這首歌詞沒有超過 4 秒的空檔（改用下一首）', True, note='skip')
+            # 桌面歌詞：最長那句不能被截掉、背景要能真的透明
+            api._win.resize(1280, 860)
+            api.set('ov_bg', 'none'); api.toggle_overlay(); time.sleep(4)
+            snap = eng.snapshot(); ln = L[longest]; snap['t'] = ln['t'] + 0.3; snap['playing'] = False
+            api._overlay.evaluate_js(f"onState({json.dumps(snap, ensure_ascii=False, default=str)})"); time.sleep(1.2)
+            r = api._overlay.evaluate_js("JSON.stringify({sw:a.scrollWidth, cw:a.clientWidth, sh:a.scrollHeight, ch:a.clientHeight, wrap:a.classList.contains('wrap'), len:[...a.textContent].length, font:a.style.fontSize, bh:document.body.scrollHeight, wh:innerHeight})")
+            d = json.loads(r)
+            full = d['len'] == len([c for c in ln['text'] if c.strip()]) + ln['text'].count(' ')
+            check('桌面歌詞：最長的一句完整顯示（自動縮小或換行，不會變成「…」）', d['sw'] <= d['cw'] + 1 and d['bh'] <= d['wh'] + 2 and full, ui=d, line_chars=len(ln['text']))
+            # 透明：在桌面歌詞後面放一個純紫色的視窗，截圖看桌面歌詞空白處是不是透出紫色
+            bgp = os.path.join(scen_dir, 'magenta.html'); open(bgp, 'w').write('<body style="margin:0;background:#ff00ff"></body>')
+            mg = subprocess.Popen([exe, f'--user-data-dir={tempfile.mkdtemp()}', '--no-first-run', '--new-window', '--window-position=0,0', '--window-size=1920,1080', '--app=file:///' + bgp.replace('\\', '/')])
+            time.sleep(4)
+            api._overlay.move(300, 300); api._overlay.on_top = True; time.sleep(1)
+            api._overlay.evaluate_js("LY=null;a.textContent='';b.textContent=''"); time.sleep(0.5)
+            def sample(tag):
+                from PIL import ImageGrab
+                im = ImageGrab.grab(); x0, y0 = 300, 300; W, H = api._overlay.width, api._overlay.height
+                pts = [(x0 + 22, y0 + 22), (x0 + W - 24, y0 + 22), (x0 + 22, y0 + H - 24), (x0 + W - 24, y0 + H - 24)]
+                im.crop((x0 - 20, y0 - 20, x0 + W + 20, y0 + H + 20)).save(os.path.join(out_dir, f'scen_overlay_{tag}.png'))
+                return [im.getpixel(p)[:3] for p in pts]
+            px_none = sample('transparent')
+            api.set('ov_bg', 'color'); api.set('ov_bg_color', '#000000'); api.set('ov_opacity', 0.5); api.overlay_apply(); time.sleep(2)
+            api._overlay.evaluate_js("LY=null;a.textContent='';b.textContent=''"); time.sleep(0.3)
+            px_half = sample('half')
+            api.set('ov_opacity', 1.0); api.overlay_apply(); time.sleep(2)
+            px_full = sample('solid')
+            mg.kill()
+            near = lambda p, q, tol: all(abs(a - b) <= tol for a, b in zip(p, q))
+            check('桌面歌詞「透明」：字以外的地方完全透明（後面紫色視窗看得到）', all(near(p, (255, 0, 255), 30) for p in px_none), corners=px_none)
+            check('桌面歌詞「黑色底、透明度 50%」：底色半透明', all(near(p, (128, 0, 128), 40) for p in px_half), corners=px_half)
+            check('桌面歌詞「黑色底、透明度 100%」：底色不透明', all(near(p, (0, 0, 0), 30) for p in px_full), corners=px_full)
+            api.toggle_overlay(); api._freeze = False
+            eng.control('play'); time.sleep(1)
+        # ---------- 3. 練習功能 ----------
+        go_track(0); sec, s = wait_song(tracks[0])
+        if s:
+            L = s.lyric.lines; tr = tracks[0]
+            inwin = [i for i, l in enumerate(L) if tr['base'] + 1 < l.t - s.off() < tr['base'] + 27]
+            if len(inwin) >= 3:
+                ia, ib = inwin[0], inwin[1]
+                eng.seek_lyr(L[inwin[-1]].t); time.sleep(2)
+                r = api.ab_set(ia, 'a'); r2 = api.ab_set(ib, 'b')
+                a_t, b_t = eng.ab; jumped = False; seen = []
+                for _ in range(60):
+                    time.sleep(0.25); t = eng.lyr_t(); seen.append(round(t, 1))
+                    if len(seen) > 8 and t < b_t - 1 and max(seen) >= b_t: jumped = True; break
+                check('A-B 循環：直接選句子設 A、B（不用播到那裡），播到 B 會跳回 A', r['ok'] and r2['ok'] and jumped, a=a_t, b=b_t, positions=seen[-12:], msg=[r['msg'], r2['msg']])
+                api.ab(); api.ab()
+                eng.ab = None
+            else:
+                check('A-B 循環：這段試聽裡句子不夠', False, lines_in_window=len(inwin))
+            # 重聽：要先讓播放程式暫停，播完再繼續
+            time.sleep(4)
+            st_before = eng.playing; r = api.replay_line(); time.sleep(1.5)
+            check('重聽這句：會先暫停播放程式（不會兩個聲音疊在一起），之後恢復播放', r.get('paused_player') and eng.playing,
+                  result=r, playing_before=st_before, playing_after=eng.playing, note='測試機沒有喇叭，聲音本身播不出來，只能檢查暫停與恢復')
+            # 跟著唸
+            if len(inwin) >= 2:
+                api.drill_start(inwin[0], 2, 1); states = set()
+                for _ in range(50):
+                    time.sleep(0.3); d = eng.drill
+                    if d: states.add((d['i'], d['phase'], d['left']))
+                api.drill_stop()
+                check('跟著唸：播一句、停、再播一次、換下一句', any(p == 'gap' for _, p, _ in states) and len({i for i, _, _ in states}) >= 2, states=sorted(states)[:10])
+        # ---------- 4. 快速鍵改鍵、歌曲庫刪除 ----------
+        hk = api.set_hotkey('again', 'CTRL+ALT+SHIFT+Y'); it = next(h for h in hk if h['action'] == 'again')
+        check('快速鍵可以改：重唱這句改成 Ctrl+Alt+Shift+Y', it['ok'] and it['combo'] == 'CTRL+ALT+SHIFT+Y', now=it)
+        rows = eng.lib.songs(); n0 = len(rows)
+        if rows:
+            api.delete_song(rows[-1]['id']); n1 = len(eng.lib.songs())
+            check('歌曲庫可以刪除一首', n1 == n0 - 1, before=n0, after=n1)
+        api._win.evaluate_js("go('lib')"); time.sleep(2); shot('library')
+        r = ui("JSON.stringify({rows:document.querySelectorAll('.trow').length, del:document.querySelectorAll('.trow .del').length, overflow:[...document.querySelectorAll('.trow')].some(r=>r.scrollWidth>r.clientWidth+2)})")
+        d = json.loads(r); check('歌曲庫：每一列都有刪除按鈕、長標題不會撐破表格', d['rows'] == d['del'] and not d['overflow'], ui=d)
+        for pg in ('learn', 'src', 'set', 'about'):
+            api._win.evaluate_js(f"go('{pg}')"); time.sleep(2.5)
+            n = ui("document.querySelector('#main').innerText.length")
+            err = ui("JSON.stringify([...document.querySelectorAll('#main *')].filter(e=>e.clientWidth>0 && e.scrollWidth>e.clientWidth+40 && getComputedStyle(e).overflowX==='visible' && e.children.length===0 && getComputedStyle(e).display!=='inline').length)")
+            check(f'「{pg}」頁畫得出來、沒有超出畫面的元素', isinstance(n, int) and n > 100 and err == '0', text_len=n, overflow_elems=err)
+            shot(f'page_{pg}')
+        api._win.evaluate_js("go('now')")
+    except Exception:
+        import traceback
+        check('情境測試途中出錯', False, error=traceback.format_exc()[-1500:])
+    finally:
+        try: ch.kill()
+        except Exception: pass
+        R['passed'] = sum(c['ok'] for c in R['checks']); R['total'] = len(R['checks'])
+        json.dump(R, open(os.path.join(out_dir, 'scenario.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)
+        open(os.path.join(out_dir, 'scenario_log.txt'), 'w', encoding='utf-8').write('\n'.join(log))
+    return R

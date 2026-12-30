@@ -4,7 +4,7 @@ import webview
 from xuegeben.engine import Engine
 
 APP = '今天練歌了沒'
-VERSION = '0.2.0'
+VERSION = '0.2.1'
 BASE = os.path.dirname(os.path.abspath(sys.executable if getattr(sys, 'frozen', False) else __file__))
 RES = getattr(sys, '_MEIPASS', BASE)
 DATA = os.environ.get('XGB_DATA') or os.path.join(os.environ.get('LOCALAPPDATA', BASE), APP)
@@ -34,6 +34,16 @@ def _retext(words, text):
 def log_err(where):
     import traceback; logging.error(where + '\n' + traceback.format_exc())
 
+def documents_dir():
+    """Windows「文件」資料夾（有搬到 OneDrive 或 D 槽也找得到）"""
+    try:
+        buf = ctypes.create_unicode_buffer(260)
+        if ctypes.windll.shell32.SHGetFolderPathW(None, 5, None, 0, buf) == 0 and buf.value:
+            return buf.value
+    except Exception:
+        pass
+    return os.path.join(os.path.expanduser('~'), 'Documents')
+
 def window_size():
     try:
         sc = webview.screens[0]
@@ -45,9 +55,12 @@ class Api:
     def __init__(self):
         self._cfg = load_cfg(); self._win = None; self._overlay = None
         self._eng = Engine(DATA, self._push, self._cfg)
+        self._eng.on_save_cfg = lambda: json.dump(self._cfg, open(CFG_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         self._lastsnap = None
 
     def _push(self, snap):
+        if getattr(self, '_freeze', False):     # 自我檢查時暫停推送，改用指定的時間點檢查畫面
+            return
         s = json.dumps(snap, ensure_ascii=False, default=str)
         for w in (self._win, self._overlay):
             if w:
@@ -61,11 +74,22 @@ class Api:
         from dataclasses import asdict
         from xuegeben.textnorm import to_trad
         from xuegeben.roman import add_roman
+        import re as _re
         if getattr(self, '_roman_key', None) != id(s.lyric):
             try: add_roman(s.lyric, s.lang)
             except Exception: log_err('roman')
             self._roman_key = id(s.lyric)
         lines = [asdict(l) for l in s.lyric.lines]
+        for i, d in enumerate(lines):
+            nxt = lines[i + 1]['t'] if i + 1 < len(lines) else d['t'] + 8
+            if d['words']:
+                st, du, _ = d['words'][-1]; end = st + du
+            elif d.get('end'):
+                end = d['end']
+            else:
+                n = len(_re.sub(r'\s', '', d['text'])) if not _re.search(r'[A-Za-z]{3}', d['text']) else len(d['text'].split()) * 1.6
+                end = d['t'] + min(max(2.2, n * 0.42 + 0.8), 9.0)
+            d['end'] = round(min(end, nxt - 0.05) if nxt > d['t'] else end, 2)
         trad = self._cfg.get('trad', True)
         import re as _re
         for d in lines:
@@ -88,12 +112,9 @@ class Api:
     def settings(self): return self._cfg
     def hotkey_list(self):
         from xuegeben import hotkeys
-        names = {'LEFT': '←', 'RIGHT': '→', 'SPACE': '空白鍵'}
         reg = getattr(self, '_hotkeys', {}) or {}
-        return [{'keys': ['Ctrl', 'Alt', names.get(k, k)], 'desc': d, 'ok': reg.get(a)} for k, a, d in hotkeys.DEFAULT]
-    def set(self, k, v):
-        self._cfg[k] = v
-        json.dump(self._cfg, open(CFG_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        cur = hotkeys.current(self._cfg.get('hotkeys', {}))
+        return [{'action': a, 'keys': hotkeys.pretty(cur[a]), 'combo': cur[a], 'desc': d, 'ok': reg.get(a)} for a, d in hotkeys.ACTIONS]
     def devices(self):
         from xuegeben.capture import list_devices
         d = list_devices(); d['apps'] = self._eng.status.get('apps', []); return d
@@ -113,11 +134,20 @@ class Api:
         a, txt = self._eng.line_clip()
         if a is None:
             return {'ok': False, 'msg': txt}
+        e = self._eng
+        paused = False
+        if e.playing and e.caps()['pause']:
+            paused = e.control('pause')            # 先讓播放程式停下來，免得兩個聲音疊在一起
         try:
-            name = play(a, self._cfg.get('out_dev', ''), self._eng.cap)
-            return {'ok': True, 'msg': f'重聽：{txt}（從 {name} 播出）'}
-        except Exception as e:
-            return {'ok': False, 'msg': '播放失敗：' + friendly(e)}
+            name = play(a, self._cfg.get('out_dev', ''), e.cap)
+            msg, ok = f'重聽：{txt}（從 {name} 播出）', True
+        except Exception as ex:
+            msg, ok = '播放失敗：' + friendly(ex), False
+        finally:
+            if paused: e.control('play')
+        if ok and not paused and e.playing:
+            msg += '；這個播放程式不能暫停，會和原曲一起出聲'
+        return {'ok': ok, 'msg': msg, 'paused_player': paused}
     def test_output(self):
         import numpy as np
         from xuegeben.capture import play, RATE, friendly
@@ -142,30 +172,115 @@ class Api:
             return {'ok': False, 'msg': '播放失敗：' + friendly(e)}
     def toggle_overlay(self):
         if self._overlay:
-            self._overlay.destroy(); self._overlay = None; self._locked = False; return False
+            try: self._overlay.destroy()
+            except Exception: pass
+            self._overlay = None; self._locked = False; self._backdrop_close(); return False
         lines = int(self._cfg.get('ov_lines', 2)); fs = int(self._cfg.get('ov_font', 40))
         self._overlay = webview.create_window('桌面歌詞', os.path.join(RES, 'ui', 'overlay.html'), js_api=self, width=int(fs * 18), height=int(fs * (1.9 if lines == 1 else 3.3)) + 46,
                                              frameless=True, on_top=True, transparent=True, easy_drag=True)
+        self._overlay.events.shown += lambda: self._ov_native()
+        self._overlay.events.closed += lambda: self._backdrop_close()
         return True
     def overlay_cfg(self):
-        return {'font': self._cfg.get('ov_font', 40), 'opacity': self._cfg.get('ov_opacity', 0.55), 'lines': self._cfg.get('ov_lines', 2), 'locked': getattr(self, '_locked', False)}
+        c = self._cfg
+        return {'font': c.get('ov_font', 40), 'lines': c.get('ov_lines', 2), 'color': c.get('ov_color', '#ffb15c'), 'outline': c.get('ov_outline', True),
+                'bg': c.get('ov_bg', 'color'), 'bg_color': c.get('ov_bg_color', '#101018'), 'opacity': c.get('ov_opacity', 0.55), 'locked': getattr(self, '_locked', False)}
+    def _ov_native(self):
+        """桌面歌詞真的透明：網頁沒畫東西的地方用「透明色鍵」挖空；
+        要半透明背景時，另外放一個只有底色、可調透明度的底板在字的後面（字本身保持清楚）"""
+        try:
+            import clr
+            clr.AddReference('System.Windows.Forms'); clr.AddReference('System.Drawing')
+            from System import Action
+            from System.Drawing import Color, ColorTranslator, Rectangle
+            from System.Drawing.Drawing2D import GraphicsPath
+            import System.Windows.Forms as WF
+            form = self._overlay.native
+            c = self.overlay_cfg()
+            def ui():
+                key = Color.FromArgb(255, 1, 2, 3)
+                form.BackColor = key; form.TransparencyKey = key
+                if c['bg'] == 'color' and float(c['opacity']) > 0.01:
+                    bd = getattr(self, '_bd', None)
+                    if bd is None or bd.IsDisposed:
+                        bd = WF.Form(); bd.FormBorderStyle = getattr(WF.FormBorderStyle, 'None'); bd.ShowInTaskbar = False
+                        bd.StartPosition = WF.FormStartPosition.Manual; bd.TopMost = True; bd.Text = '桌面歌詞底板'
+                        self._bd = bd
+                        def follow(*_):
+                            try:
+                                bd.Bounds = form.Bounds
+                                r = Rectangle(0, 0, form.Width, form.Height); gp = GraphicsPath(); d = 36
+                                gp.AddArc(r.X, r.Y, d, d, 180, 90); gp.AddArc(r.Right - d, r.Y, d, d, 270, 90)
+                                gp.AddArc(r.Right - d, r.Bottom - d, d, d, 0, 90); gp.AddArc(r.X, r.Bottom - d, d, d, 90, 90); gp.CloseFigure()
+                                from System.Drawing import Region as _Rg; bd.Region = _Rg(gp)
+                            except Exception:
+                                log_err('backdrop follow')
+                        form.LocationChanged += follow; form.SizeChanged += follow
+                        def drag(sender, e):      # 在底板上按住也能拖動桌面歌詞
+                            try:
+                                u = ctypes.windll.user32; u.ReleaseCapture(); u.SendMessageW(form.Handle.ToInt32(), 0xA1, 2, 0)
+                            except Exception:
+                                log_err('backdrop drag')
+                        bd.MouseDown += drag
+                        bd.Show(); form.Owner = bd; follow()
+                    bd.BackColor = ColorTranslator.FromHtml(c['bg_color']); bd.Opacity = max(0.02, min(1.0, float(c['opacity'])))
+                    bd.Visible = True
+                else:
+                    self._backdrop_close()
+                form.Refresh()
+            form.Invoke(Action(ui))
+            self._ov_ready = True
+        except Exception:
+            log_err('overlay native')
+    def _backdrop_close(self):
+        bd = getattr(self, '_bd', None)
+        if bd is None: return
+        try:
+            from System import Action
+            bd.Invoke(Action(lambda: bd.Close()))
+        except Exception:
+            pass
+        self._bd = None
+    def overlay_apply(self):
+        """改了桌面歌詞設定後馬上套用（大小要重開才會變）"""
+        if self._overlay: self._ov_native()
+        return True
     def lock_overlay(self, on=None):
         """鎖定：滑鼠可以直接點到下面的視窗（解鎖用快速鍵 Ctrl+Alt+K 或主視窗按鈕）"""
         if not self._overlay: return False
         on = (not getattr(self, '_locked', False)) if on is None else bool(on)
         try:
             u = ctypes.windll.user32
-            hwnd = u.FindWindowW(None, '桌面歌詞')
             GWL_EXSTYLE, WS_EX_LAYERED, WS_EX_TRANSPARENT = -20, 0x80000, 0x20
-            st = u.GetWindowLongW(hwnd, GWL_EXSTYLE)
-            st = (st | WS_EX_LAYERED | WS_EX_TRANSPARENT) if on else (st & ~WS_EX_TRANSPARENT)
-            u.SetWindowLongW(hwnd, GWL_EXSTYLE, st); self._locked = on
+            hw = [u.FindWindowW(None, '桌面歌詞'), u.FindWindowW(None, '桌面歌詞底板')]
+            for hwnd in hw:
+                if not hwnd: continue
+                st = u.GetWindowLongW(hwnd, GWL_EXSTYLE)
+                st = (st | WS_EX_LAYERED | WS_EX_TRANSPARENT) if on else (st & ~WS_EX_TRANSPARENT)
+                u.SetWindowLongW(hwnd, GWL_EXSTYLE, st)
+            self._locked = on
         except Exception:
             log_err('lock_overlay')
         return self._locked
     # ---------- 播放控制、練習 ----------
     def ctl(self, action, arg=None): return self._eng.control(action, arg)
     def ab(self): return self._eng.ab_step()
+    def ab_set(self, i, which): return self._eng.ab_set(int(i), which)
+    def delete_song(self, sid):
+        sid = int(sid); e = self._eng
+        e.lib.delete(sid)
+        if e.song and e.song.id == sid: e.song.id = None
+        return True
+    def delete_notfound(self):
+        rows = [r for r in self._eng.lib.songs() if not r.get('kind')]
+        for r in rows: self._eng.lib.delete(r['id'])
+        return len(rows)
+    def set_hotkey(self, action, combo):
+        from xuegeben import hotkeys
+        hk = dict(self._cfg.get('hotkeys', {})); hk[action] = combo
+        self.set('hotkeys', hk)
+        self._hotkeys = hotkeys.reload(hk)
+        return self.hotkey_list()
     def again(self):
         r = self._eng.again()
         return r if r is not None else self.replay_line()
@@ -199,10 +314,10 @@ class Api:
     def export_lyric(self, kind='lrc'):
         s = self._eng.song
         if not (s and s.lyric): return {'ok': False, 'msg': '還沒對到歌詞'}
-        d = self.lyric(); docs = os.path.join(os.path.expanduser('~'), 'Documents', APP, '匯出歌詞'); os.makedirs(docs, exist_ok=True)
+        d = self.lyric(); docs = os.path.join(documents_dir(), APP, '匯出歌詞'); os.makedirs(docs, exist_ok=True)
         import re as _re
         name = _re.sub(r'[\\/:*?"<>|]', '_', f"{d['title']} - {d['artist']}")
-        off = s.offset
+        off = s.off()
         if kind == 'txt':
             body = '\r\n'.join(l['text'] + ('\r\n' + l['roman'] if l.get('roman') else '') + ('\r\n' + l['trans'] if l.get('trans') else '') for l in d['lines'])
         else:
@@ -288,6 +403,23 @@ def gui_selftest(api, out_dir):
     import time
     res = {}
     time.sleep(6)
+    scen = os.environ.get('XGB_SCEN')
+    if scen and os.path.exists(os.path.join(scen, 'tracks.json')):
+        from xuegeben import scenario
+        try:
+            R = scenario.run(api, out_dir, scen)
+            res['scenario'] = f"{R.get('passed')}/{R.get('total')}"
+        except Exception as e:
+            res['scenario'] = 'error: ' + str(e)
+        for p in ('now', 'lib', 'learn', 'set', 'about'):
+            try:
+                api._win.evaluate_js(f"go('{p}')"); time.sleep(1.5)
+                res[p] = api._win.evaluate_js("document.querySelector('#main').innerText.length")
+            except Exception as e:
+                res[p] = 'error: ' + str(e)
+        res['flow'] = '"cur":1' if res.get('scenario', '').split('/')[0] == res.get('scenario', '').split('/')[-1] else 'scenario failed'
+        json.dump(res, open(os.path.join(out_dir, 'gui.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+        api._win.destroy(); return
     # 模擬在 Chrome 播「晴天」：檢查有沒有自動認出、找到歌詞、歌詞跟著時間走
     try:
         from xuegeben.selftest import chrome_session
@@ -427,9 +559,31 @@ def start_hotkeys(api):
         elif act == 'earlier': api.nudge(-0.1)
         elif act == 'later': api.nudge(0.1)
         elif act == 'toggle': api.ctl('toggle')
-    api._hotkeys = hotkeys.start(h)
+    api._hotkeys = hotkeys.start(h, api._cfg.get('hotkeys', {}))
+
+def probe_gpu():
+    import numpy as np
+    from faster_whisper import WhisperModel
+    from xuegeben.verify import MODEL
+    m = WhisperModel(MODEL, device='cuda', compute_type='float16')
+    list(m.transcribe(np.zeros(16000 * 2, np.float32), beam_size=1)[0])
+
+def single_instance():
+    """同時只開一個（開兩個會搶快速鍵、歌曲庫）"""
+    try:
+        k = ctypes.windll.kernel32
+        h = k.CreateMutexW(None, False, 'JinTianLianGeLeMei_single')
+        if k.GetLastError() == 183:
+            ctypes.windll.user32.MessageBoxW(0, '今天練歌了沒已經開著了，請看工作列或右下角。', '今天練歌了沒', 0x40)
+            return False
+        return h
+    except Exception:
+        return True
 
 def main():
+    if '--probe-gpu' in sys.argv:
+        try: probe_gpu(); os._exit(0)
+        except Exception: os._exit(3)
     if '--selftest' in sys.argv:
         out_dir = sys.argv[sys.argv.index('--selftest') + 1]
         os.makedirs(out_dir, exist_ok=True)
@@ -441,15 +595,22 @@ def main():
         api._eng.start(); start_hotkeys(api)
         webview.start(gui_selftest, (api, out_dir), gui='edgechromium')
         api._eng.stop(); return
+    _mutex = single_instance()
+    if not _mutex: return
     try:
         ctypes.windll.shcore.SetProcessDpiAwareness(2)
     except Exception:
         pass
     api = Api()
     api._win = webview.create_window(APP, os.path.join(RES, 'ui', 'app.html'), js_api=api, width=window_size()[0], height=window_size()[1], min_size=(960, 640), background_color='#07080d')
+    def on_main_closed():
+        if api._overlay:
+            try: api._overlay.destroy()
+            except Exception: pass
+    api._win.events.closed += on_main_closed
     api._eng.start()
     start_hotkeys(api)
-    webview.start(gui='edgechromium', debug='--debug' in sys.argv)
+    webview.start(gui='edgechromium', debug='--debug' in sys.argv, icon=os.path.join(RES, 'assets', 'icon.png'))
     api._eng.stop()
 
 if __name__ == '__main__':

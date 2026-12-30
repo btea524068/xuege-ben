@@ -13,6 +13,7 @@ VERSION_WORDS = ['live', 'remix', 'dj', 'cover', 'acoustic', 'piano', 'instrumen
                  '抖音', '0.8x', '1.2x', '加速', '降調', '降调', '慢速', '片段', '童聲', '童声', '原唱', '吉他版', '弹唱', '彈唱', 'demo']
 # 只是附註、不影響歌詞的字眼（歌名清理時拿掉）
 NOISE_PAT = [
+    r'[【\[(（][^】\])）]*(歌詞|歌词|lyrics|音質|音质|\bmv\b|字幕|版|hd|4k|official|audio)[^】\])）]*[】\])）]', r'#\S+',
     r'\b(official|music|lyric|lyrics)\s*(video|mv|audio)?\b', r'\bmv\b', r'\bhd\b', r'\b4k\b', r'\bvisualizer\b',
     r'(官方|完整|高畫質|高画质|動態|动态)?\s*(版\s*)?(mv|歌詞|歌词|字幕|音檔|音档)', r'\b(album|radio|single)\s*(version|edit)\b',
     r'\bremaster(ed)?\b', r'\bedit\b', r'\bfeat\.?.*$', r'\bft\.?.*$',
@@ -63,9 +64,18 @@ def key(s):
 def parse_media_title(title, artist):
     """把播放軟體給的標題（例如 YouTube 影片標題）拆成歌名、歌手的猜測（可能多組）"""
     t = nfkc(title)
+    # 「」『』裡可能是歌名（日文標題常見：歌手「歌名」），也可能是一句歌詞（中文標題常見：歌名『一句歌詞』）：兩種都試
+    quoted = re.findall(r'[「『]([^」』]{1,40})[」』]', t)
+    t = re.sub(r'[「『][^」』]*[」』]', ' ', t)
     for pat in NOISE_PAT:
         t = re.sub(pat, ' ', t, flags=re.I)
+    t = re.sub(r'\s+', ' ', t).strip()
     guesses = []
+    rest = t
+    for q in quoted:
+        q2 = re.sub('|'.join(NOISE_PAT), ' ', q, flags=re.I).strip()
+        if q2 and rest and len(rest) <= 24 and not re.search(r'[-–—｜|]', rest):
+            guesses.append((q2, rest))
     m = re.match(r'^\s*(.+?)\s*[-–—｜|]\s*(.+?)\s*$', t)
     core, notes = split_suffix(t)
     if m:
@@ -75,6 +85,8 @@ def parse_media_title(title, artist):
     for n in notes:  # 【歌名】放在括號裡的情況
         guesses.append((n, core))
     guesses.append((core, artist or ''))
+    for q in quoted:
+        guesses.append((q, artist or ''))
     out, seen = [], set()
     for g in guesses:
         if g[0] and (key(g[0]), key(g[1])) not in seen:

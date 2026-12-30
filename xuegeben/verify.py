@@ -11,8 +11,9 @@ _model = None
 _device = None
 FORCE_CPU = False
 
+GPU_OK = None      # 由另外一個行程先試跑過顯示卡：True 能用、False 不能用、None 還沒試
 def pick_device():
-    if FORCE_CPU:
+    if FORCE_CPU or GPU_OK is False:
         return 'cpu', 'int8'
     try:
         import ctranslate2
@@ -39,10 +40,20 @@ LANG = {'國語': 'zh', '台語': 'zh', '粵語': 'yue', '日文': 'ja', '英文
 
 def transcribe(pcm16k, lang=None):
     """回傳 [(開始秒, 結束秒, 文字)]，秒數以這段音訊開頭為 0"""
+    global _model, _device, FORCE_CPU
     m, _ = load()
     a = pcm16k.astype(np.float32) / 32767
     # 歌聲有伴奏，語音偵測（VAD）常把整段當成沒人講話而丟掉，實測 75 首有很多 0 段，所以不用 VAD
-    segs, _ = m.transcribe(a, language=lang, beam_size=1, vad_filter=False, condition_on_previous_text=False, without_timestamps=False)
+    try:
+        segs, _ = m.transcribe(a, language=lang, beam_size=1, vad_filter=False, condition_on_previous_text=False, without_timestamps=False)
+        segs = list(segs)
+    except Exception:
+        if _device != 'cuda':
+            raise
+        # 顯示卡跑不起來（驅動或元件不合）：改用處理器，同樣的方法再跑一次
+        FORCE_CPU = True; _model = None; m, _ = load()
+        segs, _ = m.transcribe(a, language=lang, beam_size=1, vad_filter=False, condition_on_previous_text=False, without_timestamps=False)
+        segs = list(segs)
     out = []
     for s in segs:
         t = s.text.strip()
