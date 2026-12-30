@@ -1,5 +1,6 @@
 """讀 Windows「媒體控制」：目前播放的歌名、歌手、秒數、播放狀態（Spotify、瀏覽器、KKBOX 等有提供的才讀得到）。"""
-import asyncio, time, datetime
+import asyncio, time, datetime, logging
+log = logging.getLogger(__name__)
 from dataclasses import dataclass
 
 try:
@@ -58,6 +59,7 @@ async def _read_all():
                         NowPlaying(s.source_app_user_model_id, p.title or '', p.artist or '', p.album_title or '', playing, pos, end, has_tl, time.time(),
                                    cap('is_playback_position_enabled'), cap('is_next_enabled'), cap('is_previous_enabled'), cap('is_pause_enabled') or cap('is_play_pause_toggle_enabled'))))
         except Exception:
+            log.exception('讀某個播放程式的媒體資訊失敗')
             continue
     return out
 
@@ -68,6 +70,7 @@ def read():
     try:
         res = asyncio.run(_read_all())
     except Exception:
+        log.exception('讀媒體資訊失敗')
         return []
     res.sort(key=lambda x: (not x[1].playing, not x[0]))
     return [r[1] for r in res]

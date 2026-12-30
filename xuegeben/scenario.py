@@ -93,7 +93,7 @@ def run(api, out_dir, scen_dir):
     open(os.path.join(scen_dir, 'page.html'), 'w', encoding='utf-8').write(PAGE.replace('__TRACKS__', json.dumps(tracks, ensure_ascii=False)))
     exe = next((p for p in [r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'] if os.path.exists(p)), None)
     prof = tempfile.mkdtemp()
-    ch = subprocess.Popen([exe, '--autoplay-policy=no-user-gesture-required', f'--user-data-dir={prof}', '--no-first-run', '--new-window', '--window-position=1400,700', '--window-size=400,200',
+    ch = subprocess.Popen([exe, '--autoplay-policy=no-user-gesture-required', f'--user-data-dir={prof}', '--no-first-run', '--new-window', '--window-position=560,420', '--window-size=460,300',
                            'file:///' + os.path.join(scen_dir, 'page.html').replace('\\', '/')])
     def same(a, b):
         a, b = key(to_simp(a or '')), key(to_simp(b or ''))
@@ -124,8 +124,14 @@ def run(api, out_dir, scen_dir):
             if n and n.title == tracks[0]['title'] and n.playing: seen = n; break
             time.sleep(0.5)
         p1 = seen.position if seen else None; time.sleep(3); p2 = eng.np.position + (time.time() - eng.np.read_at) if eng.np else None
+        try:
+            raw = [(x.app, x.title, x.playing, round(x.position, 1)) for x in media.read()]
+        except Exception as e:
+            raw = 'error ' + repr(e)
         check('讀得到 Chrome 正在播的影片標題、播放中、秒數會往前走', seen is not None and p2 is not None and 2 < p2 - p1 < 4.5,
-              seconds=round(time.time() - t0, 1), pos=[p1, p2])
+              seconds=round(time.time() - t0, 1), pos=[p1, p2], media_read_now=raw, chrome_alive=ch.poll() is None,
+              engine_status={k: v for k, v in eng.status.items() if k in ('error', 'app', 'apps', 'level', 'device', 'state')},
+              engine_thread=[t.name for t in threading.enumerate()], scen_files=sorted(os.listdir(scen_dir))[:12], expect=tracks[0]['title'])
         shot('start', mask=False)
         if not seen:
             raise RuntimeError('讀不到 Chrome 的播放資訊，後面的測試沒有意義')
