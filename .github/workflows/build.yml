@@ -9,8 +9,8 @@ permissions:
   contents: write
 jobs:
   build:
-    runs-on: windows-latest
-    timeout-minutes: 40
+    runs-on: windows-2022     # Scream 虛擬音效卡在 2022 版測試機才裝得上
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,6 +19,7 @@ jobs:
       - name: 在建置機器裝虛擬音效卡（測錄音、音源切換、播放用；只在這台用完即刪的測試機）
         shell: pwsh
         continue-on-error: true
+        timeout-minutes: 4
         run: |
           Set-Service Audiosrv -StartupType Automatic; Start-Service Audiosrv
           Invoke-WebRequest https://github.com/duncanthrax/scream/releases/download/3.8/Scream3.8.zip -OutFile Scream3.8.zip
