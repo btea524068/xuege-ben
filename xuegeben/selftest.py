@@ -92,6 +92,49 @@ def run(out_path):
         c = Loopback(); c.start(); time.sleep(4); c.stop()
         return {'device': c.device, 'err': c.err, 'chunks': len(c.buf)}
     step('capture', capture_test)
+    def audio_test():
+        import numpy as np
+        from xuegeben.capture import Loopback, list_devices, play, RATE
+        d = list_devices(); out = {'out': [x['name'] for x in d['out']], 'in': [x['name'] for x in d['in']], 'err': d['err']}
+        if not d['out']:
+            out['note'] = '這台機器沒有音效裝置'; return out
+        t = np.arange(RATE * 2) / RATE; tone = (np.sin(2 * np.pi * 523 * t) * 9000).astype(np.int16)
+        for spec in ('', 'spk:' + d['out'][0]['id']):
+            c = Loopback(spec); c.start(); time.sleep(1.5)
+            threading.Thread(target=play, args=(tone, '', None), daemon=True).start(); time.sleep(1.5)
+            lv_play = c.level(1.0)
+            c.mute_until = time.time() + 3; time.sleep(1.2); lv_mute = c.level(1.0)
+            c.stop()
+            out[spec or 'auto'] = {'device': c.device, 'err': c.err, 'level_play': round(lv_play, 4), 'level_muted': round(lv_mute, 4)}
+            assert lv_play > 0.02, f'放聲音時錄不到（{spec or "自動"}）'
+            assert lv_mute < 0.005, '暫停收音沒作用'
+        return out
+    step('audio_path', audio_test, 90)
+    def song_test():
+        # 端到端：用電腦喇叭放一段真的歌（Apple 官方 30 秒試聽），回送錄音後交給聲紋辨識
+        import io, requests, numpy as np, av
+        from xuegeben.capture import Loopback, play, list_devices
+        from xuegeben.engine import recognize
+        if not list_devices()['out']:
+            return {'note': '這台機器沒有音效裝置'}
+        r = requests.get('https://itunes.apple.com/search', params={'term': '晴天 周杰倫', 'country': 'tw', 'entity': 'song', 'limit': 3}, timeout=20).json()['results'][0]
+        data = requests.get(r['previewUrl'], timeout=30).content; pcm = []
+        with av.open(io.BytesIO(data)) as c:
+            rs = av.AudioResampler(format='s16', layout='mono', rate=16000)
+            for fr in c.decode(audio=0):
+                for f2 in rs.resample(fr): pcm.append(f2.to_ndarray().reshape(-1))
+        pcm = np.concatenate(pcm)
+        cap = Loopback(''); cap.start(); time.sleep(1)
+        threading.Thread(target=play, args=(pcm[:16000 * 16], '', None), daemon=True).start(); time.sleep(14)
+        a, _ = cap.last(12); cap.stop()
+        res = {'captured_sec': round(len(a) / 16000, 1), 'level': round(float(np.sqrt(np.mean((a.astype(np.float32) / 32767) ** 2))), 4)}
+        assert res['level'] > 0.02, '放歌時錄不到聲音'
+        try:
+            m = recognize(a); res['shazam'] = (m or {}).get('title') if m else '沒有回應（可能被限速）'
+        except Exception as e:
+            res['shazam'] = '錯誤：' + str(e)[:80]
+        return res
+    step('song_loopback', song_test, 120)
     R['all_ok'] = all(v['ok'] for k, v in R.items() if isinstance(v, dict))
     json.dump(R, open(out_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return R

@@ -78,6 +78,39 @@ class Api:
     def set(self, k, v):
         self._cfg[k] = v
         json.dump(self._cfg, open(CFG_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    def devices(self):
+        from xuegeben.capture import list_devices
+        d = list_devices(); d['apps'] = self._eng.status.get('apps', []); return d
+    def set_input(self, spec):
+        self.set('in_dev', spec or ''); self._eng.cap.set_source(spec or ''); return True
+    def scan_inputs(self):
+        """每個裝置錄 0.8 秒，看哪個有聲音（找機架或播放器實際輸出到哪裡）"""
+        from xuegeben.capture import list_devices, level_of
+        from concurrent.futures import ThreadPoolExecutor
+        d = list_devices()
+        specs = [('spk:' + x['id'], x['name']) for x in d['out']] + [('mic:' + x['id'], x['name']) for x in d['in']]
+        with ThreadPoolExecutor(8) as ex:
+            lv = list(ex.map(lambda sp: level_of(sp[0]), specs))
+        return [{'spec': sp, 'name': n, 'level': round(l, 4)} for (sp, n), l in zip(specs, lv)]
+    def replay_line(self):
+        from xuegeben.capture import play
+        a, txt = self._eng.line_clip()
+        if a is None:
+            return {'ok': False, 'msg': txt}
+        try:
+            name = play(a, self._cfg.get('out_dev', ''), self._eng.cap)
+            return {'ok': True, 'msg': f'重聽：{txt}（從 {name} 播出）'}
+        except Exception as e:
+            return {'ok': False, 'msg': f'播放失敗：{e}'}
+    def test_output(self):
+        import numpy as np
+        from xuegeben.capture import play, RATE
+        t = np.arange(int(RATE * 0.6)) / RATE
+        tone = (np.sin(2 * np.pi * 660 * t) * np.minimum(1, (0.6 - t) * 8) * 8000).astype(np.int16)
+        try:
+            return {'ok': True, 'msg': '已從 ' + play(tone, self._cfg.get('out_dev', ''), self._eng.cap) + ' 播出測試音'}
+        except Exception as e:
+            return {'ok': False, 'msg': f'播放失敗：{e}'}
     def toggle_overlay(self):
         if self._overlay:
             self._overlay.destroy(); self._overlay = None; return False
@@ -110,6 +143,27 @@ def gui_selftest(api, out_dir):
             ImageGrab.grab().save(os.path.join(out_dir, 'gui_flow.png'))
         except Exception:
             pass
+        # 音源設定：重聽這句、找出有聲音的裝置、切換辨識音源、跟隨的播放程式
+        try:
+            time.sleep(3); res['replay'] = api.replay_line()
+        except Exception as e:
+            res['replay'] = 'error: ' + str(e)
+        try:
+            api._win.evaluate_js("go('set')"); time.sleep(2.5)
+            res['set_ui'] = api._win.evaluate_js("JSON.stringify({in_opts: document.querySelectorAll('.arow select')[0].options.length, app_opts: [...document.querySelectorAll('.arow select')[1].options].map(o=>o.textContent), out_opts: document.querySelectorAll('.arow select')[2].options.length, meter: (document.querySelector('#lvbar')||{style:{}}).style.width, dev: (document.querySelector('#lvtxt')||{}).textContent})")
+            api._win.evaluate_js("scanIn()"); time.sleep(6)
+            res['scan_ui'] = api._win.evaluate_js("document.querySelectorAll('.srow').length")
+            from PIL import ImageGrab
+            ImageGrab.grab().save(os.path.join(out_dir, 'gui_audio.png'))
+            devs = api.devices()
+            if devs['out']:
+                api._win.evaluate_js(f"setIn('spk:{devs['out'][0]['id']}')"); time.sleep(3)
+                res['switch'] = {'device': api._eng.cap.device, 'err': api._eng.cap.err, 'level': api._eng.cap.level(1.0)}
+                api._win.evaluate_js("setIn('')"); time.sleep(2)
+                res['switch_back'] = api._eng.cap.device
+            res['test_out'] = api.test_output()
+        except Exception as e:
+            res['set_ui_err'] = str(e)
         ch.kill(); api._win.on_top = False
     except Exception as e:
         res['flow'] = 'error: ' + str(e)

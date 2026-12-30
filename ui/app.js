@@ -51,7 +51,7 @@ function nowPage(){
   <div class="glass bar">
     <div class="prog"><span id="pt">--:--</span><div class="track"><b id="pb" style="width:0"></b></div><span>${fmt(s.dur)}</span></div>
     <div class="l"></div><div class="c"></div>
-    <div class="r"><div class="offset"><button onclick="nudge(-0.1)">−</button><span id="offv">延遲 ${s.offset.toFixed(1)} 秒</span><button onclick="nudge(0.1)">+</button></div>
+    <div class="r"><button class="btn" id="replay" onclick="replay()">${ic('wave')}重聽這句</button><div class="offset"><button onclick="nudge(-0.1)">−</button><span id="offv">延遲 ${s.offset.toFixed(1)} 秒</span><button onclick="nudge(0.1)">+</button></div>
       <button class="btn" onclick="overlay()">${ic('monitor')}桌面歌詞</button></div>
   </div>`;
 }
@@ -120,15 +120,41 @@ function learnPage(){
 }
 
 // ---------- 設定 ----------
-async function loadSet(){ cfg = await api().settings(); render(); }
+let DEV = {out:[], in:[], apps:[]}, SCAN = null, AMSG = '';
+async function loadSet(){ cfg = await api().settings(); DEV = await api().devices(); render(); }
+async function setIn(v){ cfg.in_dev=v; await api().set_input(v); AMSG=''; render(); }
+function setKey(k,v){ cfg[k]=v; api().set(k,v); render(); }
+async function scanIn(){ SCAN='run'; render(); SCAN = await api().scan_inputs(); render(); }
+async function testOut(){ AMSG='播放中…'; render(); AMSG=(await api().test_output()).msg; render(); }
+async function replay(){ const r = await api().replay_line(); toast(r.msg); }
+function toast(m){ let t=$('#toast'); if(!t){ t=document.createElement('div'); t.id='toast'; document.body.appendChild(t); } t.textContent=m; t.className='show'; clearTimeout(t._h); t._h=setTimeout(()=>t.className='',3200); }
+function audioSec(){
+  const st=S.status||{}, sel=(v,c)=>v===(c||'')?'selected':'';
+  const inOpts = `<option value="" ${sel('',cfg.in_dev)}>自動：跟著 Windows 預設喇叭${DEV.default_out?'（'+esc(DEV.default_out)+'）':''}</option>
+    ${DEV.out.length?`<optgroup label="播放裝置：錄它播出的聲音">${DEV.out.map(d=>`<option value="spk:${esc(d.id)}" ${sel('spk:'+d.id,cfg.in_dev)}>${esc(d.name)}</option>`).join('')}</optgroup>`:''}
+    ${DEV.in.length?`<optgroup label="錄音裝置：虛擬音效線、立體聲混音、機架輸出">${DEV.in.map(d=>`<option value="mic:${esc(d.id)}" ${sel('mic:'+d.id,cfg.in_dev)}>${esc(d.name)}</option>`).join('')}</optgroup>`:''}`;
+  const apps = (DEV.apps||[]).concat((st.apps||[])).filter((x,i,a)=>a.findIndex(y=>y[0]===x[0])===i);
+  const appOpts = `<option value="" ${sel('',cfg.media_app)}>自動：正在播放的那個</option>${apps.map(([id,n])=>`<option value="${esc(id)}" ${sel(id,cfg.media_app)}>${esc(n)}</option>`).join('')}${cfg.media_app&&!apps.some(a=>a[0]===cfg.media_app)?`<option value="${esc(cfg.media_app)}" selected>${esc(cfg.media_app)}（目前沒開）</option>`:''}`;
+  const outOpts = `<option value="" ${sel('',cfg.out_dev)}>Windows 預設喇叭</option>${DEV.out.map(d=>`<option value="${esc(d.id)}" ${sel(d.id,cfg.out_dev)}>${esc(d.name)}</option>`).join('')}`;
+  const scan = SCAN==='run' ? '<div class="memo">每個裝置錄一下，大約 2 秒…</div>' : Array.isArray(SCAN) ? `<div class="scan">${SCAN.sort((a,b)=>b.level-a.level).map(r=>`<div class="srow" onclick="setIn('${esc(r.spec)}')"><span>${esc(r.name)}</span><i><b style="width:${Math.min(100,Math.max(0,r.level)*400)}%"></b></i><em>${r.level<0?'無法錄':r.level>0.01?'有聲音':'安靜'}</em></div>`).join('')}<div class="memo">點一個有聲音的裝置就會改用它</div></div>` : '';
+  return `<div class="glass sec wide"><h3>${ic('wave')}音源</h3>
+    <div class="arow"><label>辨識音源</label><select onchange="setIn(this.value)">${inOpts}</select><button class="btn" onclick="scanIn()">找出有聲音的裝置</button></div>
+    <div class="meter"><i><b id="lvbar"></b></i><span id="lvtxt">${esc(st.capture_err||st.device||'—')}</span></div>
+    ${scan}
+    <div class="arow"><label>跟隨的播放程式</label><select onchange="setKey('media_app',this.value)">${appOpts}</select></div>
+    <div class="arow"><label>輸出裝置</label><select onchange="setKey('out_dev',this.value)">${outOpts}</select><button class="btn" onclick="testOut()">播放測試音</button></div>
+    ${AMSG?`<div class="memo">${esc(AMSG)}</div>`:''}
+    <div class="memo">用機架軟體或別的播放器時：辨識音源選它實際輸出到的裝置（常是虛擬音效線）。輸出裝置是「重聽這句」和測試音播出的地方；和辨識音源同一個裝置時，播放的那幾秒會暫停收音，不會錄到自己。</div>
+    ${DEV.err?`<div class="memo" style="color:#ff8a7a">${esc(DEV.err)}</div>`:''}</div>`;
+}
 function setPage(){
   const st=S.status||{}, dev = st.asr_device==='cuda'?'顯示卡模式':st.asr_device==='cpu'?'處理器模式':(st.asr_state||'載入中');
   const opt=(k,v,t,p)=>`<div class="opt ${cfg[k]===v?'on':''}" onclick="api().set('${k}',${JSON.stringify(v)});cfg['${k}']=${JSON.stringify(v)};render()"><div class="radio"></div><div><b>${t}</b><p>${p}</p></div></div>`;
   return `<div class="top"><h1>設定</h1></div><div class="set">
     <div class="glass sec"><h3>${ic('chip')}歌聲比對</h3><div class="gpu">${ic('check')}<div><b>目前：${dev}</b><div style="color:var(--ink3);font-size:12.5px;margin-top:3px">${esc(st.asr_err||st.asr_state||'')}</div></div></div>
       ${opt('asr','auto','自動（建議）','有夠力的顯示卡就用顯示卡；沒有就改用處理器，比對方法相同')}${opt('asr','cpu','只用處理器','給顯示卡很舊或是筆電用')}${opt('asr','off','關閉歌聲比對','只靠歌詞庫互相比對和歌曲長度')}</div>
-    <div class="glass sec"><h3>${ic('wave')}辨識</h3>${opt('use_media',true,'媒體資訊＋聲紋都用（建議）','先讀 Windows 媒體控制的歌名，再用聲紋確認')}${opt('use_media',false,'只用聲紋','播放軟體沒有提供歌名時用')}
-      <div class="tg">錄音裝置<span style="color:var(--ink3)">${esc(st.device||'—')}</span></div></div></div>`;
+    <div class="glass sec"><h3>${ic('wave')}辨識</h3>${opt('use_media',true,'媒體資訊＋聲紋都用（建議）','先讀 Windows 媒體控制的歌名，再用聲紋確認')}${opt('use_media',false,'只用聲紋','播放軟體沒有提供歌名時用')}</div>
+    ${audioSec()}</div>`;
 }
 
 // ---------- 共用 ----------
@@ -143,6 +169,7 @@ window.onState = async (d) => {
   const k = d.song ? `${d.song.id}|${d.song.title}|${d.song.source}|${d.song.state}` : '';
   if(k !== lyKey){ lyKey = k; LY = d.song && d.song.state==='ready' ? await api().lyric() : null; render(); return; }
   const sig = JSON.stringify([page, d.song&&d.song.via, d.song&&d.song.conf, d.song&&d.song.asr, d.song&&d.song.offset, (d.status||{}).app, (d.status||{}).capture_err, d.playing]);
+  const lb=$('#lvbar'); if(lb){ const lv=((d.status||{}).level)||0; lb.style.width=Math.min(100,lv*400)+'%'; const lt=$('#lvtxt'); if(lt) lt.textContent=((d.status||{}).capture_err)||((d.status||{}).device)||'—'; }
   if(sig !== lastSig){ lastSig = sig; if(page==='now'){ const o=$('#offv'); /* 只更新會變的小地方，避免歌詞跳動 */ $('#side').innerHTML = side(); if(o && d.song) o.textContent=`延遲 ${d.song.offset.toFixed(1)} 秒`; } else render(); }
 };
 function nudge(v){ api().nudge(v); }

@@ -31,7 +31,7 @@ class Engine:
     def __init__(self, data_dir, on_update, settings):
         self.lib = Library(os.path.join(data_dir, 'library.db'))
         self.on_update = on_update; self.cfg = settings
-        self.cap = Loopback(); self.song = None
+        self.cap = Loopback(settings.get('in_dev', '')); self.song = None
         self.clock = None          # (歌曲秒數, 當時 time.time()) 用來推算現在唱到哪
         self.playing = True; self.last_sz = 0; self.media_key = None; self.sz_fail = 0; self.sz_wait_until = 0
         self._stop = threading.Event(); self.busy = set(); self.status = {}
@@ -50,6 +50,23 @@ class Engine:
         if not self.clock: return None
         p, t = self.clock
         return p + (time.time() - t if self.playing else 0)
+
+    def line_clip(self):
+        """重聽這句：找出剛唱過的那一句在錄音裡的位置，回傳 (16kHz 聲音, 句子文字)"""
+        s = self.song; pos = self.position()
+        if not (s and s.lyric and pos is not None):
+            return None, '還沒對到歌詞'
+        t = pos + s.offset; L = s.lyric.lines; now = time.time()
+        i = max([k for k, l in enumerate(L) if l.t <= t] or [-1])
+        if i < 0:
+            return None, '還沒唱到第一句'
+        if t - L[i].t < 1.5 and i > 0:     # 這句才剛開始，就重聽上一句
+            i -= 1
+        t0 = L[i].t; t1 = min(L[i + 1].t if i + 1 < len(L) else t0 + 8, t, t0 + 15)
+        a = self.cap.between(now - (t - t0) - 0.2, now - (t - t1) + 0.2)
+        if len(a) < RATE // 2:
+            return None, '這句沒有錄到聲音，先到設定確認辨識音源'
+        return a, L[i].text
 
     def nudge(self, sec):
         if self.song:
@@ -75,6 +92,10 @@ class Engine:
         lv = self.cap.level(1.0)
         self.status.update({'level': round(lv, 4), 'capture_err': self.cap.err, 'device': self.cap.device})
         sessions = media.read() if self.cfg.get('use_media', True) else []
+        self.status['apps'] = sorted({(x.app, media.app_label(x.app)) for x in sessions})
+        want = self.cfg.get('media_app', '')        # 只跟某一個播放程式（例如機架旁邊同時開著別的播放器時）
+        if want:
+            sessions = [x for x in sessions if x.app == want]
         np_ = next((s for s in sessions if s.playing), sessions[0] if sessions else None)
         if np_:
             self.status['app'] = media.app_label(np_.app)
