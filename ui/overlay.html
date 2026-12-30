@@ -45,11 +45,11 @@ window.onState = async d => { S=d; at=performance.now();
 function frame(){ requestAnimationFrame(frame); if(!LY||S.t==null) return;
   const t = S.t + (S.playing?(performance.now()-at)/1000:0), L=LY.lines; let i=-1;
   for(let j=0;j<L.length;j++){ if(L[j].t<=t) i=j; else break; }
-  const gap = i>=0 && t > (L[i].end ?? L[i].t+6) + 0.4 && (i+1>=L.length || L[i+1].t - t > 2.5);
+  const gap = i>=0 && t > (L[i].end ?? L[i].t+6) + 0.4;
   const key = i + (gap?'g':'');
   if(key!==cur){ cur=key;
-    if(gap || i<0){ a.innerHTML = '<span class="gap">♪</span>'; b.textContent = L[i+1] ? L[i+1].text : ''; }
-    else { a.innerHTML = spans(L[i]); b.textContent = L[i+1] ? L[i+1].text : ''; }
+    if(gap || i<0){ const nx=L[i+1]; a.innerHTML = nx ? spans(nx) : '<span class="gap">♪</span>'; if(nx) a.style.opacity='.55'; b.textContent = L[i+2] ? L[i+2].text : ''; }
+    else { a.style.opacity='1'; a.innerHTML = spans(L[i]); b.textContent = L[i+1] ? L[i+1].text : ''; }
     fit(a, C.font); b.style.fontSize = Math.round(C.font*0.6)+'px'; }
   if(i>=0 && !gap) for(const sp of a.querySelectorAll('.w')){ const st=+sp.dataset.s, e=+sp.dataset.e;
     if(t>=e) sp.className='w d'; else if(t>st){ sp.className='w p'; sp.style.setProperty('--p', ((t-st)/(e-st)*100).toFixed(1)+'%'); } else sp.className='w'; } }

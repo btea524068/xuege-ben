@@ -103,9 +103,10 @@ function clickLine(i){ if((S.caps||{}).seek){ api().seek_line(i); toast(`從第 
 function lyrT(){ let t = S.t; if(t==null) return null; if(S.playing) t += (performance.now()-lastSnapAt)/1000; return t; }
 function curLine(L, t){
   let i=-1; for(let k=0;k<L.length;k++){ if(L[k].t <= t) i=k; else break; }
-  // 這句已經唱完、下一句還要等一陣子：算間奏，不再把這句當成正在唱
-  const gap = i>=0 && t > (L[i].end ?? L[i].t+6) + 0.4 && (i+1>=L.length || L[i+1].t - t > 2.5);
-  return {i, gap};
+  // 這句已經唱完（還沒到下一句）：不再把這句當成正在唱；空檔超過 4 秒才顯示「間奏」
+  const gap = i>=0 && t > (L[i].end ?? L[i].t+6) + 0.4;
+  const long = gap && (i+1>=L.length || L[i+1].t - (L[i].end ?? L[i].t+6) > 4);
+  return {i, gap, long};
 }
 function fillSpans(el, t){
   for(const sp of el.querySelectorAll('.w')){
@@ -121,12 +122,12 @@ function frame(){
   const w = $('#lyw'); if(!w) return;
   if(!w.children.length) buildLyrics();
   const t = lyrT(); if(t==null) return;
-  const L = LY.lines, {i, gap} = curLine(L, t);
+  const L = LY.lines, {i, gap, long} = curLine(L, t);
   const key = i + (gap?'g':'');
   if(key !== w._cur){
     [...w.querySelectorAll('.ly')].forEach((e,k)=>{ e.className = 'ly' + (k===i&&!gap?' cur':k===i&&gap?' past':Math.abs(k-i)>2?' far':''); if(!(k===i&&!gap)) e.querySelectorAll('.w').forEach(x=>{x.className='w';x.style.removeProperty('--p');}); });
     w._cur = key;
-    const gm=$('#gapm'); if(gm) gm.style.display = gap?'block':'none';
+    const gm=$('#gapm'); if(gm) gm.style.display = long?'block':'none';
     const box = $('#lyr').clientHeight, el = w.querySelectorAll('.ly')[gap?Math.min(i+1,L.length-1):Math.max(i,0)];
     if(el) w.style.transform = `translateY(${box/2 - el.offsetTop - el.offsetHeight/2}px)`;
   }

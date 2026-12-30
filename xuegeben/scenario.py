@@ -184,7 +184,11 @@ def run(api, out_dir, scen_dir):
                 ui(f"onState({json.dumps(snap, ensure_ascii=False, default=str)})"); time.sleep(0.6)
                 r = ui(f"JSON.stringify({{cur: document.querySelectorAll('#lyw .ly.cur').length, gap: getComputedStyle(document.getElementById('gapm')).display}})")
                 d = json.loads(r)
-                check('唱完一句進間奏時，不會還顯示「這句還沒唱完」，會顯示間奏', d['cur'] == 0 and d['gap'] == 'block', line=i, gap_sec=round(L[i + 1]['t'] - L[i]['end'], 1), ui=d)
+                snap['t'] = L[i + 1]['t'] - 0.8
+                ui(f"onState({json.dumps(snap, ensure_ascii=False, default=str)})"); time.sleep(0.6)
+                d2 = json.loads(ui("JSON.stringify({cur: document.querySelectorAll('#lyw .ly.cur').length})"))
+                check('唱完一句進間奏時，不會還顯示「這句還沒唱完」，會顯示間奏；快到下一句時也不會跳回上一句', d['cur'] == 0 and d['gap'] == 'block' and d2['cur'] == 0,
+                      line=i, gap_sec=round(L[i + 1]['t'] - L[i]['end'], 1), ui=d, near_next=d2)
             else:
                 check('間奏檢查：這首歌詞沒有超過 4 秒的空檔（改用下一首）', True, note='skip')
             # 桌面歌詞：最長那句不能被截掉、背景要能真的透明
