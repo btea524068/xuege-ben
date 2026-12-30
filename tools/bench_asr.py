@@ -60,7 +60,7 @@ for jm in JA_MODES:
     rs = [x for x in res if f'good_{jm}' in x]
     if rs: summ['ja_' + jm] = {'n': len(rs), 'separable_pct': round(100 * sum(1 for x in rs if x[f'good_{jm}'] > x[f'bad_{jm}'] + 0.1) / len(rs), 1),
                                'good_mean': round(statistics.mean(x[f'good_{jm}'] for x in rs), 3), 'bad_mean': round(statistics.mean(x[f'bad_{jm}'] for x in rs), 3)}
-(OUT / 'asr_summary.json').write_text(json.dumps(summ, ensure_ascii=False, indent=1), encoding='utf-8')
-with open(OUT / 'asr.csv', 'w', newline='', encoding='utf-8-sig') as f:
+(OUT / f"asr_summary{'_' + ONLY if ONLY else ''}.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1), encoding='utf-8')
+with open(OUT / f"asr{'_' + ONLY if ONLY else ''}.csv", 'w', newline='', encoding='utf-8-sig') as f:
     w = csv.DictWriter(f, fieldnames=sorted({k for r in res for k in r}, key=lambda k: list(res[-1]).index(k) if k in res[-1] else 99)); w.writeheader(); w.writerows(res)
 print(json.dumps(summ, ensure_ascii=False, indent=1))
