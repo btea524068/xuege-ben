@@ -136,7 +136,7 @@ function audioSec(){
   const apps = (DEV.apps||[]).concat((st.apps||[])).filter((x,i,a)=>a.findIndex(y=>y[0]===x[0])===i);
   const appOpts = `<option value="" ${sel('',cfg.media_app)}>自動：正在播放的那個</option>${apps.map(([id,n])=>`<option value="${esc(id)}" ${sel(id,cfg.media_app)}>${esc(n)}</option>`).join('')}${cfg.media_app&&!apps.some(a=>a[0]===cfg.media_app)?`<option value="${esc(cfg.media_app)}" selected>${esc(cfg.media_app)}（目前沒開）</option>`:''}`;
   const outOpts = `<option value="" ${sel('',cfg.out_dev)}>Windows 預設喇叭</option>${DEV.out.map(d=>`<option value="${esc(d.id)}" ${sel(d.id,cfg.out_dev)}>${esc(d.name)}</option>`).join('')}`;
-  const scan = SCAN==='run' ? '<div class="memo">每個裝置錄一下，大約 2 秒…</div>' : Array.isArray(SCAN) ? `<div class="scan">${SCAN.sort((a,b)=>b.level-a.level).map(r=>`<div class="srow" onclick="setIn('${esc(r.spec)}')"><span>${esc(r.name)}</span><i><b style="width:${Math.min(100,Math.max(0,r.level)*400)}%"></b></i><em>${r.level<0?'無法錄':r.level>0.01?'有聲音':'安靜'}</em></div>`).join('')}<div class="memo">點一個有聲音的裝置就會改用它</div></div>` : '';
+  const scan = SCAN==='run' ? '<div class="memo">每個裝置錄一下，大約 2 秒…</div>' : Array.isArray(SCAN) && !SCAN.length ? '<div class="memo">這台電腦找不到任何播放或錄音裝置，請到 Windows 的「設定 → 系統 → 音效」確認</div>' : Array.isArray(SCAN) ? `<div class="scan">${SCAN.sort((a,b)=>b.level-a.level).map(r=>`<div class="srow" onclick="setIn('${esc(r.spec)}')"><span>${esc(r.name)}</span><i><b style="width:${Math.min(100,Math.max(0,r.level)*400)}%"></b></i><em>${r.level<0?'無法錄':r.level>0.01?'有聲音':'安靜'}</em></div>`).join('')}<div class="memo">點一個有聲音的裝置就會改用它</div></div>` : '';
   return `<div class="glass sec wide"><h3>${ic('wave')}音源</h3>
     <div class="arow"><label>辨識音源</label><select onchange="setIn(this.value)">${inOpts}</select><button class="btn" onclick="scanIn()">找出有聲音的裝置</button></div>
     <div class="meter"><i><b id="lvbar"></b></i><span id="lvtxt">${esc(st.capture_err||st.device||'—')}</span></div>
@@ -150,11 +150,10 @@ function audioSec(){
 function setPage(){
   const st=S.status||{}, dev = st.asr_device==='cuda'?'顯示卡模式':st.asr_device==='cpu'?'處理器模式':(st.asr_state||'載入中');
   const opt=(k,v,t,p)=>`<div class="opt ${cfg[k]===v?'on':''}" onclick="api().set('${k}',${JSON.stringify(v)});cfg['${k}']=${JSON.stringify(v)};render()"><div class="radio"></div><div><b>${t}</b><p>${p}</p></div></div>`;
-  return `<div class="top"><h1>設定</h1></div><div class="set">
+  return `<div class="top"><h1>設定</h1></div><div class="set">${audioSec()}
     <div class="glass sec"><h3>${ic('chip')}歌聲比對</h3><div class="gpu">${ic('check')}<div><b>目前：${dev}</b><div style="color:var(--ink3);font-size:12.5px;margin-top:3px">${esc(st.asr_err||st.asr_state||'')}</div></div></div>
       ${opt('asr','auto','自動（建議）','有夠力的顯示卡就用顯示卡；沒有就改用處理器，比對方法相同')}${opt('asr','cpu','只用處理器','給顯示卡很舊或是筆電用')}${opt('asr','off','關閉歌聲比對','只靠歌詞庫互相比對和歌曲長度')}</div>
-    <div class="glass sec"><h3>${ic('wave')}辨識</h3>${opt('use_media',true,'媒體資訊＋聲紋都用（建議）','先讀 Windows 媒體控制的歌名，再用聲紋確認')}${opt('use_media',false,'只用聲紋','播放軟體沒有提供歌名時用')}</div>
-    ${audioSec()}</div>`;
+    <div class="glass sec"><h3>${ic('wave')}辨識</h3>${opt('use_media',true,'媒體資訊＋聲紋都用（建議）','先讀 Windows 媒體控制的歌名，再用聲紋確認')}${opt('use_media',false,'只用聲紋','播放軟體沒有提供歌名時用')}</div></div>`;
 }
 
 // ---------- 共用 ----------

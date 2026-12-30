@@ -93,7 +93,7 @@ class Api:
             lv = list(ex.map(lambda sp: level_of(sp[0]), specs))
         return [{'spec': sp, 'name': n, 'level': round(l, 4)} for (sp, n), l in zip(specs, lv)]
     def replay_line(self):
-        from xuegeben.capture import play
+        from xuegeben.capture import play, friendly
         a, txt = self._eng.line_clip()
         if a is None:
             return {'ok': False, 'msg': txt}
@@ -101,16 +101,16 @@ class Api:
             name = play(a, self._cfg.get('out_dev', ''), self._eng.cap)
             return {'ok': True, 'msg': f'重聽：{txt}（從 {name} 播出）'}
         except Exception as e:
-            return {'ok': False, 'msg': f'播放失敗：{e}'}
+            return {'ok': False, 'msg': '播放失敗：' + friendly(e)}
     def test_output(self):
         import numpy as np
-        from xuegeben.capture import play, RATE
+        from xuegeben.capture import play, RATE, friendly
         t = np.arange(int(RATE * 0.6)) / RATE
         tone = (np.sin(2 * np.pi * 660 * t) * np.minimum(1, (0.6 - t) * 8) * 8000).astype(np.int16)
         try:
             return {'ok': True, 'msg': '已從 ' + play(tone, self._cfg.get('out_dev', ''), self._eng.cap) + ' 播出測試音'}
         except Exception as e:
-            return {'ok': False, 'msg': f'播放失敗：{e}'}
+            return {'ok': False, 'msg': '播放失敗：' + friendly(e)}
     def toggle_overlay(self):
         if self._overlay:
             self._overlay.destroy(); self._overlay = None; return False

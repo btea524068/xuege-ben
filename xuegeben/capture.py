@@ -11,6 +11,13 @@ import numpy as np
 RATE = 16000
 KEEP = 40          # 秒
 
+def friendly(e):
+    t = str(e)
+    if '0x80070490' in t: return '找不到音效裝置（0x80070490），請確認喇叭或虛擬音效線有接上並啟用'
+    if '0x88890004' in t: return '音效裝置被拔掉或停用了（0x88890004）'
+    if '0x8889000a' in t: return '音效裝置正被別的程式獨占使用（0x8889000A），請關掉該程式的「獨占模式」'
+    return t
+
 def _sc():
     import soundcard as sc
     return sc
@@ -25,7 +32,7 @@ def list_devices():
         try: r['default_out'] = sc.default_speaker().name
         except Exception: pass
     except Exception as e:
-        r['err'] = f'讀不到音效裝置：{e}'
+        r['err'] = '讀不到音效裝置：' + friendly(e)
     return r
 
 def _open(spec):
@@ -104,7 +111,7 @@ class Loopback:
                         self.buf.append((np.clip(x, -1, 1) * 32767).astype(np.int16))
                         self.t_end = time.time()
             except Exception as e:
-                self.err = f'錄音失敗：{e}'
+                self.err = '錄音失敗：' + friendly(e)
                 self._restart.wait(2)
 
     def last(self, sec):
