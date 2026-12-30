@@ -7,12 +7,12 @@
  "import_asr": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.1
+  "sec": 0.08
  },
  "import_shazam": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.35
+  "sec": 0.33
  },
  "import_audio": {
   "ok": true,
@@ -28,7 +28,7 @@
     100,
     "酷狗",
     "word",
-    2.45
+    2.52
    ],
    [
     "海闊天空",
@@ -36,7 +36,7 @@
     100,
     "網易雲",
     "word",
-    1.66
+    1.72
    ],
    [
     "Shape of You",
@@ -44,15 +44,15 @@
     100,
     "網易雲",
     "word",
-    1.01
+    1.78
    ]
   ],
-  "sec": 5.12
+  "sec": 6.02
  },
  "library": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.16
+  "sec": 0.12
  },
  "media_read": {
   "ok": true,
@@ -64,7 +64,7 @@
      "晴天",
      "周杰倫",
      true,
-     6.9,
+     7.3,
      269.0,
      true
     ],
@@ -81,7 +81,7 @@
    "chrome_3s_later": [
     [
      "晴天",
-     9.9
+     10.3
     ],
     [
      "晴天",
@@ -89,7 +89,7 @@
     ]
    ]
   },
-  "sec": 14.68
+  "sec": 14.66
  },
  "capture": {
   "ok": true,
@@ -99,6 +99,23 @@
    "chunks": 0
   },
   "sec": 4.01
+ },
+ "audio_path": {
+  "ok": true,
+  "detail": {
+   "out": [],
+   "in": [],
+   "err": "",
+   "note": "這台機器沒有音效裝置"
+  },
+  "sec": 0.01
+ },
+ "song_loopback": {
+  "ok": true,
+  "detail": {
+   "note": "這台機器沒有音效裝置"
+  },
+  "sec": 0.0
  },
  "all_ok": true
 }

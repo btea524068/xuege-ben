@@ -1,4 +1,4 @@
-2026-12-29 18:31:09,959 shazamio_core Initializing shazamio_core module
-2026-12-29 18:31:09,959 shazamio_core shazamio_core module initialized successfully
-2026-12-29 18:31:35,342 httpx2 HTTP Request: GET https://huggingface.co/api/models/mobiuslabsgmbh/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 307 Temporary Redirect"
-2026-12-29 18:31:35,362 httpx2 HTTP Request: GET https://huggingface.co/api/models/dropbox-dash/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 200 OK"
+2026-12-30 05:23:39,154 shazamio_core Initializing shazamio_core module
+2026-12-30 05:23:39,154 shazamio_core shazamio_core module initialized successfully
+2026-12-30 05:24:05,450 httpx2 HTTP Request: GET https://huggingface.co/api/models/mobiuslabsgmbh/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 307 Temporary Redirect"
+2026-12-30 05:24:05,494 httpx2 HTTP Request: GET https://huggingface.co/api/models/dropbox-dash/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 200 OK"
