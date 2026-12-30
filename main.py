@@ -111,8 +111,13 @@ class Api:
             import threading, time as _t
             cap = self._eng.cap; before = cap.level(1.0)
             box = {}
-            th = threading.Thread(target=lambda: box.update(name=play(tone, self._cfg.get('out_dev', ''), None)), daemon=True); th.start()
+            def go():
+                try: box['name'] = play(tone, self._cfg.get('out_dev', ''), None)
+                except Exception as e: box['err'] = e
+            th = threading.Thread(target=go, daemon=True); th.start()
             _t.sleep(0.75); during = cap.level(0.5); th.join(3)
+            if 'err' in box:
+                raise box['err']
             heard = during > max(0.01, before * 1.5)
             msg = '已從 ' + box.get('name', '輸出裝置') + ' 播出測試音；'
             msg += '辨識音源有收到，設定正確' if heard else '辨識音源沒有收到測試音（如果辨識音源和輸出裝置不是同一條路，這是正常的；用機架時請在播歌時看音量表有沒有動）'
