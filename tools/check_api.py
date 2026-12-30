@@ -23,4 +23,7 @@ for m in re.finditer(r'on(?:click|change|input|keydown|dblclick|contextmenu)="([
 nojs = sorted(c for c in calls if c not in defined and c not in builtin)
 print(f'按鈕呼叫 {len(calls)} 個畫面函式')
 for k in nojs: print('畫面函式缺少：', k)
-sys.exit(1 if (missing or nojs) else 0)
+# 按鈕裡直接塞 JSON.stringify(字串) 會產生雙引號，把 onclick="..." 提早結束（v0.2.0 歌聲比對選項按了會出錯）
+bad = [m.group(0)[:60] for m in re.finditer(r'on\w+="[^"]*\$\{JSON\.stringify\(', js)]
+for b in bad: print('按鈕內引號會壞掉：', b)
+sys.exit(1 if (missing or nojs or bad) else 0)

@@ -1,5 +1,5 @@
 """今天練歌了沒：主程式（Windows）。視窗用 WebView2 顯示 ui/ 裡的介面，背景跑 engine。"""
-import os, sys, json, threading, logging, ctypes
+import os, sys, json, threading, logging, ctypes, time
 import webview
 from xuegeben.engine import Engine
 
@@ -148,7 +148,12 @@ class Api:
         except Exception as ex:
             msg, ok = '播放失敗：' + friendly(ex), False
         finally:
-            if paused: e.control('play')
+            if paused:
+                time.sleep(0.3); e.control('play')
+                def recheck():       # 播放程式偶爾沒接到「繼續播放」（暫停和繼續太接近時），再確認一次
+                    time.sleep(1.5)
+                    if not e.playing: e.control('play')
+                threading.Thread(target=recheck, daemon=True).start()
         if ok and not paused and e.playing:
             msg += '；這個播放程式不能暫停，會和原曲一起出聲'
         return {'ok': ok, 'msg': msg, 'paused_player': paused}

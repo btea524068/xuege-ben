@@ -296,17 +296,21 @@ def run(api, out_dir, scen_dir):
                 check('A-B 循環：這段試聽裡句子不夠', False, lines_in_window=len(inwin))
             # 重聽：要先讓播放程式暫停，播完再繼續
             time.sleep(4)
-            st_before = eng.playing; r = api.replay_line(); time.sleep(1.5)
+            st_before = eng.playing; r = api.replay_line(); time.sleep(3.5)
             check('重聽這句：會先暫停播放程式（不會兩個聲音疊在一起），之後恢復播放', r.get('paused_player') and eng.playing,
                   result=r, playing_before=st_before, playing_after=eng.playing, note='測試機沒有喇叭，聲音本身播不出來，只能檢查暫停與恢復')
             # 跟著唸
             if len(inwin) >= 2:
-                api.drill_start(inwin[0], 2, 1); states = set()
-                for _ in range(50):
+                # 選試聽範圍內、下一句也在範圍內、長度最短的一句
+                cand = [i for i in inwin[:-1] if i + 1 in inwin]
+                di = min(cand, key=lambda i: L[i + 1].t - L[i].t) if cand else inwin[0]
+                api.drill_start(di, 2, 1); states = set(); t_d = time.time()
+                while time.time() - t_d < 60:
                     time.sleep(0.3); d = eng.drill
                     if d: states.add((d['i'], d['phase'], d['left']))
+                    if d and d['i'] > di and d['phase'] == 'play': time.sleep(1); break
                 api.drill_stop()
-                check('跟著唸：播一句、停、再播一次、換下一句', any(p == 'gap' for _, p, _ in states) and len({i for i, _, _ in states}) >= 2, states=sorted(states)[:10])
+                check('跟著唸：播一句、停、再播一次、換下一句', any(p == 'gap' for _, p, _ in states) and len({i for i, _, _ in states}) >= 2, line=di, line_sec=round(L[di + 1].t - L[di].t, 1) if di + 1 < len(L) else None, seconds=round(time.time() - t_d, 1), states=sorted(states)[:12])
         # ---------- 4. 快速鍵改鍵、歌曲庫刪除 ----------
         hk = api.set_hotkey('again', 'CTRL+ALT+SHIFT+Y'); it = next(h for h in hk if h['action'] == 'again')
         check('快速鍵可以改：重唱這句改成 Ctrl+Alt+Shift+Y', it['ok'] and it['combo'] == 'CTRL+ALT+SHIFT+Y', now=it)
@@ -324,7 +328,7 @@ def run(api, out_dir, scen_dir):
             api._win.evaluate_js(f"go('{pg}')"); time.sleep(2)
             total = ui("document.querySelectorAll('#main button, #main .sw, #main .seg button, #main [onclick]').length")
             total = total if isinstance(total, int) else 0; n_ok = 0
-            for i in range(min(total, 60)):
+            for i in range(min(total, 150)):
                 api._win.evaluate_js(f"go('{pg}')") if ui("page") != pg else None
                 lab = ui(f"(()=>{{const b=[...document.querySelectorAll('#main button, #main .sw, #main .seg button, #main [onclick]')][{i}]; if(!b) return null; return (b.textContent||b.title||b.getAttribute('onclick')||'').trim().slice(0,24);}})()")
                 if lab is None: continue
@@ -342,6 +346,10 @@ def run(api, out_dir, scen_dir):
         ui("setKey('trad',false)"); time.sleep(1); t_off = api.settings().get('trad')
         ui("setKey('trad',true)"); time.sleep(1); t_on = api.settings().get('trad')
         check('設定頁「繁體」開關會存起來', t_off is False and t_on is True, off=t_off, on=t_on)
+        # 歌聲比對模式的選項（v0.2.0 起這幾個選項按了會出錯）
+        ui("[...document.querySelectorAll('.opt')].find(e=>e.textContent.includes('只用處理器')).click()"); time.sleep(1); m1 = api.settings().get('asr')
+        ui("[...document.querySelectorAll('.opt')].find(e=>e.textContent.includes('自動（建議）')).click()"); time.sleep(1); m2 = api.settings().get('asr')
+        check('設定頁「歌聲比對」選項按了會存起來（只用處理器 → 自動）', m1 == 'cpu' and m2 == 'auto', first=m1, then=m2)
         for pg in ('learn', 'src', 'set', 'about'):
             api._win.evaluate_js(f"go('{pg}')"); time.sleep(2.5)
             n = ui("document.querySelector('#main').innerText.length")
