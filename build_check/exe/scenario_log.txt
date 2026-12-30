@@ -1,5 +1,2 @@
-18:52:46 沒過 第 1 首（國語，標題「張遠 - 看著我的眼睛說【動態歌詞L」）認對歌並找到歌詞 {"seconds": null, "expect": "看著我的眼睛說", "got": null, "conf": null, "lyric_kind": null, "ui": "{\"n\":0}"}
-18:53:33 沒過 第 2 首（國語，標題「愛情你比我想的閣較偉大 (《當男人戀」）認對歌並找到歌詞 {"seconds": null, "expect": "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲)", "got": null, "conf": null, "lyric_kind": null, "ui": "{\"n\":0}"}
-18:54:13 沒過 第 2 首：影片前奏比原曲長 4.0 秒，歌詞時間自動補上 {"vid_off": null, "seconds": 40.0}
-18:55:00 沒過 第 3 首（國語，標題「一遍兩遍『真的好想再見你一面』」）認對歌並找到歌詞 {"seconds": null, "expect": "一遍兩遍", "got": null, "conf": null, "lyric_kind": null, "ui": "{\"n\":0}"}
-18:55:20 沒過 情境測試途中出錯 {"error": "Traceback (most recent call last):\n  File \"xuegeben\\scenario.py\", line 141, in run\n    check(f'第 {k + 1} 首：聲紋說是「{tr[\"sz_override\"][\"title\"]}」時，不會被換掉', s2 is s and same(s2.title, tr['expect_title']),\n                                                                                
+23:22:15 沒過 讀得到 Chrome 正在播的影片標題、播放中、秒數會往前走 {"seconds": 33.2, "pos": [null, null], "media_seen": null}
+23:22:16 沒過 情境測試途中出錯 {"error": "Traceback (most recent call last):\n  File \"xuegeben\\scenario.py\", line 131, in run\n    raise RuntimeError('讀不到 Chrome 的播放資訊，後面的測試沒有意義')\nRuntimeError: 讀不到 Chrome 的播放資訊，後面的測試沒有意義\n", "media_seen": null}
