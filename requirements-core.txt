@@ -1,0 +1,10 @@
+requests
+rapidfuzz
+opencc-python-reimplemented
+shazamio
+av
+numpy
+pypinyin
+sudachipy
+sudachidict_small
+ToJyutping

@@ -1,0 +1,101 @@
+﻿agree,artist,artist_sim,cat,chart,conf,dur,dur_diff,found,got_artist,got_title,kind,nsrc,rank,sec,src,sz_artist,sz_conf,sz_found,sz_off_a,sz_off_b,sz_off_err,sz_ok_a,sz_ok_b,sz_same,sz_sec,sz_timeout,sz_title,sz_title_b,title,title_sim,total_sec
+3,G.E.M. 鄧紫棋,1.0,粵語,KKBOX daily,100,239.01,0.0,True,G.E.M.,喜欢你,word,4,1,5.89,酷狗,邓紫棋,100,True,44.982082031,,,True,False,True,0.2,False,喜欢你,,喜歡你,1.0,71.1
+5,Beyond,1.0,粵語,KKBOX daily,100,239.507,0.1,True,Beyond,海阔天空,word,4,2,5.67,網易雲,Beyond,100,True,199.279890625,214.283,0.0,True,True,True,0.1,False,海阔天空,海阔天空,海闊天空 - Edit,1.0,82.1
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,283.52,0.0,True,陈奕迅,浮夸,word,4,3,6.4,網易雲,陈奕迅,100,True,62.996597656,,,True,False,True,0.4,True,浮夸,,浮誇 - Album Version,1.0,56.1
+2,Various Artists,0,粵語,KKBOX daily,100,,,True,Beyond,光辉岁月,word,3,4,5.21,網易雲,,,,,,,,,,,,,,光輝歲月 - Album Version,1.0,5.9
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,259.133,0.2,True,陈奕迅,富士山下,word,4,5,1.63,網易雲,,,,,,,False,False,,10.0,True,,,富士山下 - Album Version,1.0,108.3
+3,劉德華 (Andy Lau),1.0,粵語,KKBOX daily,98,228.84,1.2,True,劉德華,暗裡著迷,line,3,6,2.09,LRCLIB,刘德华,100,True,42.181429687000005,57.183191406,0.0,True,True,True,0.3,False,暗里着迷,暗里着迷,暗裡著迷 - 粵,1.0,87.6
+5,王菲 (Faye Wong),1.0,粵語,KKBOX daily,100,275.44,1.2,True,王菲,季候风,word,4,7,2.07,酷狗,,,,,,,False,False,,10.0,True,,,季候風,1.0,103.1
+3,劉德華 (Andy Lau),1.0,粵語,KKBOX daily,100,270.92,0.9,True,刘德华,我年轻过,word,3,8,2.53,酷狗,刘德华,98,True,44.982648437,,,True,False,True,0.9,True,我年轻过,,我年輕過,1.0,105.3
+6,鄭中基 (Ronald Cheng),1.0,粵語,KKBOX daily,100,243.72,0.2,True,郑中基,无赖,word,4,9,2.46,酷狗,,,,,,,False,False,,1.2,False,,,無賴,1.0,86.2
+6,薛凱琪 (Fiona Sit),1.0,粵語,KKBOX daily,100,225.021,0.0,True,薛凯琪,一起老去,word,4,10,3.42,網易雲,,,,,,,False,False,,1.2,True,,,一起老去 - 電影: 閨密 主題曲,1.0,90.5
+4,劉德華 (Andy Lau),1.0,粵語,KKBOX daily,100,200.88,0.0,True,刘德华,无间道,word,3,11,1.64,酷狗,刘德华,100,True,42.981566406,,,True,False,True,0.2,False,无间道,,無間道 - 粵,1.0,88.2
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,277.04,0.0,True,陈奕迅,葡萄成熟时,word,4,12,2.12,酷狗,,,,,,,False,False,,10.0,True,,,葡萄成熟時 - Album Version,1.0,106.9
+5,張國榮 (Leslie Cheung),1.0,粵語,KKBOX daily,100,322.973,1.1,True,张国荣,追,word,4,13,2.7,網易雲,张国荣,100,True,44.8353125,,,True,False,True,0.8,True,追,,追,1.0,107.5
+5,謝霆鋒 (Nicholas Tse),1.0,粵語,KKBOX daily,100,290.063,0.6,True,谢霆锋,玉蝴蝶,word,4,14,2.21,網易雲,谢霆锋,100,True,44.43690625,,,True,False,True,1.2,True,玉蝴蝶,,玉蝴蝶,1.0,97.7
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,278.133,0.0,True,陈奕迅,陀飞轮,word,4,15,1.96,網易雲,陈奕迅,100,True,63.075414062,,,True,False,True,1.0,True,陀飞轮,,陀飛輪 - Album Version,1.0,93.4
+4,謝霆鋒 (Nicholas Tse),1.0,粵語,KKBOX daily,98,212.222,0.2,True,謝霆鋒,活著Viva,line,4,16,1.47,LRCLIB,,,,,,,False,False,,10.0,True,,,活著Viva,1.0,96.0
+5,王菲 (Faye Wong),1.0,粵語,KKBOX daily,100,280.96,1.1,True,王菲,暧昧,word,4,17,2.49,網易雲,,,,,,,False,False,,10.0,True,,,曖昧 - Album Version,1.0,106.3
+2,鄭伊健 (Ekin Cheng),1.0,粵語,KKBOX daily,100,224.253,1.2,True,郑伊健,极速,word,4,18,1.35,網易雲,,,,,,,False,False,,10.0,True,,,極速,1.0,94.3
+6,Beyond,1.0,粵語,KKBOX daily,98,278.107,,True,BEYOND,真的爱妳,line,4,19,0.87,QQ 音樂,,,,,,,False,False,,10.0,True,,,真的愛妳 - Album Version,1.0,94.4
+6,李克勤 (Hacken Lee),1.0,粵語,KKBOX daily,100,195.16,0.2,True,李克勤,护花使者,word,4,20,2.58,酷狗,,,,,,,False,False,,10.0,True,,,護花使者 - Album Version,1.0,96.0
+5,張學友 (Jacky Cheung),1.0,粵語,KKBOX daily,100,270.987,0.0,True,张学友,饿狼传说,word,4,21,1.26,網易雲,,,,,,,False,False,,10.0,True,,,餓狼傳說 - Album Version,1.0,96.0
+5,Twins,1.0,粵語,KKBOX daily,100,210.696,1.9,True,Twins,下一站天后,word,4,22,1.83,網易雲,,,,,,,False,False,,10.0,True,,,下一站天后,1.0,96.0
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,207.852,0.0,True,陈奕迅,岁月如歌,word,4,23,1.61,網易雲,,,,,,,False,False,,10.0,True,,,歲月如歌,1.0,96.0
+5,王菲 (Faye Wong),1.0,粵語,KKBOX daily,100,272.0,2.0,True,王菲,爱与痛的边缘,word,4,24,1.3,網易雲,,,,,,,False,False,,10.0,True,,,愛與痛的邊緣 - Album Version,1.0,96.0
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,280.693,0.5,True,陈奕迅,Lonely Christmas,word,4,25,1.53,網易雲,,,,,,,False,False,,10.0,True,,,Lonely Christmas,1.0,96.0
+4,鄭伊健 (Ekin Cheng),1.0,粵語,KKBOX daily,100,212.24,0.6,True,郑伊健,友情岁月（电影《古惑仔之人在江湖》主题曲）,word,3,26,1.89,網易雲,,,,,,,False,False,,10.0,True,,,友情歲月（電影《古惑仔之人在江湖》主題曲）,1.0,96.0
+4,鄭伊健 (Ekin Cheng),1.0,粵語,KKBOX daily,100,,,True,郑伊健,甘心替代你（电影《古惑仔3之只手遮天》插曲）,word,3,27,1.38,網易雲,,,,,,,,,,,,,,甘心替代你（電影《古惑仔3之隻手遮天》插曲）,1.0,1.6
+5,張學友 (Jacky Cheung),1.0,粵語,KKBOX daily,98,311.107,1.6,True,张学友,祇想一生跟你走,line,4,28,1.21,網易雲,,,,,,,False,False,,10.0,True,,,祇想一生跟你走,1.0,94.4
+5,Beyond,1.0,粵語,KKBOX daily,100,325.44,0.5,True,Beyond,灰色轨迹,word,4,29,1.74,網易雲,,,,,,,False,False,,10.0,True,,,灰色軌跡 - 電影《天若有情》歌曲,1.0,96.0
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,205.253,0.9,True,陈奕迅,明年今日,word,4,30,2.29,網易雲,,,,,,,False,False,,10.0,True,,,明年今日,1.0,96.0
+1,黃俊榮 Amsden,1.0,粵語,KKBOX daily,81,226.23,0.0,True,Amsden 黄俊荣,你离开，我失控,line,2,31,1.54,網易雲,,,,,,,False,False,,10.0,True,,,你離開，我失控,1.0,96.0
+2,李佳薇 (Jess Lee),1.0,粵語,KKBOX daily,96,210.462,0.9,True,李佳薇,甲乙丙丁 (粤语版),line,2,32,1.24,網易雲,,,,,,,False,False,,10.0,True,,,甲乙丙丁Strangers - 粵語版,0.92,96.0
+3,劉德華 (Andy Lau),1.0,粵語,KKBOX daily,100,267.84,0.0,True,刘德华,当我遇上你,word,3,33,1.28,酷狗,,,,,,,False,False,,10.0,True,,,當我遇上你 - 粵,1.0,96.0
+6,劉德華 (Andy Lau),1.0,粵語,KKBOX daily,100,234.667,0.9,True,刘德华,一起走过的日子,word,4,34,3.7,酷狗,,,,,,,False,False,,10.0,True,,,一起走過的日子 - 電影《至尊無上II之永霸天下》歌曲,1.0,96.0
+6,李克勤 (Hacken Lee),1.0,粵語,KKBOX daily,100,290.973,2.4,True,李克勤,月半小夜曲,word,4,35,2.47,酷狗,,,,,,,False,False,,10.0,True,,,月半小夜曲,1.0,96.0
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,223.6,0.2,True,陈奕迅,K歌之王,word,4,36,1.24,網易雲,,,,,,,False,False,,10.0,True,,,K 歌之王,1.0,96.0
+5,Beyond,1.0,粵語,KKBOX daily,100,273.773,2.1,True,Beyond,喜欢妳,word,4,37,1.85,網易雲,,,,,,,False,False,,10.0,True,,,喜歡妳,1.0,96.0
+5,李克勤 (Hacken Lee),1.0,粵語,KKBOX daily,100,287.173,0.0,True,李克勤,红日,word,4,38,2.33,網易雲,,,,,,,False,False,,10.0,True,,,紅日 - 電視劇「他來自天堂」主題曲,1.0,96.0
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,208.627,0.0,True,陈奕迅,单车,word,4,39,1.37,網易雲,,,,,,,False,False,,10.0,True,,,單車,1.0,96.0
+5,楊千嬅 (Miriam Yeung),1.0,粵語,KKBOX daily,100,199.041,0.0,True,杨千嬅,处处吻,word,4,40,1.32,網易雲,,,,,57.929511718,,False,True,,10.0,True,,处处吻,處處吻,1.0,86.2
+5,李克勤 (Hacken Lee),1.0,粵語,KKBOX daily,100,262.373,0.0,True,李克勤,一生不变,word,4,41,1.39,網易雲,李克勤,100,True,87.842390625,,,True,False,True,0.2,True,一生不变,,一生不變 - Album Version,1.0,97.9
+5,盧巧音 (Candy Lo),1.0,粵語,KKBOX daily,100,179.999,0.0,True,卢巧音,好心分手,word,4,42,1.57,網易雲,卢巧音,100,True,48.1784375,63.178039062,-0.0,True,True,True,0.2,False,好心分手,好心分手,好心分手,1.0,87.8
+5,楊千嬅 (Miriam Yeung),1.0,粵語,KKBOX daily,100,221.707,1.0,True,杨千嬅,野孩子,word,4,43,1.28,網易雲,,,,,90.02815625,,False,True,,10.0,True,,野孩子,野孩子 - Album Version,1.0,86.2
+4,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,238.08,0.1,True,陈奕迅,于心有愧,word,3,44,1.95,網易雲,陈奕迅,100,True,45.058398437,,,True,False,True,0.2,True,于心有愧,,於心有愧 - Album Version,1.0,95.4
+5,陳慧嫻 (Priscilla Chan),1.0,粵語,KKBOX daily,100,301.387,0.9,True,陈慧娴,千千阕歌,word,4,45,1.44,網易雲,,,,,,,False,False,,10.0,True,,,千千闋歌,1.0,106.1
+5,王菲 (Faye Wong),1.0,粵語,KKBOX daily,100,265.48,0.7,True,王菲,约定,word,4,46,1.35,網易雲,王菲,100,True,56.334605468,,,True,False,True,0.2,True,约定,,約定 - Album Version,1.0,105.8
+5,陳奕迅 (Eason Chan),1.0,粵語,KKBOX daily,100,277.83,0.2,True,陈奕迅,苦瓜,word,4,47,1.54,酷狗,陈奕迅,100,True,80.79840625,95.796234375,-0.0,True,True,True,0.2,False,苦瓜,苦瓜,苦瓜 - Album Version,1.0,98.3
+2,Beyond,1.0,粵語,KKBOX daily,100,298.32,0.2,True,Beyond,光辉岁月,word,4,48,1.59,網易雲,Beyond,100,True,52.2354375,67.236375,0.0,True,True,True,0.2,False,光辉岁月,光辉岁月,光輝歲月,1.0,86.2
+5,Beyond,1.0,粵語,KKBOX daily,100,317.0,0.1,True,Beyond,情人,word,4,49,1.96,網易雲,Beyond,100,True,139.07865625,154.0671875,-0.01,True,True,True,0.2,False,情人,情人,情人,1.0,88.1
+4,張學友 (Jacky Cheung),1.0,粵語,KKBOX daily,100,240.387,1.9,True,张学友,总有一天等到你,word,3,50,1.79,網易雲,,,,,93.91684375,,False,True,,10.0,True,,总有一天等到你,總有一天等到你 - 電影「超級學校霸王」主題曲,1.0,84.5
+5,王菲 (Faye Wong),1.0,粵語,KKBOX weekly,99,257.8,2.9,True,王菲,容易受伤的女人,word,4,33,1.25,酷狗,,,,,,,False,False,,10.0,True,,,容易受傷的女人 - Album Version,1.0,103.5
+5,鄭秀文 (Sammi Cheng),1.0,粵語,KKBOX weekly,100,206.093,0.1,True,郑秀文,终身美丽,word,4,38,1.22,網易雲,郑秀文,100,True,42.980628906,,,True,False,True,0.2,True,终身美丽,,終身美麗 (電影“瘦身男女”主題曲),1.0,105.9
+5,Gareth.T,1.0,粵語,KKBOX weekly,100,210.027,2.0,True,Gareth.T,用背脊唱情歌,word,4,39,0.85,酷狗,Gareth.T,100,True,42.979910155999995,,,True,False,True,0.2,True,用背脊唱情歌,,用背脊唱情歌,1.0,92.8
+6,Gareth.T,1.0,粵語,KKBOX weekly,100,222.668,0.0,True,Gareth.T,紧急联络人,word,4,48,2.64,網易雲,Gareth.T,81,True,42.981324218000005,57.98078125,-0.0,True,True,True,0.2,False,Emergency Contact,Emergency Contact,緊急聯絡人,1.0,96.8
+5,梅艷芳 (Anita Mui),1.0,粵語,KKBOX weekly,100,310.737,1.3,True,梅艳芳,夕阳之歌,word,4,50,1.65,網易雲,梅艳芳,100,True,42.979117187,57.981195312000004,0.0,True,True,True,0.2,False,夕阳之歌,夕阳之歌,夕陽之歌,1.0,87.0
+5,林子祥 (George Lam),1.0,粵語,KKBOX weekly 2026-12-15,100,299.04,0.0,True,林子祥,敢愛敢做,word,4,31,3.66,網易雲,,,,,,,False,False,,10.0,True,,,敢愛敢做,1.0,106.3
+5,譚詠麟 (Alan Tam),1.0,粵語,KKBOX weekly 2026-12-15,100,231.4,1.9,True,谭咏麟,爱情陷阱,word,4,48,1.42,網易雲,谭咏麟,100,True,56.730648437000006,71.729703125,-0.0,True,True,True,0.2,False,爱情陷阱,爱情陷阱,愛情陷阱 - Album Version,1.0,86.2
+5,梁朝偉 (Tony Leung),1.0,粵語,KKBOX weekly 2026-12-08,100,220.0,0.0,True,梁朝伟,一天一点爱恋,word,4,47,1.91,酷狗,,,,,,,False,False,,10.0,True,,,一天一點愛戀,1.0,105.1
+3,鄭秀文 (Sammi Cheng),1.0,粵語,KKBOX weekly 2026-12-01,100,225.0,0.0,True,郑秀文,一场自我对话,word,4,24,2.0,酷狗,郑秀文,98,True,42.948609375,,,True,False,True,0.2,True,一场自我对话,,一場自我對話,1.0,105.8
+2,羅大佑 (Lo Ta You),1.0,粵語,KKBOX weekly 2026-11-24,100,253.056,0.8,True,罗大佑,皇后大道东,word,2,32,1.95,酷狗,罗大佑 & 蒋志光,100,True,44.982394531,59.977429687000004,-0.0,True,True,True,0.2,False,皇后大道东,皇后大道东,皇后大道東,1.0,87.1
+2,黃俊榮 Amsden,1.0,粵語,KKBOX weekly 2026-11-10,98,220.588,,True,黄俊荣 Amsden,未完成的约定,line,2,22,2.24,QQ 音樂,黄俊荣,98,True,47.996214843000004,,,True,False,True,0.2,True,未完成的约定,,未完成的約定,1.0,93.8
+6,張學友 (Jacky Cheung),1.0,粵語,KKBOX weekly 2026-11-03,100,285.507,2.0,True,张学友,分手总要在雨天,word,4,49,2.26,網易雲,张学友,100,True,44.86524218700001,59.870546875,0.01,True,True,True,0.2,False,分手总要在雨天,分手总要在雨天,分手總要在雨天 - Album Version,1.0,87.6
+5,G.E.M. 鄧紫棋,1.0,粵語,KKBOX weekly 2026-10-27,100,234.813,1.0,True,G.E.M.邓紫棋,Where Did U Go,word,4,47,1.51,網易雲,,,,,,,False,False,,10.0,True,,,Where Did U Go (G.E.M.重生版),1.0,107.2
+4,马健涛,1.0,粵語,KKBOX weekly 2026-10-13,100,232.277,0.0,True,马健涛,你是我唯一的执着,word,4,48,1.06,酷狗,马健涛,100,True,119.976546875,,,True,False,True,0.2,True,你是我唯一的执着,,你是我唯一的执着,1.0,106.3
+3,Kiri T,1.0,粵語,Apple hk,90,234.627,11.4,True,Kiri T,无人驾驶,word,3,1,1.25,酷狗,,,,,,,False,False,,0.9,True,,,無人駕駛 (5:55pm on the bus) [Live],1.0,95.2
+2,BESTie,1.0,粵語,Apple hk,98,192.07,1.9,True,BESTIE,Love Options,line,3,2,0.86,LRCLIB,베스티,63,True,44.983058593,,,True,False,True,0.2,True,Love Options,,Love Options,1.0,93.5
+4,The Weeknd,1.0,粵語,Apple hk,100,216.993,0.0,True,The Weeknd,Hong Kong,word,4,3,0.77,酷狗,,,,,,,False,False,,10.0,True,,,Hong Kong (feat. 王菲季候風),1.0,96.0
+2,MC 張天賦,1.0,粵語,Apple hk,98,236.991,0.0,True,MC 张天赋,有一位懂我,line,3,4,1.84,網易雲,,,,,,,False,False,,10.0,True,,,有一位懂我,1.0,106.6
+3,MC 張天賦,1.0,粵語,Apple hk,98,249.137,0.0,True,MC 张天赋,说谎者,line,3,6,2.62,網易雲,,,,,,,False,False,,10.0,True,,,說謊者,1.0,96.0
+4,A2O & A2O LITE,1.0,粵語,Apple hk,100,208.0,0.0,True,A2O LITE,NEON,word,4,7,1.29,酷狗,,,,,,,False,False,,10.0,True,,,NEON,1.0,94.9
+5,陳奕迅,1.0,粵語,Apple hk,100,277.04,0.0,True,陈奕迅,葡萄成熟时,word,4,8,0.84,酷狗,,,,,,,False,False,,10.0,True,,,葡萄成熟時,1.0,96.0
+5,陳奕迅,1.0,粵語,Apple hk,100,278.133,0.0,True,陈奕迅,陀飞轮,word,4,9,0.87,網易雲,,,,,,,False,False,,10.0,True,,,陀飛輪,1.0,96.0
+3,MC 張天賦,1.0,粵語,Apple hk,98,256.014,0.0,True,MC 张天赋,男人怎可以,line,3,10,1.44,網易雲,,,,,,,False,False,,10.0,True,,,男人怎可以,1.0,96.0
+5,陳奕迅,1.0,粵語,Apple hk,100,207.852,0.0,True,陈奕迅,岁月如歌,word,4,11,0.88,網易雲,,,,,,,False,False,,10.0,True,,,歲月如歌,1.0,96.0
+2,MC 張天賦,1.0,粵語,Apple hk,98,269.119,0.0,True,MC 张天赋,怀疑人生,line,3,13,1.68,網易雲,,,,,,,False,False,,10.0,True,,,懷疑人生,1.0,96.0
+4,SIENNA SPIRO,1.0,粵語,Apple hk,100,170.719,0.3,True,SIENNA SPIRO,The End Of The World,word,3,14,0.76,酷狗,,,,,,,False,False,,10.0,True,,,The End Of The World (From “Avengers: Doomsday”),1.0,96.0
+5,Kiri T,1.0,粵語,Apple hk,100,232.84,0.0,True,Kiri T,至少做一件离谱的事,word,4,15,1.06,酷狗,,,,,,,False,False,,10.0,True,,,至少做一件離譜的事,1.0,96.0
+5,MC 張天賦,1.0,粵語,Apple hk,100,273.39,0.0,True,MC 张天赋,记忆棉,word,4,16,2.3,網易雲,,,,,,,False,False,,10.0,True,,,記憶棉,1.0,96.0
+6,彭羚,1.0,粵語,Apple hk,100,251.576,1.2,True,彭羚,无人驾驶,word,4,17,1.46,網易雲,,,,,,,False,False,,10.0,True,,,無人駕駛,1.0,96.0
+5,陳奕迅,1.0,粵語,Apple hk,100,232.48,0.3,True,陈奕迅,十面埋伏,word,4,18,0.85,網易雲,,,,,,,False,False,,10.0,True,,,十面埋伏,1.0,96.0
+4,晚安莉莉,1.0,粵語,Apple hk,100,244.054,0.1,True,晚安莉莉,我看见今晚的月色很美，你呢？,word,4,19,2.3,酷狗,,,,,,,False,False,,10.0,True,,,"我看見今晚的月色很美,你呢?",1.0,96.0
+5,陳奕迅,1.0,粵語,Apple hk,100,278.64,0.0,True,陈奕迅,任我行,word,4,20,1.31,網易雲,,,,,,,False,False,,10.0,True,,,任我行,1.0,96.0
+5,洪嘉豪,1.0,粵語,Apple hk,100,219.386,1.4,True,洪嘉豪,黑玻璃,word,4,21,1.02,酷狗,,,,,,,False,False,,10.0,True,,,黑玻璃,1.0,96.0
+3,古巨基,1.0,粵語,Apple hk,100,687.106,0.1,True,古巨基,劲金K歌,word,3,22,1.48,酷狗,,,,,,,False,False,,10.0,True,,,勁金K歌,1.0,96.0
+5,陳奕迅,1.0,粵語,Apple hk,100,222.351,0.0,True,陈奕迅,K 歌之王,word,4,23,0.89,網易雲,,,,,,,False,False,,10.0,True,,,K歌之王,1.0,96.0
+3,MC 張天賦,1.0,粵語,Apple hk,98,226.72,0.0,True,MC 张天赋,无名氏,line,3,24,2.1,網易雲,,,,,,,False,False,,10.0,True,,,無名氏,1.0,96.0
+3,陳奕迅,1.0,粵語,Apple hk,100,259.133,0.2,True,陈奕迅,富士山下,word,4,25,0.88,網易雲,,,,,,,False,False,,10.0,True,,,富士山下,1.0,96.0
+3,MC 張天賦,1.0,粵語,Apple hk,98,215.155,0.0,True,MC 张天赋,至少相拥没错,line,3,26,1.84,網易雲,,,,,,,False,False,,10.0,True,,,至少相擁沒錯,1.0,96.0
+3,陳奕迅,1.0,粵語,Apple hk,100,275.973,0.0,True,陈奕迅,沙龙,word,4,27,2.02,酷狗,,,,,,,False,False,,10.0,True,,,沙龍,1.0,96.0
+0,ILLIT,1.0,粵語,Apple hk,63,181.912,,True,ILLIT,You're Under Arrest,line,3,28,1.04,QQ 音樂,,,,,59.98384375,,False,True,,10.0,True,,You’re Under Arrest,You’re Under Arrest,1.0,86.2
+5,陳奕迅,1.0,粵語,Apple hk,100,205.253,0.9,True,陈奕迅,明年今日,word,4,29,0.88,網易雲,,,,,,,False,False,,0.2,True,,,明年今日,1.0,84.0
+2,MC 張天賦,1.0,粵語,Apple hk,100,223.951,0.0,True,MC 张天赋,老派约会之必要,word,3,30,1.78,網易雲,MC 张天赋,100,True,42.980328125,57.982140625,0.0,True,True,True,0.2,False,老派约会之必要,老派约会之必要,老派約會之必要,1.0,87.1
+3,MC 張天賦 & 陳蕾,1.0,粵語,Apple hk,100,232.002,0.0,True,MC 张天赋、陈蕾,永久损毁,word,3,31,1.61,網易雲,,,,,,,False,False,,10.0,True,,,永久損毀,1.0,108.0
+5,側田,1.0,粵語,Apple hk,100,249.266,0.0,True,侧田,美丽之最,word,4,32,1.09,網易雲,侧田,100,True,42.940890625,,,True,False,True,0.2,True,美丽之最,,美麗之最,1.0,106.7
+6,側田,1.0,粵語,Apple hk,100,217.014,0.0,True,侧田,命硬,word,4,33,1.4,網易雲,侧田,100,True,42.912378906,57.913367187000006,0.0,True,True,True,0.2,False,命硬,命硬,命硬,1.0,87.6
+5,陳奕迅,1.0,粵語,Apple hk,100,226.587,0.6,True,陈奕迅,Shall We Talk,word,4,34,1.21,網易雲,陈奕迅,100,True,44.981546875,,,True,False,True,0.2,True,Shall We Talk,,Shall We Talk,1.0,93.8
+3,Kiri T,1.0,粵語,Apple hk,87,238.16,14.2,True,Kiri T,三十日,word,3,35,1.73,酷狗,侧田,100,True,42.980773437,57.982859375,0.0,True,True,True,0.2,False,三十日,三十日,三十日 (5:34pm on the bus) [Live],1.0,87.7
+5,陳奕迅,1.0,粵語,Apple hk,100,280.211,0.0,True,陈奕迅,Lonely Christmas,word,4,36,0.91,網易雲,,,,,,,False,False,,10.0,True,,,Lonely Christmas,1.0,107.1
+5,衛蘭,1.0,粵語,Apple hk,100,202.053,0.1,True,卫兰,一场误会,word,4,37,4.16,網易雲,卫兰,100,True,12.982013671,,,True,False,True,0.2,True,一场误会,,一場誤會,1.0,105.9
+5,MC 張天賦,1.0,粵語,Apple hk,100,257.557,0.1,True,MC浩,小心碰头,word,4,38,2.37,酷狗,MC 张天赋,98,True,42.980425781,57.981476562000005,0.0,True,True,True,0.2,False,小心碰头,小心碰头,小心碰頭,1.0,74.7

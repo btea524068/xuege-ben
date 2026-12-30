@@ -1,0 +1,466 @@
+"""今天練歌了沒：主程式（Windows）。視窗用 WebView2 顯示 ui/ 裡的介面，背景跑 engine。"""
+import os, sys, json, threading, logging, ctypes
+import webview
+from xuegeben.engine import Engine
+
+APP = '今天練歌了沒'
+VERSION = '0.2.0'
+BASE = os.path.dirname(os.path.abspath(sys.executable if getattr(sys, 'frozen', False) else __file__))
+RES = getattr(sys, '_MEIPASS', BASE)
+DATA = os.environ.get('XGB_DATA') or os.path.join(os.environ.get('LOCALAPPDATA', BASE), APP)
+os.makedirs(DATA, exist_ok=True)
+if sys.stdout is None or sys.stderr is None:   # 沒有主控台視窗時，把輸出導到記錄檔
+    _lf = open(os.path.join(DATA, 'console.txt'), 'w', encoding='utf-8', buffering=1); sys.stdout = sys.stdout or _lf; sys.stderr = sys.stderr or _lf
+for _s in (sys.stdout, sys.stderr):   # 中文 Windows 主控台預設不是 UTF-8，印中文會出錯讓程式當掉
+    try: _s.reconfigure(encoding='utf-8', errors='replace')
+    except Exception: pass
+logging.basicConfig(filename=os.path.join(DATA, 'log.txt'), level=logging.INFO, format='%(asctime)s %(name)s %(message)s', encoding='utf-8')
+CFG_PATH = os.path.join(DATA, 'settings.json')
+DEFAULT = {'asr': 'auto', 'use_media': True, 'trad': True, 'autosave': True, 'overlay': False, 'font': 48, 'overlay_opacity': 0.62}
+
+def load_cfg():
+    try:
+        return {**DEFAULT, **json.load(open(CFG_PATH, encoding='utf-8'))}
+    except Exception:
+        return dict(DEFAULT)
+
+def _retext(words, text):
+    """繁簡轉換是一字對一字，把逐字時間套到轉好的字上"""
+    out, i = [], 0
+    for st, du, w in words:
+        out.append((st, du, text[i:i + len(w)])); i += len(w)
+    return out
+
+def log_err(where):
+    import traceback; logging.error(where + '\n' + traceback.format_exc())
+
+def window_size():
+    try:
+        sc = webview.screens[0]
+        return min(1440, int(sc.width * 0.92)), min(900, int(sc.height * 0.88))
+    except Exception:
+        return 1280, 800
+
+class Api:
+    def __init__(self):
+        self._cfg = load_cfg(); self._win = None; self._overlay = None
+        self._eng = Engine(DATA, self._push, self._cfg)
+        self._lastsnap = None
+
+    def _push(self, snap):
+        s = json.dumps(snap, ensure_ascii=False, default=str)
+        for w in (self._win, self._overlay):
+            if w:
+                try: w.evaluate_js(f'window.onState && onState({s})')
+                except Exception: pass
+
+    # 給畫面呼叫的功能
+    def lyric(self):
+        s = self._eng.song
+        if not s or not s.lyric: return None
+        from dataclasses import asdict
+        from xuegeben.textnorm import to_trad
+        from xuegeben.roman import add_roman
+        if getattr(self, '_roman_key', None) != id(s.lyric):
+            try: add_roman(s.lyric, s.lang)
+            except Exception: log_err('roman')
+            self._roman_key = id(s.lyric)
+        lines = [asdict(l) for l in s.lyric.lines]
+        trad = self._cfg.get('trad', True)
+        import re as _re
+        for d in lines:
+            if trad and s.lang in ('國語', '台語', '粵語', '') and not _re.search(r'[\u3040-\u30ff]', d['text']):   # 簡體歌詞轉繁體（日文不轉，會把日文漢字改錯）
+                tt = to_trad(d['text'])
+                if tt != d['text']:
+                    d['words'] = _retext(d['words'], tt); d['text'] = tt
+            if trad and d.get('trans'):
+                d['trans'] = to_trad(d['trans'])      # 翻譯是中文，一律轉繁體
+        zh = trad and not _re.search(r'[\u3040-\u30ff]', s.title + s.artist)
+        return {'lines': lines, 'kind': s.lyric.kind, 'source': s.lyric.source, 'lang': s.lang,
+                'title': to_trad(s.title) if zh else s.title, 'artist': to_trad(s.artist) if zh else s.artist,
+                'cands': [{'source': c.source, 'title': c.title, 'artist': c.artist, 'kind': c.lyric.kind, 'score': round(c.final * 100), 'why': c.why}
+                          for c in s.cands]}
+    def nudge(self, sec): self._eng.nudge(float(sec))
+    def use_candidate(self, i): self._eng.use_candidate(int(i))
+    def songs(self, lang='', text='', fav=False): return self._eng.lib.songs(lang, text, fav)
+    def update_song(self, sid, field, value): self._eng.lib.update(int(sid), **{field: value})
+    def mark(self, sid, idx, state): self._eng.lib.mark(int(sid), int(idx), state)
+    def settings(self): return self._cfg
+    def hotkey_list(self):
+        from xuegeben import hotkeys
+        names = {'LEFT': '←', 'RIGHT': '→', 'SPACE': '空白鍵'}
+        reg = getattr(self, '_hotkeys', {}) or {}
+        return [{'keys': ['Ctrl', 'Alt', names.get(k, k)], 'desc': d, 'ok': reg.get(a)} for k, a, d in hotkeys.DEFAULT]
+    def set(self, k, v):
+        self._cfg[k] = v
+        json.dump(self._cfg, open(CFG_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    def devices(self):
+        from xuegeben.capture import list_devices
+        d = list_devices(); d['apps'] = self._eng.status.get('apps', []); return d
+    def set_input(self, spec):
+        self.set('in_dev', spec or ''); self._eng.cap.set_source(spec or ''); return True
+    def scan_inputs(self):
+        """每個裝置錄 0.8 秒，看哪個有聲音（找機架或播放器實際輸出到哪裡）"""
+        from xuegeben.capture import list_devices, level_of
+        from concurrent.futures import ThreadPoolExecutor
+        d = list_devices()
+        specs = [('spk:' + x['id'], x['name']) for x in d['out']] + [('mic:' + x['id'], x['name']) for x in d['in']]
+        with ThreadPoolExecutor(8) as ex:
+            lv = list(ex.map(lambda sp: level_of(sp[0]), specs))
+        return [{'spec': sp, 'name': n, 'level': round(l, 4)} for (sp, n), l in zip(specs, lv)]
+    def replay_line(self):
+        from xuegeben.capture import play, friendly
+        a, txt = self._eng.line_clip()
+        if a is None:
+            return {'ok': False, 'msg': txt}
+        try:
+            name = play(a, self._cfg.get('out_dev', ''), self._eng.cap)
+            return {'ok': True, 'msg': f'重聽：{txt}（從 {name} 播出）'}
+        except Exception as e:
+            return {'ok': False, 'msg': '播放失敗：' + friendly(e)}
+    def test_output(self):
+        import numpy as np
+        from xuegeben.capture import play, RATE, friendly
+        t = np.arange(int(RATE * 0.6)) / RATE
+        tone = (np.sin(2 * np.pi * 660 * t) * np.minimum(1, (0.6 - t) * 8) * 8000).astype(np.int16)
+        try:
+            import threading, time as _t
+            cap = self._eng.cap; before = cap.level(1.0)
+            box = {}
+            def go():
+                try: box['name'] = play(tone, self._cfg.get('out_dev', ''), None)
+                except Exception as e: box['err'] = e
+            th = threading.Thread(target=go, daemon=True); th.start()
+            _t.sleep(0.75); during = cap.level(0.5); th.join(3)
+            if 'err' in box:
+                raise box['err']
+            heard = during > max(0.01, before * 1.5)
+            msg = '已從 ' + box.get('name', '輸出裝置') + ' 播出測試音；'
+            msg += '辨識音源有收到，設定正確' if heard else '辨識音源沒有收到測試音（如果辨識音源和輸出裝置不是同一條路，這是正常的；用機架時請在播歌時看音量表有沒有動）'
+            return {'ok': True, 'heard': heard, 'msg': msg}
+        except Exception as e:
+            return {'ok': False, 'msg': '播放失敗：' + friendly(e)}
+    def toggle_overlay(self):
+        if self._overlay:
+            self._overlay.destroy(); self._overlay = None; self._locked = False; return False
+        lines = int(self._cfg.get('ov_lines', 2)); fs = int(self._cfg.get('ov_font', 40))
+        self._overlay = webview.create_window('桌面歌詞', os.path.join(RES, 'ui', 'overlay.html'), js_api=self, width=int(fs * 18), height=int(fs * (1.9 if lines == 1 else 3.3)) + 46,
+                                             frameless=True, on_top=True, transparent=True, easy_drag=True)
+        return True
+    def overlay_cfg(self):
+        return {'font': self._cfg.get('ov_font', 40), 'opacity': self._cfg.get('ov_opacity', 0.55), 'lines': self._cfg.get('ov_lines', 2), 'locked': getattr(self, '_locked', False)}
+    def lock_overlay(self, on=None):
+        """鎖定：滑鼠可以直接點到下面的視窗（解鎖用快速鍵 Ctrl+Alt+K 或主視窗按鈕）"""
+        if not self._overlay: return False
+        on = (not getattr(self, '_locked', False)) if on is None else bool(on)
+        try:
+            u = ctypes.windll.user32
+            hwnd = u.FindWindowW(None, '桌面歌詞')
+            GWL_EXSTYLE, WS_EX_LAYERED, WS_EX_TRANSPARENT = -20, 0x80000, 0x20
+            st = u.GetWindowLongW(hwnd, GWL_EXSTYLE)
+            st = (st | WS_EX_LAYERED | WS_EX_TRANSPARENT) if on else (st & ~WS_EX_TRANSPARENT)
+            u.SetWindowLongW(hwnd, GWL_EXSTYLE, st); self._locked = on
+        except Exception:
+            log_err('lock_overlay')
+        return self._locked
+    # ---------- 播放控制、練習 ----------
+    def ctl(self, action, arg=None): return self._eng.control(action, arg)
+    def ab(self): return self._eng.ab_step()
+    def again(self):
+        r = self._eng.again()
+        return r if r is not None else self.replay_line()
+    def seek_line(self, i):
+        e = self._eng
+        if not (e.song and e.song.lyric): return False
+        return e.seek_lyr(e.line_span(int(i))[0] - 0.3)
+    def drill_start(self, i, n=3, gap=2): return self._eng.drill_start(i, n, gap)
+    def drill_stop(self): return self._eng.drill_stop()
+    def song_info(self):
+        s = self._eng.song
+        if not (s and s.id): return None
+        r = dict(self._eng.lib.q('SELECT * FROM songs WHERE id=?', (s.id,), one=True))
+        r['marks'] = self._eng.lib.marks(s.id); return r
+    def set_mark(self, idx, state):
+        s = self._eng.song
+        if not (s and s.id and s.lyric): return None
+        self._eng.lib.mark(s.id, int(idx), state or '')
+        m = self._eng.lib.marks(s.id); n = len([l for l in s.lyric.lines if l.text.strip()]) or 1
+        mastery = round(5 * sum(1 for v in m.values() if v == 'ok') / n)
+        self._eng.lib.update(s.id, mastery=mastery); return m
+    def toggle_fav(self):
+        s = self._eng.song
+        if not (s and s.id): return None
+        r = self._eng.lib.q('SELECT fav FROM songs WHERE id=?', (s.id,), one=True); v = 0 if r['fav'] else 1
+        self._eng.lib.update(s.id, fav=v); return v
+    def save_note(self, text):
+        s = self._eng.song
+        if s and s.id: self._eng.lib.update(s.id, note=str(text)[:2000]); return True
+        return False
+    def export_lyric(self, kind='lrc'):
+        s = self._eng.song
+        if not (s and s.lyric): return {'ok': False, 'msg': '還沒對到歌詞'}
+        d = self.lyric(); docs = os.path.join(os.path.expanduser('~'), 'Documents', APP, '匯出歌詞'); os.makedirs(docs, exist_ok=True)
+        import re as _re
+        name = _re.sub(r'[\\/:*?"<>|]', '_', f"{d['title']} - {d['artist']}")
+        off = s.offset
+        if kind == 'txt':
+            body = '\r\n'.join(l['text'] + ('\r\n' + l['roman'] if l.get('roman') else '') + ('\r\n' + l['trans'] if l.get('trans') else '') for l in d['lines'])
+        else:
+            def ts(t):
+                t = max(0.0, t - off); return f'[{int(t // 60):02d}:{t % 60:05.2f}]'
+            body = '\r\n'.join([f"[ti:{d['title']}]", f"[ar:{d['artist']}]"] + [ts(l['t']) + l['text'] for l in d['lines']])
+        path = os.path.join(docs, name + '.' + kind)
+        open(path, 'w', encoding='utf-8-sig').write(body)
+        return {'ok': True, 'msg': '已存到 ' + path, 'path': path}
+    def open_folder(self, path):
+        try: os.startfile(os.path.dirname(path) if os.path.isfile(path) else path); return True
+        except Exception: return False
+    # ---------- 自己校正 ----------
+    def align_paste(self, text):
+        """貼上的歌詞，對到最可信的有時間軸候選：逐句找最像的那句（照順序），找不到的用前後插補"""
+        from rapidfuzz import fuzz
+        from xuegeben.textnorm import key
+        s = self._eng.song
+        lines = [x.strip() for x in str(text).splitlines() if x.strip()]
+        if not lines: return {'ok': False, 'msg': '沒有貼上任何文字'}
+        ref = None
+        for c in ([s.lyric] if s and s.lyric and s.lyric.kind != 'plain' else []) + [c.lyric for c in (s.cands if s else []) if c.lyric and c.lyric.kind != 'plain']:
+            ref = c; break
+        out = []; j = 0
+        if ref:
+            R = ref.lines
+            for x in lines:
+                best, bi = 0, None
+                for k in range(j, min(len(R), j + 12)):
+                    sc = fuzz.ratio(key(x), key(R[k].text))
+                    if sc > best: best, bi = sc, k
+                if bi is not None and best >= 60:
+                    out.append({'t': R[bi].t, 'text': x, 'ok': True}); j = bi + 1
+                else:
+                    out.append({'t': None, 'text': x, 'ok': False})
+        else:
+            out = [{'t': None, 'text': x, 'ok': False} for x in lines]
+        # 插補沒對到的
+        known = [i for i, o in enumerate(out) if o['t'] is not None]
+        for i, o in enumerate(out):
+            if o['t'] is None:
+                a = max([k for k in known if k < i], default=None); b = min([k for k in known if k > i], default=None)
+                if a is not None and b is not None: o['t'] = out[a]['t'] + (out[b]['t'] - out[a]['t']) * (i - a) / (b - a)
+                elif a is not None: o['t'] = out[a]['t'] + 3.5 * (i - a)
+                elif b is not None: o['t'] = max(0, out[b]['t'] - 3.5 * (b - i))
+                else: o['t'] = 3.5 * i
+        n_ok = sum(o['ok'] for o in out)
+        return {'ok': True, 'lines': out, 'msg': f'{n_ok}／{len(out)} 句自動對到時間' + ('，其他的請邊聽邊按空白鍵對準' if n_ok < len(out) else '')}
+    def save_user_lyric(self, lines):
+        from xuegeben.lyricfmt import Lyric, Line
+        s = self._eng.song
+        if not (s and s.id): return {'ok': False, 'msg': '目前沒有在播的歌'}
+        old = {round(l.t, 2): l for l in (s.lyric.lines if s.lyric else [])}
+        L = []
+        for d in sorted(lines, key=lambda d: float(d['t'])):
+            o = old.get(round(float(d['t']), 2))
+            words = o.words if (o and o.text == d['text']) else []
+            L.append(Line(float(d['t']), str(d['text']), None, words, o.trans if o else '', ''))
+        lyr = Lyric(L, 'word' if all(l.words for l in L) else 'line', '我校正過'); lyr.meta = {'user': True, 'conf': 100, 'offset': 0.0}
+        self._eng.lib.save_lyric(s.id, lyr, 100, 0.0, user=True)
+        s.lyric = lyr; s.conf = 100; s.offset = 0.0; self._eng.lib.set_offset(s.id, 0.0)
+        self._roman_key = None
+        return {'ok': True, 'msg': '已存成你的版本，以後這首都優先用它'}
+    def toggle_overlay_ui(self): return self.toggle_overlay()
+    def version(self): return VERSION
+    def about(self):
+        def rd(*parts):
+            for base in (RES, BASE):
+                f = os.path.join(base, *parts)
+                if os.path.exists(f):
+                    return open(f, encoding='utf-8').read()
+            return ''
+        build = {}
+        try: build = json.loads(rd('ui', 'build.json') or '{}')
+        except Exception: pass
+        st = self._eng.status
+        return {'app': APP, 'version': VERSION, 'build': build, 'terms': rd('LICENSE.txt'), 'changelog': rd('版本紀錄.md'),
+                'third': json.loads(rd('docs', 'third_party.json') or '[]'), 'data_dir': DATA,
+                'asr': st.get('asr_device') or st.get('asr_state') or '', 'device': st.get('device', '')}
+
+def gui_selftest(api, out_dir):
+    """開視窗、等畫面載入、檢查每一頁都畫得出來，截圖存檔後關掉"""
+    import time
+    res = {}
+    time.sleep(6)
+    # 模擬在 Chrome 播「晴天」：檢查有沒有自動認出、找到歌詞、歌詞跟著時間走
+    try:
+        from xuegeben.selftest import chrome_session
+        ch = chrome_session(); t0 = time.time(); got = None
+        while time.time() - t0 < 60:
+            time.sleep(2)
+            if api._win.evaluate_js("!!(S.song&&S.song.state==='ready'&&LY&&LY.lines&&LY.lines.length)") and api._eng.cur_index() < 0:
+                continue
+            got = api._win.evaluate_js("JSON.stringify({song: S.song && S.song.title, state: S.song && S.song.state, src: S.song && S.song.source, n: LY ? LY.lines.length : 0, idx: S.idx, cur: (document.querySelector('.ly.cur')||{}).textContent ? 1 : 0, curtext: (document.querySelector('.ly.cur')||{}).textContent || '', first3: LY ? LY.lines.slice(0,3).map(l=>l.text.length) : [], w: innerWidth, lyw: (document.querySelector('#lyr')||{}).clientWidth || 0})")
+            if got and '"n":0' not in got and '"cur":1' in got:
+                break
+        res['flow'] = got
+        try:
+            api._win.on_top = True; time.sleep(1.5)
+            api._win.evaluate_js("go('now')"); time.sleep(2)
+            # 專案是公開的：截圖存檔前把歌詞區塊模糊掉，不把歌詞內容留在網路上
+            api._win.evaluate_js("document.querySelector('#lyr') && (document.querySelector('#lyr').style.filter='blur(16px)')"); time.sleep(0.5)
+            from PIL import ImageGrab
+            ImageGrab.grab().save(os.path.join(out_dir, 'gui_flow.png'))
+        except Exception:
+            pass
+        # 練習功能：跳轉、A-B、重唱、跟著唸、標記、收藏、筆記、匯出、自己校正
+        P = {}
+        def chk(name, fn):
+            try: P[name] = fn()
+            except Exception as e: P[name] = 'error: ' + str(e)[:200]
+        try:
+            time.sleep(2)
+            chk('caps', lambda: api._eng.caps())
+            def seek_test():
+                ok = api.ctl('seek', 40); time.sleep(2.5)
+                np_ = [x for x in __import__('xuegeben.media', fromlist=['read']).read() if 'hrome' in x.app]
+                return {'ok': ok, 'pos_after': round(np_[0].position, 1) if np_ else None, 'engine_pos': round(api._eng.position() or -1, 1)}
+            chk('seek', seek_test)
+            chk('pause', lambda: (api.ctl('pause'), time.sleep(1.5), api._eng.playing)[2])
+            chk('play', lambda: (api.ctl('play'), time.sleep(1.5), api._eng.playing)[2])
+            chk('ab1', lambda: api.ab()); time.sleep(4); chk('ab2', lambda: api.ab()); chk('ab_state', lambda: api._eng.ab); chk('ab3', lambda: api.ab())
+            chk('again', lambda: api.again())
+            def drill_test():
+                r = api.drill_start(2, 2, 1); seen = set()
+                for _ in range(40):
+                    time.sleep(0.5); d = api._eng.drill
+                    if d: seen.add((d['i'], d['phase'], d['left']))
+                api.drill_stop(); return {'start': r, 'states': sorted(seen)[:12]}
+            chk('drill', drill_test)
+            chk('mark', lambda: api.set_mark(1, 'hard')); chk('mark_ok', lambda: api.set_mark(2, 'ok'))
+            chk('fav', lambda: api.toggle_fav()); chk('note', lambda: api.save_note('副歌換氣早一點'))
+            chk('info', lambda: {k: v for k, v in (api.song_info() or {}).items() if k in ('plays', 'practice', 'mastery', 'fav', 'note', 'marks')})
+            def export_test():
+                r1 = api.export_lyric('lrc'); r2 = api.export_lyric('txt')
+                ok = all(os.path.exists(r['path']) and os.path.getsize(r['path']) > 50 for r in (r1, r2))
+                for r in (r1, r2): os.remove(r['path'])
+                return ok
+            chk('export', export_test)
+            def align_test():
+                L = api._eng.song.lyric.lines
+                txt = '\n'.join(l.text for l in L[:12] if l.text.strip())
+                r = api.align_paste(txt); return {'msg': r['msg'], 'n': len(r['lines'])}
+            chk('align', align_test)
+            def user_save_test():
+                L = api.lyric()['lines']
+                r = api.save_user_lyric([{'t': l['t'] + 0.5, 'text': l['text']} for l in L])
+                ok = api._eng.lib.load_lyric(api._eng.song.id).meta['user']
+                return {'msg': r['msg'], 'saved_as_user': ok, 'source': api._eng.song.lyric.source}
+            chk('user_save', user_save_test)
+            chk('roman_ja', lambda: __import__('xuegeben.roman', fromlist=['ja']).ja('明日はきっと晴れる'))
+            chk('roman_yue', lambda: __import__('xuegeben.roman', fromlist=['yue']).yue('海闊天空'))
+            chk('hotkeys', lambda: api.hotkey_list())
+            def ov_test():
+                on = api.toggle_overlay(); time.sleep(3); lk = api.lock_overlay(True); time.sleep(0.5); ul = api.lock_overlay(False)
+                api._overlay.evaluate_js("document.querySelectorAll('#a,#b').forEach(e=>e.style.filter='blur(9px)')")
+                api._win.evaluate_js("document.querySelector('#lyr') && (document.querySelector('#lyr').style.filter='blur(16px)')"); time.sleep(0.5)
+                from PIL import ImageGrab
+                ImageGrab.grab().save(os.path.join(out_dir, 'gui_overlay.png'))
+                off = api.toggle_overlay(); return {'opened': on, 'locked': lk, 'unlocked': not ul, 'closed': not off}
+            chk('overlay', ov_test)
+            for pg in ('learn', 'src'):
+                api._win.evaluate_js(f"go('{pg}')"); time.sleep(2.5)
+                P[pg + '_len'] = api._win.evaluate_js("document.querySelector('#main').innerText.length")
+                api._win.evaluate_js("document.querySelectorAll('.lines .o, .lines .rm, .lines .zh, .coach h3, .tls, .cand > div:nth-child(2)').forEach(e => e.style.filter='blur(7px)')"); time.sleep(0.4)
+                from PIL import ImageGrab
+                ImageGrab.grab().save(os.path.join(out_dir, f'gui_{pg}_v2.png'))
+            api._win.evaluate_js("go('now')"); time.sleep(1)
+        except Exception as e:
+            P['error'] = str(e)
+        res['practice'] = P
+        # 音源設定：重聽這句、找出有聲音的裝置、切換辨識音源、跟隨的播放程式
+        try:
+            time.sleep(3); res['replay'] = api.replay_line()
+        except Exception as e:
+            res['replay'] = 'error: ' + str(e)
+        try:
+            api._win.evaluate_js("go('set')"); time.sleep(2.5)
+            res['set_ui'] = api._win.evaluate_js("JSON.stringify({in_opts: document.querySelectorAll('.arow select')[0].options.length, app_opts: [...document.querySelectorAll('.arow select')[1].options].map(o=>o.textContent), out_opts: document.querySelectorAll('.arow select')[2].options.length, meter: (document.querySelector('#lvbar')||{style:{}}).style.width, dev: (document.querySelector('#lvtxt')||{}).textContent})")
+            api._win.evaluate_js("scanIn()"); time.sleep(6)
+            res['scan_ui'] = api._win.evaluate_js("document.querySelectorAll('.srow').length")
+            from PIL import ImageGrab
+            ImageGrab.grab().save(os.path.join(out_dir, 'gui_audio.png'))
+            devs = api.devices()
+            if devs['out']:
+                api._win.evaluate_js(f"setIn('spk:{devs['out'][0]['id']}')"); time.sleep(3)
+                res['switch'] = {'device': api._eng.cap.device, 'err': api._eng.cap.err, 'level': api._eng.cap.level(1.0)}
+                api._win.evaluate_js("setIn('')"); time.sleep(2)
+                res['switch_back'] = api._eng.cap.device
+            res['test_out'] = api.test_output()
+        except Exception as e:
+            res['set_ui_err'] = str(e)
+        ch.kill(); api._win.on_top = False
+    except Exception as e:
+        res['flow'] = 'error: ' + str(e)
+    for p in ('now', 'lib', 'learn', 'set', 'about'):
+        try:
+            api._win.evaluate_js(f"go('{p}')"); time.sleep(2.5 if p == 'about' else 1.5)
+            ok = api._win.evaluate_js("document.querySelector('#main').innerText.length")
+            api._win.evaluate_js("document.querySelectorAll('#lyr, .lines').forEach(e => e.style.filter='blur(16px)')"); time.sleep(0.3)
+            res[p] = ok
+            try:
+                from PIL import ImageGrab
+                ImageGrab.grab().save(os.path.join(out_dir, f'gui_{p}.png'))
+            except Exception as e:
+                res[p + '_shot'] = str(e)
+        except Exception as e:
+            res[p] = 'error: ' + str(e)
+    json.dump(res, open(os.path.join(out_dir, 'gui.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    api._win.destroy()
+
+def start_hotkeys(api):
+    from xuegeben import hotkeys
+    def say(m):
+        try: api._win.evaluate_js('toast(' + json.dumps(m, ensure_ascii=False) + ')')
+        except Exception: pass
+    def h(act):
+        if act == 'overlay': say('桌面歌詞：' + ('開' if api.toggle_overlay() else '關'))
+        elif act == 'lock': say('桌面歌詞' + ('已鎖定，滑鼠可點到下面的視窗' if api.lock_overlay() else '已解鎖，可以拖動'))
+        elif act == 'again': say((api.again() or {}).get('msg', ''))
+        elif act == 'ab': say(api.ab()['msg'])
+        elif act == 'earlier': api.nudge(-0.1)
+        elif act == 'later': api.nudge(0.1)
+        elif act == 'toggle': api.ctl('toggle')
+    api._hotkeys = hotkeys.start(h)
+
+def main():
+    if '--selftest' in sys.argv:
+        out_dir = sys.argv[sys.argv.index('--selftest') + 1]
+        os.makedirs(out_dir, exist_ok=True)
+        from xuegeben import selftest
+        selftest.run(os.path.join(out_dir, 'selftest.json'))
+        if '--noselftest-gui' in sys.argv: return
+        api = Api()
+        api._win = webview.create_window(APP, os.path.join(RES, 'ui', 'app.html'), js_api=api, width=window_size()[0], height=window_size()[1])
+        api._eng.start(); start_hotkeys(api)
+        webview.start(gui_selftest, (api, out_dir), gui='edgechromium')
+        api._eng.stop(); return
+    try:
+        ctypes.windll.shcore.SetProcessDpiAwareness(2)
+    except Exception:
+        pass
+    api = Api()
+    api._win = webview.create_window(APP, os.path.join(RES, 'ui', 'app.html'), js_api=api, width=window_size()[0], height=window_size()[1], min_size=(960, 640), background_color='#07080d')
+    api._eng.start()
+    start_hotkeys(api)
+    webview.start(gui='edgechromium', debug='--debug' in sys.argv)
+    api._eng.stop()
+
+if __name__ == '__main__':
+    try:
+        main()
+    except Exception:
+        import traceback
+        logging.error('程式錯誤\n' + traceback.format_exc())
+        if '--selftest' not in sys.argv:
+            try:
+                ctypes.windll.user32.MessageBoxW(0, '今天練歌了沒 發生錯誤，詳細記錄在：\n' + os.path.join(DATA, 'log.txt'), '今天練歌了沒', 0x10)
+            except Exception:
+                pass
+        sys.exit(1)

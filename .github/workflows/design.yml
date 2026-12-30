@@ -1,0 +1,24 @@
+name: design-shots
+on:
+  push:
+    paths: ['ui/**', 'tools/shoot.py', '.github/workflows/design.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 安裝字型與瀏覽器
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+          pip install -q playwright && python -m playwright install --with-deps chromium > /dev/null
+      - name: 截圖
+        run: python tools/shoot.py ui design_shots
+      - name: 存回專案
+        run: |
+          git config user.name "design-bot"; git config user.email "design-bot@users.noreply.github.com"
+          git add design_shots
+          git commit -m "設計截圖 [skip ci]" || exit 0
+          git push

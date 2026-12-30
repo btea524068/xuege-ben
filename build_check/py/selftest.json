@@ -1,0 +1,126 @@
+{
+ "import_core": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.0
+ },
+ "import_asr": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.13
+ },
+ "import_shazam": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.3
+ },
+ "import_audio": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.06
+ },
+ "lyrics": {
+  "ok": true,
+  "detail": [
+   [
+    "晴天",
+    true,
+    100,
+    "酷狗",
+    "word",
+    2.35
+   ],
+   [
+    "海闊天空",
+    true,
+    100,
+    "網易雲",
+    "word",
+    1.6
+   ],
+   [
+    "Shape of You",
+    true,
+    100,
+    "網易雲",
+    "word",
+    1.61
+   ]
+  ],
+  "sec": 5.56
+ },
+ "library": {
+  "ok": true,
+  "detail": "ok",
+  "sec": 0.21
+ },
+ "media_read": {
+  "ok": true,
+  "detail": {
+   "winrt_player": [],
+   "chrome": [
+    [
+     "Chrome",
+     "晴天",
+     "周杰倫",
+     true,
+     0.5,
+     269.0,
+     true
+    ],
+    [
+     "python.exe",
+     "晴天",
+     "周杰倫",
+     false,
+     0.0,
+     0.0,
+     false
+    ]
+   ],
+   "chrome_3s_later": [
+    [
+     "晴天",
+     3.5
+    ],
+    [
+     "晴天",
+     0.0
+    ]
+   ]
+  },
+  "sec": 14.73
+ },
+ "capture": {
+  "ok": true,
+  "detail": {
+   "device": "",
+   "err": "錄音失敗：找不到音效裝置（0x80070490），請確認喇叭或虛擬音效線有接上並啟用",
+   "chunks": 0
+  },
+  "sec": 4.01
+ },
+ "ja_reading": {
+  "ok": true,
+  "detail": "よるにかける",
+  "sec": 0.03
+ },
+ "audio_path": {
+  "ok": true,
+  "detail": {
+   "out": [],
+   "in": [],
+   "err": "",
+   "note": "這台機器沒有音效裝置"
+  },
+  "sec": 0.0
+ },
+ "song_loopback": {
+  "ok": true,
+  "detail": {
+   "note": "這台機器沒有音效裝置"
+  },
+  "sec": 0.0
+ },
+ "all_ok": true
+}

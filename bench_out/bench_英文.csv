@@ -1,0 +1,101 @@
+﻿agree,artist,artist_sim,cat,chart,conf,dur,dur_diff,found,got_artist,got_title,kind,nsrc,rank,sec,src,sz_artist,sz_conf,sz_found,sz_off_a,sz_off_b,sz_off_err,sz_ok_a,sz_ok_b,sz_same,sz_sec,sz_timeout,sz_title,sz_title_b,title,title_sim,total_sec
+4,SIENNA SPIRO,1.0,英文,KKBOX daily,100,171.493,0.5,True,SIENNA SPIRO,The End Of The World,word,3,1,5.62,酷狗,SIENNA SPIRO,100,True,105.000484375,120.002109375,0.0,True,True,True,0.2,False,The End Of The World (From “Avengers: Doomsday”),The End Of The World (From “Avengers: Doomsday”),The End Of The World - From “Avengers: Doomsday”,1.0,69.8
+2,CODE KUNST,1.0,英文,KKBOX daily,98,198.0,0.0,True,Code Kunst、Jung Kook,Love is Blind (Feat. Jung Kook of BTS),line,2,2,5.25,網易雲,CODE KUNST & Jung Kook,98,True,44.983554687,59.983972656,0.0,True,True,True,0.2,False,Love is Blind,Love is Blind,Love is Blind (Feat. Jung Kook of BTS),1.0,81.2
+2,BTS防彈少年團,1.0,英文,KKBOX daily,100,159.008,0.0,True,BTS,SWIM,word,3,3,6.47,酷狗,,,,,,,False,False,,10.0,True,,,SWIM,1.0,113.5
+4,ROSÉ & Bruno Mars ROSÉ & Bruno Mars,1.0,英文,KKBOX daily,98,169.917,0.0,True,ROSÉ、Bruno Mars,APT.,line,3,4,5.07,網易雲,ROSÉ & Bruno Mars,98,True,-0.1447733,,,True,False,True,0.3,True,APT.,,APT.,1.0,55.4
+3,BTS防彈少年團,1.0,英文,KKBOX daily,98,199.054,,True,BTS(防弹少年团),Dynamite,line,3,5,1.07,QQ 音樂,防弹少年团,81,True,0.031898097,15.028240234,-0.0,True,True,True,0.2,False,Dynamite,Dynamite,Dynamite,1.0,85.5
+3,BTS防彈少年團,1.0,英文,KKBOX daily,100,164.952,0.3,True,BTS,Butter,word,4,6,1.24,酷狗,,,,,,,False,False,,10.0,True,,,Butter,1.0,103.8
+4,The Weeknd (威肯),1.0,英文,KKBOX daily,76,101.595,119.4,True,The Weeknd,HONG KONG,plain,4,7,1.76,LRCLIB,,,,,,,False,False,,1.2,True,,,Hong Kong (feat. 王菲季候風),1.0,104.3
+4,Freya Skye,1.0,英文,KKBOX daily,100,187.834,0.8,True,Freya Skye,crushed,word,4,8,1.67,酷狗,Freya Skye,100,True,108.9926875,123.99365625,0.0,True,True,True,0.3,False,crushed,crushed,crushed,1.0,87.6
+6,Taylor Swift (泰勒絲),1.0,英文,KKBOX daily,100,235.267,1.0,True,Taylor Swift,Love Story,word,4,9,2.22,網易雲,Taylor Swift,100,True,46.019425780999995,,,True,False,True,0.2,True,Love Story,,Love Story,1.0,94.9
+4,LISA,1.0,英文,KKBOX daily,100,175.048,0.0,True,LISA,Christmas Came Early,word,4,10,2.59,酷狗,LISA,100,True,47.995570312000005,62.996207031,0.0,True,True,True,0.3,False,Christmas Came Early,Christmas Came Early,Christmas Came Early,1.0,88.2
+2,周深,1.0,英文,KKBOX daily,98,178.999,,True,周深,Enough,line,2,11,1.69,QQ 音樂,,,,,,,False,False,,10.0,True,,,Enough,1.0,108.0
+3,JISOO,1.0,英文,KKBOX daily,100,179.062,,True,JISOO,ADDICTED,word,3,12,1.08,酷狗,JISOO,100,True,66.991867187,,,True,False,True,0.2,True,ADDICTED,,ADDICTED,1.0,105.8
+6,"Disney, Shakira, Michael Giacchino",1.0,英文,KKBOX daily,98,373.566,,True,Disney/Shakira,Zoo,line,4,13,1.82,QQ 音樂,,,,,,,False,False,,0.2,False,,,Zoo,1.0,84.0
+5,JENNIE,1.0,英文,KKBOX daily,100,145.68,0.7,True,JENNIE,Less than a Lover,word,4,14,1.07,酷狗,JENNIE,100,True,47.996226562000004,,,True,False,True,0.2,True,Less than a Lover,,Less than a Lover,1.0,93.8
+3,"Snoop Dogg, Tori Kelly, Satoshi Fujihara, Ado",1.0,英文,KKBOX daily,98,231.0,0.0,True,Snoop Dogg、Tori Kelly、藤原聡、Ado,Stranger Than Heaven,line,3,15,1.8,網易雲,"Snoop Dogg, Tori Kelly, 藤原聡 & Ado",98,True,64.997292968,79.992234375,-0.01,True,True,True,0.5,False,STRANGER THAN HEAVEN,STRANGER THAN HEAVEN,STRANGER THAN HEAVEN,1.0,87.7
+5,Dua Lipa,1.0,英文,KKBOX daily,98,209.488,3.5,True,Dua Lipa,Training Season,word,4,16,1.71,酷狗,,,,,,,False,False,,10.0,True,,,Training Season,1.0,106.6
+5,Ed Sheeran (紅髮艾德),1.0,英文,KKBOX daily,100,233.713,0.0,True,Ed Sheeran,Shape of You,word,4,17,1.67,網易雲,Ed Sheeran,100,True,43.262117187,,,True,False,True,0.2,True,Shape of You,,Shape of You,1.0,108.5
+6,The Chainsmokers & Coldplay,1.0,英文,KKBOX daily,100,247.165,0.5,True,The Chainsmokers、Coldplay,Something Just Like This,word,4,18,1.2,網易雲,The Chainsmokers & Coldplay,100,True,47.814871093,,,True,False,True,0.2,True,Something Just Like This,,Something Just Like This,1.0,95.6
+4,SHAUN,1.0,英文,KKBOX daily,98,214.137,0.0,True,SHAUN,Way Back Home,line,4,19,0.96,網易雲,,,,,,,False,False,,10.0,True,,,Way Back Home (feat. Conor Maynard) - Sam Feldt Edit,1.0,104.3
+5,Alan Walker (艾倫沃克),1.0,英文,KKBOX daily,100,212.627,0.0,True,Alan Walker,Faded,word,4,20,2.18,網易雲,,,,,,,False,False,,10.0,True,,,Faded,1.0,96.0
+3,"The Kid LAROI, Justin Bieber",1.0,英文,KKBOX daily,100,141.806,0.0,True,The Kid LAROI、Justin Bieber,STAY,word,4,21,1.57,網易雲,,,,,,,False,False,,10.0,True,,,STAY,1.0,93.3
+5,JENNIE,1.0,英文,KKBOX daily,100,123.518,0.5,True,JENNIE,like JENNIE,word,4,22,1.08,酷狗,,,,,,,False,False,,10.0,True,,,like JENNIE,1.0,94.4
+3,ROSÉ,1.0,英文,KKBOX daily,100,156.686,0.0,True,ROSÉ,toxic till the end,word,3,23,1.36,酷狗,,,,,,,False,False,,10.0,True,,,toxic till the end,1.0,96.0
+2,BTS防彈少年團,1.0,英文,KKBOX daily,100,184.48,0.5,True,BTS,NORMAL,word,3,24,3.04,酷狗,,,,,,,False,False,,10.0,True,,,NORMAL,1.0,96.0
+2,"Jung Kook, Latto",1.0,英文,KKBOX daily,100,184.16,0.6,True,Jung Kook,Seven,word,4,25,1.63,酷狗,,,,,,,False,False,,10.0,True,,,Seven (feat. Latto) - Explicit Ver.,1.0,96.0
+4,"Lady Gaga, Bruno Mars",1.0,英文,KKBOX daily,98,251.668,0.0,True,Lady Gaga、Bruno Mars,Die With A Smile,line,4,26,1.53,網易雲,,,,,,,False,False,,10.0,True,,,Die With A Smile,1.0,96.0
+2,BTS防彈少年團,1.0,英文,KKBOX daily,100,189.747,0.7,True,BTS,Like Animals,word,3,27,1.48,酷狗,,,,,,,False,False,,10.0,True,,,Like Animals,1.0,96.0
+5,"Lady Gaga, Bradley Cooper",1.0,英文,KKBOX daily,100,210.198,0.0,True,Lady Gaga,Always Remember Us This Way,word,4,28,1.77,網易雲,,,,,,,False,False,,10.0,True,,,Always Remember Us This Way,1.0,96.0
+6,The Chainsmokers (老菸槍雙人組),1.0,英文,KKBOX daily,99,201.227,2.8,True,Streex、The Chainsmokers、Halsey,Closer,word,4,29,1.77,網易雲,,,,,,,False,False,,10.0,True,,,Closer,1.0,96.0
+5,Justin Bieber (小賈斯汀),1.0,英文,KKBOX daily,100,214.24,0.0,True,Justin Bieber、Ludacris,Baby,word,4,30,1.95,網易雲,,,,,,,False,False,,10.0,True,,,Baby - Album Version,1.0,96.0
+4,Wiz Khalifa (威茲哈利法),1.0,英文,KKBOX daily,100,229.526,0.0,True,Wiz Khalifa、Charlie Puth,See You Again (feat. Charlie Puth),word,4,31,1.74,網易雲,,,,,,,False,False,,10.0,True,,,See You Again (當我們再相見) - 玩命關頭7電影原聲帶搶先聽,1.0,96.0
+5,Charlie Puth (CP查理),1.0,英文,KKBOX daily,100,217.711,0.0,True,Charlie Puth、Selena Gomez,We Don't Talk Anymore,word,4,32,1.9,網易雲,,,,,,,False,False,,10.0,True,,,We Don't Talk Anymore (不再甜蜜),1.0,96.0
+4,Justin Bieber (小賈斯汀),1.0,英文,KKBOX daily,100,227.987,0.0,True,Justin Bieber、Nicki Minaj,Beauty And A Beat,word,3,33,2.82,網易雲,,,,,,,False,False,,10.0,True,,,Beauty And A Beat - Album Version,1.0,96.0
+2,東海 (DONGHAE),1.0,英文,KKBOX daily,79,187.0,0.0,True,东海、文夏奈尔,BABY (Feat.문샤넬 of 피프티피프티),line,2,34,1.67,網易雲,,,,,,,False,False,,10.0,True,,,BABY (Feat.CHANELLE MOON),1.0,96.0
+6,i-dle,1.0,英文,KKBOX daily,98,210.96,,True,i-dle,Mono,line,4,35,2.05,QQ 音樂,,,,,,,False,False,,10.0,True,,,Mono (feat. skaiwater),1.0,96.0
+6,P!NK (紅粉佳人),1.0,英文,KKBOX daily,100,242.721,0.1,True,P!nk、Nate Ruess,Just Give Me a Reason,word,4,36,1.97,網易雲,,,,,,,False,False,,10.0,True,,,Just Give Me A Reason,1.0,96.0
+6,Justin Bieber (小賈斯汀),1.0,英文,KKBOX daily,100,233.719,0.0,True,Justin Bieber,Love Yourself,word,4,37,2.02,網易雲,,,,,,,False,False,,10.0,True,,,Love Yourself (愛你自己),1.0,96.0
+6,Maroon 5 (魔力紅),1.0,英文,KKBOX daily,100,234.293,1.9,True,Maroon 5、Wiz Khalifa,Payphone,word,4,38,1.65,網易雲,,,,,,,False,False,,10.0,True,,,Payphone,1.0,86.2
+4,BTS防彈少年團,1.0,英文,KKBOX daily,98,279.287,,True,BTS,Permission to Dance,line,3,39,2.67,QQ 音樂,防弹少年团,67,True,35.1791875,,,True,False,True,0.2,True,Permission to Dance,,Permission to Dance,1.0,85.2
+6,Mariah Carey (瑪麗亞凱莉),1.0,英文,KKBOX daily,100,241.562,0.0,True,Mariah Carey,All I Want for Christmas Is You,word,4,40,1.9,網易雲,Mariah Carey,100,True,48.3126875,63.302425781,-0.01,True,True,True,0.2,False,All I Want for Christmas Is You,All I Want for Christmas Is You,All I Want for Christmas Is You,1.0,88.5
+5,Taylor Swift (泰勒絲),1.0,英文,KKBOX daily,100,178.426,0.1,True,Taylor Swift,Cruel Summer,word,4,41,1.81,網易雲,,,,,,,False,False,,10.0,True,,,Cruel Summer,1.0,108.0
+4,Various Artists,0,英文,KKBOX daily,98,258.055,,True,Ellie Goulding,Love Me Like You Do,line,3,42,2.18,QQ 音樂,,,,,,,False,False,,0.2,True,,,"Love Me Like You Do - From ""Fifty Shades Of Grey""",1.0,105.8
+5,JENNIE,1.0,英文,KKBOX daily,100,199.167,0.2,True,JENNIE,FALLEN ANGEL,word,4,43,1.68,酷狗,JENNIE,100,True,47.998554687,62.994882812,-0.0,True,True,True,0.2,False,FALLEN ANGEL,FALLEN ANGEL,FALLEN ANGEL,1.0,87.2
+6,Ed Sheeran (紅髮艾德),1.0,英文,KKBOX daily,100,263.4,0.0,True,Ed Sheeran,Perfect,word,4,44,2.45,網易雲,Ed Sheeran,100,True,43.043699218,,,True,False,True,0.2,True,Perfect,,Perfect,1.0,93.6
+3,"R3HAB, Jolin Tsai",1.0,英文,KKBOX daily,100,161.905,0.0,True,R3HAB、蔡依林,Stars Align,word,3,45,1.62,網易雲,R3HAB & JOLIN蔡依林,100,True,32.995363280999996,47.99621875,0.0,True,True,True,0.2,False,Stars Align,Stars Align,Stars Align,1.0,87.7
+5,Lewis Capaldi,1.0,英文,KKBOX daily,100,182.161,0.0,True,Lewis Capaldi,Someone You Loved,word,4,46,2.12,網易雲,,,,,,,False,False,,10.0,True,,,Someone You Loved,1.0,108.0
+4,Billie Eilish (怪奇比莉),1.0,英文,KKBOX daily,100,210.373,0.0,True,Billie Eilish,BIRDS OF A FEATHER,word,4,47,1.18,酷狗,Billie Eilish,100,True,1.94230725,,,True,False,True,0.2,True,BIRDS OF A FEATHER,,BIRDS OF A FEATHER,1.0,105.8
+4,ROSÉ,1.0,英文,KKBOX daily,100,216.443,0.0,True,ROSÉ,number one girl,word,3,48,0.96,酷狗,ROSÉ,100,True,3.992122802,18.996501953,0.0,True,True,True,0.2,False,number one girl,number one girl,number one girl,1.0,86.2
+3,OneRepublic (共和世代),1.0,英文,KKBOX daily,86,224.56,44.6,True,OneRepublic,Lean,word,3,49,1.49,酷狗,OneRepublic,100,True,63.195828125,,,True,False,False,0.2,True,Love Runs Out,,Lean - PUBG MOBILE 2026 THEME SONG,1.0,94.5
+0,Twilight Soundtrack (暮光之城電影原聲帶),0.9,英文,KKBOX daily,79,285.12,1.1,True,Soundtrack,a thousand years,line,1,50,1.7,LRCLIB,Christina Perri,100,True,54.676574218,69.675421875,-0.0,True,True,True,0.2,False,A Thousand Years,A Thousand Years,a thousand years,1.0,88.4
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly,98,191.501,0.0,True,Dua Lipa、Grand Theft Auto VI,Go Easy (from GTAVI: The Album),line,2,9,1.09,網易雲,,,,,,,False,False,,10.0,True,,,Go Easy,1.0,105.9
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly,98,221.19,0.2,True,Grand Theft Auto VI,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",line,2,19,1.35,LRCLIB,"Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",98,True,64.863261718,,,True,False,True,0.2,True,Flower In A Hurricane,,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",1.0,106.3
+5,Taylor Swift (泰勒絲),1.0,英文,KKBOX weekly,98,204.683,3.6,True,Taylor Swift,Last Christmas,word,4,43,2.26,網易雲,Ariana Grande,100,True,53.579363281,68.579234375,-0.0,True,True,False,0.2,False,Last Christmas,Last Christmas,Last Christmas,1.0,87.1
+5,LISA,1.0,英文,KKBOX weekly,100,188.531,0.5,True,LISA,SaWaDiKa,word,4,45,1.08,酷狗,LISA,100,True,47.995734375,,,True,False,True,0.2,True,SaWaDiKa,,SaWaDiKa,1.0,92.6
+4,Pinkfong,1.0,英文,KKBOX weekly,98,80.927,0.1,True,Pinkfong,Baby Shark,line,4,50,1.03,LRCLIB,Pinkfong,98,True,48.258226562000004,63.259015625,0.0,True,True,True,0.2,False,Baby Shark,Baby Shark,Baby Shark,1.0,87.2
+0,Grand Theft Auto VI,0,英文,KKBOX weekly 2026-12-15,0,223.683,,False,,,,0,11,1.05,,,,,,,,False,False,,10.0,True,,,Crazy For You,0,105.5
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,190.539,0.0,True,Justice、Michael McDonald、Grand Theft Auto VI,Starting From Zero (feat. Michael McDonald),line,2,12,1.23,網易雲,Justice & Michael McDonald,98,True,29.983007812,,,True,False,True,0.2,True,Starting From Zero,,Starting From Zero (feat. Michael McDonald),1.0,104.5
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,196.739,0.0,True,JENNIE、Grand Theft Auto VI,Power Trip (from GTAVI: The Album),line,2,14,1.11,網易雲,JENNIE,100,True,27.981251952999997,42.980207031,-0.0,True,True,True,0.2,False,Power Trip,Power Trip,Power Trip,1.0,86.3
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,196.0,0.0,True,Morgan Wallen、Grand Theft Auto VI,Last Thing You Need (from GTAVI: The Album),line,2,15,1.22,網易雲,Morgan Wallen,100,True,36.991796875,,,True,False,True,0.2,True,Last Thing You Need (from GTAVI: The Album),,Last Thing You Need,1.0,93.8
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,195.84,0.0,True,CA7RIEL & Paco Amoroso、PinkPantheress、Fred again..、Etienne De Crécy、Grand Theft Auto VI,Sexy Magic (from GTAVI: The Album),line,2,24,1.11,網易雲,"CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.. & Etienne de Crécy",98,True,70.986695312,85.987523437,0.0,True,True,True,0.2,False,Sexy Magic (from GTAVI: The Album),Sexy Magic (from GTAVI: The Album),Sexy Magic,1.0,88.1
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,,,True,Travis Scott、Grand Theft Auto VI,RHYNO (from GTAVI: The Album),line,2,26,2.05,網易雲,,,,,,,,,,,,,,RHYNO,1.0,2.5
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,,,True,Yung Lean、Grand Theft Auto VI、Future、Metro Boomin,That's It (feat. Future & Metro Boomin) [from GTAVI: The Album],line,2,27,1.26,網易雲,,,,,,,,,,,,,,That's It (feat. Future & Metro Boomin),1.0,1.7
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,,,True,Fuerza Regida、Grand Theft Auto VI,Suzuki (from GTAVI: The Album),line,2,28,1.88,網易雲,,,,,,,,,,,,,,Suzuki,1.0,2.2
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,191.315,0.0,True,Jhayco、Grand Theft Auto VI,X (from GTAVI: The Album),line,2,37,1.11,網易雲,,,,,,,False,False,,10.0,True,,,X,1.0,99.9
+0,Grand Theft Auto VI,0,英文,KKBOX weekly 2026-12-15,0,,,False,,,,0,38,0.82,,,,,,,,,,,,,,,AHH YEA,0,1.1
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,,,True,Tove Lo、Grand Theft Auto VI,Blood In Your Eyes (from GTAVI: The Album),line,2,41,2.15,網易雲,,,,,,,,,,,,,,Blood In Your Eyes,1.0,2.5
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,,,True,A Boogie Wit da Hoodie、Grand Theft Auto VI、Elkan,Dance With Me (feat. elkan) [from GTAVI: The Album],line,2,42,1.23,網易雲,,,,,,,,,,,,,,Dance With Me (feat. elkan),1.0,1.7
+2,Grand Theft Auto VI,1.0,英文,KKBOX weekly 2026-12-15,98,173.953,0.0,True,Zara Larsson、Grand Theft Auto VI,Fast Emotion (from GTAVI: The Album),line,2,45,1.23,網易雲,Zara Larsson,100,True,41.984648437000004,,,True,False,True,0.2,True,Fast Emotion (from GTAVI: The Album),,Fast Emotion,1.0,100.5
+0,Grand Theft Auto VI,0,英文,KKBOX weekly 2026-12-15,0,184.875,,False,,,,0,47,0.94,,Camila Cabello,100,True,37.989367187000006,52.988015625,-0.0,True,True,False,0.2,False,Sweet Like Candy,Sweet Like Candy,Sweet Like Candy,0,86.8
+4,LISA,1.0,英文,KKBOX weekly 2026-12-15,100,184.788,0.8,True,LISA,Leave With Me,word,4,49,1.98,酷狗,LISA,100,True,47.995609375,,,True,False,True,0.2,True,Leave With Me,,Leave With Me,1.0,92.9
+4,XG,1.0,英文,KKBOX weekly 2026-12-08,100,185.23,0.2,True,XG,DEPENDS,word,4,11,1.1,酷狗,,,,,15.223519530999999,,False,True,,10.0,True,,DEPENDS,DEPENDS,1.0,86.2
+4,yung kai,1.0,英文,KKBOX weekly 2026-12-08,98,214.357,0.0,True,yung kai,blue,line,4,36,1.75,網易雲,,,,,,,False,False,,10.0,True,,,blue,1.0,106.7
+5,Olly Murs (歐利馬斯),1.0,英文,KKBOX weekly 2026-12-08,100,176.742,0.1,True,Olly Murs,That Girl,word,4,49,2.07,網易雲,Olly Murs,100,True,48.016171875,,,True,False,True,0.2,True,That Girl,,That Girl,1.0,106.1
+5,Holly Humberstone,1.0,英文,KKBOX weekly 2026-12-01,100,203.022,0.0,True,Holly Humberstone,Killing The Mood,word,4,36,2.09,酷狗,,,,,,,False,False,,10.0,True,,,Killing The Mood,1.0,94.9
+5,JENNIE,1.0,英文,KKBOX weekly 2026-12-01,100,212.633,0.6,True,JENNIE,Someone to Hold,word,4,39,1.7,酷狗,,,,,,,False,False,,10.0,True,,,"Someone to Hold (from the Netflix Film ""Steps"")",1.0,105.9
+0,落日飛車 Sunset Rollercoaster,1.0,英文,KKBOX weekly 2026-12-01,65,179.208,0.2,True,落日飛車,Stop Running,word,2,41,2.34,酷狗,,,,,,,False,False,,10.0,True,,,Stop Running,1.0,96.0
+5,BABYMONSTER,1.0,英文,KKBOX weekly 2026-12-01,100,147.808,0.0,True,BABYMONSTER,HOT SAUCE,word,4,47,1.23,酷狗,,,,,,,False,False,,10.0,True,,,HOT SAUCE,1.0,94.2
+4,Gracie Abrams,1.0,英文,KKBOX weekly 2026-12-01,100,175.97,1.0,True,Gracie Abrams,Lost in It,word,4,49,4.77,酷狗,,,,,,,False,False,,10.0,True,,,Lost in It,1.0,96.0
+4,LISA,1.0,英文,KKBOX weekly 2026-11-24,100,171.104,0.1,True,LISA,Tarantino,word,4,20,1.08,酷狗,,,,,,,False,False,,10.0,True,,,Tarantino,1.0,96.0
+5,Henry Moodie,1.0,英文,KKBOX weekly 2026-11-24,100,187.263,0.0,True,Henry Moodie,drunk text,word,4,46,1.71,酷狗,,,,,,,False,False,,10.0,True,,,drunk text,1.0,96.0
+2,"K/DA, League of Legends",1.0,英文,KKBOX weekly 2026-11-17,84,311.825,129.3,True,K/DA、英雄联盟、Mimi Webb、Sophie Powers,WATCH ME,line,3,10,2.54,網易雲,,,,,,,False,False,,10.0,True,,,WATCH ME,1.0,96.0
+5,keshi,1.0,英文,KKBOX weekly 2026-11-17,100,193.067,0.1,True,keshi,MISS ME,word,4,14,1.14,酷狗,,,,,,,False,False,,10.0,True,,,MISS ME,1.0,96.0
+4,JYT,1.0,英文,KKBOX weekly 2026-11-17,100,193.873,0.9,True,JYT,Which One,word,4,25,1.59,酷狗,,,,,,,False,False,,10.0,True,,,Which One,1.0,96.0
+4,Tate McRae,1.0,英文,KKBOX weekly 2026-11-17,100,208.81,0.8,True,Tate McRae,Housewife,word,4,26,1.04,酷狗,,,,,,,False,False,,10.0,True,,,Housewife,1.0,96.0
+5,Henry Moodie,1.0,英文,KKBOX weekly 2026-11-17,100,145.219,0.0,True,Henry Moodie,pick up the phone,word,4,39,1.74,網易雲,,,,,,,False,False,,10.0,True,,,pick up the phone,1.0,96.0
+4,ROSÉ,1.0,英文,KKBOX weekly 2026-11-17,100,182.582,0.6,True,ROSÉ,new trick,word,4,41,1.68,酷狗,,,,,,,False,False,,10.0,True,,,new trick,1.0,96.0
+4,"Shawn Mendes, Camila Cabello",1.0,英文,KKBOX weekly 2026-11-17,100,190.95,0.1,True,Shawn Mendes、Camila Cabello,Señorita,word,3,46,1.83,網易雲,,,,,,,False,False,,10.0,True,,,Señorita,1.0,96.0
+6,"Olivia Rodrigo, Chappell Roan",1.0,英文,KKBOX weekly 2026-11-10,100,221.958,1.0,True,Olivia Rodrigo,expectations,word,4,33,1.8,酷狗,,,,,,,False,False,,10.0,True,,,expectations,1.0,96.0
+2,Peder Elias,1.0,英文,KKBOX weekly 2026-11-10,100,152.16,0.2,True,Peder Elias,GROW ON TREES,word,3,45,1.21,酷狗,,,,,,,False,False,,10.0,True,,,GROW ON TREES,1.0,96.0
+5,Gracie Abrams,1.0,英文,KKBOX weekly 2026-11-10,100,170.583,0.6,True,Gracie Abrams,"Here You Come, There You Go",word,4,48,1.77,酷狗,,,,,,,False,False,,10.0,True,,,"Here You Come, There You Go",1.0,96.0
+5,Taylor Swift (泰勒絲),1.0,英文,KKBOX weekly 2026-11-03,100,225.868,0.1,True,Taylor Swift,Patient Zero,word,4,23,2.42,酷狗,,,,,,,False,False,,10.0,True,,,Patient Zero,1.0,96.0
+2,"True Damage, League of Legends, Sofía Reyes, VIC MENSA",1.0,英文,KKBOX weekly 2026-11-03,98,212.237,0.0,True,True Damage、英雄联盟、Sofía Reyes、VIC MENSA、Coco Jones、田小娟、i-dle,Know My Name,line,2,24,1.12,網易雲,,,,,,,False,False,,10.0,True,,,Know My Name,1.0,96.0
+4,林俊傑 (JJ Lin),1.0,英文,KKBOX weekly 2026-11-03,100,220.16,0.2,True,林俊杰,Rise Without A Sound,word,4,40,3.01,酷狗,,,,,,,False,False,,10.0,True,,,Rise Without A Sound,1.0,96.0
+3,"Shakira, Burna Boy",1.0,英文,KKBOX weekly 2026-11-03,98,223.448,0.0,True,Shakira、Burna Boy,Dai Dai,line,3,50,1.15,網易雲,,,,,62.9965,,False,True,,10.0,True,,Dai Dai,Dai Dai,1.0,86.2
+3,"ALOK, NAYEON, TWICE",1.0,英文,KKBOX weekly 2026-10-27,98,146.667,0.0,True,ALOK、NAYEON,Bye Bye Inhibitions,line,3,29,1.2,網易雲,"A.LOK, NAYEON & TWICE",98,True,0.004685562,,,True,False,True,0.2,True,Bye Bye Inhibitions,,Bye Bye Inhibitions,1.0,85.5
+6,Bruno Mars (火星人布魯諾),1.0,英文,KKBOX weekly 2026-10-27,100,220.734,0.0,True,Bruno Mars,Just the Way You Are,word,4,49,1.5,酷狗,Bruno Mars,100,True,44.800324218,59.798660156,-0.0,True,True,True,0.2,False,Just the Way You Are,Just the Way You Are,Just the Way You Are,1.0,87.9
+6,Taylor Swift (泰勒絲),1.0,英文,KKBOX weekly 2026-10-27,100,235.356,0.4,True,Taylor Swift,Opalite,word,4,50,2.0,酷狗,,,,,,,False,False,,10.0,True,,,Opalite,1.0,108.0
+5,Taylor Swift (泰勒絲),1.0,英文,KKBOX weekly 2026-10-20,100,219.366,0.4,True,Taylor Swift,Babylon,word,4,11,2.16,酷狗,Taylor Swift,100,True,12.980946289,,,True,False,True,0.2,True,Babylon,,Babylon,1.0,107.2
+3,Madonna & Charli xcx,1.0,英文,KKBOX weekly 2026-10-20,98,,,True,Madonna、Charli xcx,Danceteria Afterhours,line,4,38,1.38,網易雲,,,,,,,,,,,,,,Danceteria Afterhours,1.0,1.8
+3,Ariana Grande,1.0,英文,KKBOX weekly 2026-10-20,98,197.95,0.0,True,Ariana Grande,hate that i made you love me,line,3,42,1.94,網易雲,Ariana Grande,98,True,26.984556639999997,41.984378905999996,-0.0,True,True,True,0.2,False,hate that i made you love me,hate that i made you love me,hate that i made you love me,1.0,71.9
