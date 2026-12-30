@@ -203,8 +203,17 @@ class Engine:
     def use_candidate(self, idx):
         s = self.song
         if s and 0 <= idx < len(s.cands):
-            c = s.cands[idx]; s.lyric = c.lyric; s.conf = round(c.final * 100); s.offset = 0.0
+            c = s.cands[idx]; s.lyric = c.lyric; s.conf = round(c.final * 100); s.offset = 0.0; s.state = 'ready'
+            if not s.lang: s.lang = detect_lang(s.lyric.text())
+            self.ensure_saved(s)
             self.lib.save_lyric(s.id, s.lyric, s.conf, 0.0, user=True)
+
+    def ensure_saved(self, s):
+        """找不到歌詞的歌原本不存；使用者自己選了歌詞或貼上歌詞時才存進歌曲庫"""
+        if not s.id:
+            s.id = self.lib.upsert_song(s.title, s.artist, '', s.lang, s.dur)
+            if getattr(s, 'media_title', ''): self.lib.add_alias(s.media_title, s.id)
+        return s.id
 
     # ---------- 主迴圈 ----------
     def _loop(self):

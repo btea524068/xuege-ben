@@ -369,7 +369,8 @@ class Api:
     def save_user_lyric(self, lines):
         from xuegeben.lyricfmt import Lyric, Line
         s = self._eng.song
-        if not (s and s.id): return {'ok': False, 'msg': '目前沒有在播的歌'}
+        if not s: return {'ok': False, 'msg': '目前沒有在播的歌'}
+        self._eng.ensure_saved(s)
         old = {round(l.t, 2): l for l in (s.lyric.lines if s.lyric else [])}
         L = []
         for d in sorted(lines, key=lambda d: float(d['t'])):
@@ -378,7 +379,10 @@ class Api:
             L.append(Line(float(d['t']), str(d['text']), None, words, o.trans if o else '', ''))
         lyr = Lyric(L, 'word' if all(l.words for l in L) else 'line', '我校正過'); lyr.meta = {'user': True, 'conf': 100, 'offset': 0.0}
         self._eng.lib.save_lyric(s.id, lyr, 100, 0.0, user=True)
-        s.lyric = lyr; s.conf = 100; s.offset = 0.0; self._eng.lib.set_offset(s.id, 0.0)
+        s.lyric = lyr; s.conf = 100; s.offset = 0.0; s.state = 'ready'; self._eng.lib.set_offset(s.id, 0.0)
+        if not s.lang:
+            from xuegeben.engine import detect_lang
+            s.lang = detect_lang(lyr.text()); self._eng.lib.update(s.id, lang=s.lang)
         self._roman_key = None
         return {'ok': True, 'msg': '已存成你的版本，以後這首都優先用它'}
     def toggle_overlay_ui(self): return self.toggle_overlay()
