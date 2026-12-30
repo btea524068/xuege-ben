@@ -137,6 +137,7 @@ def run(api, out_dir, scen_dir):
             raise RuntimeError('讀不到 Chrome 的播放資訊，後面的測試沒有意義')
         # ---------- 1. 每一首都要認對、標題要乾淨、歌詞要找到 ----------
         time.sleep(1)
+        LYS = {}
         for k, tr in enumerate(tracks):
             if k > 0: go_track(k)
             t0 = time.time()
@@ -150,9 +151,23 @@ def run(api, out_dir, scen_dir):
             if tr['role'] == 'hidden_song':
                 check('標題不是歌名、但其實在放歌：聽兩次聲紋後換成那首歌', sec is not None, seconds=sec, final=str(s)[:60]); continue
             ok = sec is not None
-            shown = ui("JSON.stringify({title:S.song&&S.song.title, artist:S.song&&S.song.artist, n:LY?LY.lines.length:0})")
+            shown = None; t_ui = time.time()
+            while time.time() - t_ui < 8:    # 歌詞要真的出現在畫面上
+                shown = ui("JSON.stringify({title:S.song&&S.song.title, artist:S.song&&S.song.artist, n:LY?LY.lines.length:0, rows:document.querySelectorAll('#lyw .ly').length})")
+                try:
+                    if json.loads(shown)['rows'] > 0: break
+                except Exception: pass
+                time.sleep(0.5)
+            try: ui_rows = json.loads(shown)['rows']
+            except Exception: ui_rows = 0
+            if ok:
+                try:
+                    LYS[k] = {'kind': s.lyric.kind, 'lines': api.lyric()['lines']}
+                except Exception as e:
+                    LYS[k] = {'err': repr(e)}
+            ok = ok and ui_rows > 0
             check(f'第 {k + 1} 首（{tr["cat"]}，標題「{tr["title"][:18]}」）認對歌並找到歌詞', ok, seconds=sec, expect=tr['expect_title'],
-                  got=(s.title if ok else s), conf=(s.conf if ok else None), lyric_kind=(s.lyric.kind if ok else None), ui=shown)
+                  got=(s.title if ok else s), conf=(s.conf if sec is not None else None), lyric_kind=(s.lyric.kind if sec is not None else None), ui=shown, ui_wait=round(time.time() - t_ui, 1), lyric_api=('ok' if 'lines' in LYS.get(k, {}) else LYS.get(k)))
             if ok:
                 clean = not any(c in (s.title + s.artist) for c in '【】『』「」#')
                 check(f'第 {k + 1} 首顯示的歌名是正式歌名，不是影片標題', clean, shown_title=s.title, shown_artist=s.artist)
@@ -172,14 +187,18 @@ def run(api, out_dir, scen_dir):
                 check(f'第 {k + 1} 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）', s3 is not None and same(s3.title, tr['expect_title']), now=s3 and s3.title)
             if k == 0 and ok: shot('first_song')
         # ---------- 2. 歌詞填色：用真的歌詞資料，在不同視窗寬度、不同時間點檢查 ----------
-        go_track(0); sec, s = wait_song(tracks[0])
+        good = [k for k in LYS if 'lines' in LYS[k] and LYS[k]['lines']]
+        pick = sorted(good, key=lambda k: (LYS[k]['kind'] != 'word', -max(len(l['text']) for l in LYS[k]['lines'])))
+        FK = pick[0] if pick else 0
+        note(f'填色測試用第 {FK + 1} 首（{LYS.get(FK, {}).get("kind")}）')
+        go_track(FK); sec, s = wait_song(tracks[FK])
         if s and getattr(s, 'lyric', None):
             ctl_pause = eng.control('pause'); time.sleep(1)
             L = api.lyric()['lines']
             longest = max(range(len(L)), key=lambda i: len(L[i]['text']))
             api._freeze = True
             res = []
-            for w in (960, 1280, 1700):
+            for w in (640, 820, 1280, 1700):
                 api._win.resize(w, 860); time.sleep(1.2)
                 for frac in (0.15, 0.5, 0.85):
                     ln = L[longest]; t = ln['t'] + (ln['end'] - ln['t']) * frac
@@ -194,10 +213,20 @@ def run(api, out_dir, scen_dir):
                     d.update({'width': w, 'frac': frac}); res.append(d)
                 shot(f'fill_{w}')
             ok = all(x.get('cur') and x.get('mono') and abs(x.get('done', -9) - x.get('expected', 0)) <= 1 and x.get('others') == 0 for x in res)
-            wrapped = any(x.get('rows', 1) >= 2 for x in res)
-            check('歌詞一個字一個字填色：只亮唱到的字、換行也不會錯位、其他句不會亮', ok, wrapped_somewhere=wrapped, samples=res)
+            wrapped = any(x.get('rows', 1) >= 2 and x.get('cur') for x in res)
+            check(f'歌詞一個字一個字填色：只亮唱到的字、其他句不會亮（第 {FK + 1} 首，最長一句 {len(L[longest]["text"])} 字，4 種寬度 × 3 個時間點）', ok,
+                  line=longest, samples=res)
+            check('窄視窗時最長那句真的換行了，換行後填色仍然對（你回報的「陪你去／皮影」問題）', wrapped and ok,
+                  wrapped_at=[x['width'] for x in res if x.get('rows', 1) >= 2])
             # 間奏：這句唱完、下一句還很久
             gaps = [i for i in range(len(L) - 1) if L[i + 1]['t'] - L[i]['end'] > 4]
+            if not gaps:
+                gk = next((k for k in good if any(LYS[k]['lines'][i + 1]['t'] - LYS[k]['lines'][i]['end'] > 4 for i in range(len(LYS[k]['lines']) - 1))), None)
+                if gk is not None:
+                    note(f'間奏測試改用第 {gk + 1} 首')
+                    api._freeze = False; eng.control('play'); go_track(gk); wait_song(tracks[gk]); eng.control('pause'); time.sleep(1); api._freeze = True
+                    L = api.lyric()['lines']
+                    gaps = [i for i in range(len(L) - 1) if L[i + 1]['t'] - L[i]['end'] > 4]
             if gaps:
                 i = gaps[0]; t = L[i]['end'] + 1.0
                 snap = eng.snapshot(); snap['t'] = t; snap['playing'] = False
@@ -210,10 +239,12 @@ def run(api, out_dir, scen_dir):
                 check('唱完一句進間奏時，不會還顯示「這句還沒唱完」，會顯示間奏；快到下一句時也不會跳回上一句', d['cur'] == 0 and d['gap'] == 'block' and d2['cur'] == 0,
                       line=i, gap_sec=round(L[i + 1]['t'] - L[i]['end'], 1), ui=d, near_next=d2)
             else:
-                check('間奏檢查：這首歌詞沒有超過 4 秒的空檔（改用下一首）', True, note='skip')
+                check('間奏檢查：所有測試歌曲的歌詞都沒有超過 4 秒的空檔，沒辦法測', False, note='沒測到就算沒過')
             # 桌面歌詞：最長那句不能被截掉、背景要能真的透明
             api._win.resize(1280, 860)
-            api.set('ov_bg', 'none'); api.toggle_overlay(); time.sleep(4)
+            ui("setOv('ov_bg','none')"); time.sleep(1)
+            check('設定頁按鈕真的會存設定（桌面歌詞背景選「透明」）', api.settings().get('ov_bg') == 'none', ov_bg=api.settings().get('ov_bg'))
+            api.toggle_overlay(); time.sleep(4)
             snap = eng.snapshot(); ln = L[longest]; snap['t'] = ln['t'] + 0.3; snap['playing'] = False
             api._overlay.evaluate_js(f"onState({json.dumps(snap, ensure_ascii=False, default=str)})"); time.sleep(1.2)
             r = api._overlay.evaluate_js("JSON.stringify({sw:a.scrollWidth, cw:a.clientWidth, sh:a.scrollHeight, ch:a.clientHeight, wrap:a.classList.contains('wrap'), len:[...a.textContent].length, font:a.style.fontSize, bh:document.body.scrollHeight, wh:innerHeight})")
@@ -233,10 +264,10 @@ def run(api, out_dir, scen_dir):
                 im.crop((x0 - 20, y0 - 20, x0 + W + 20, y0 + H + 20)).save(os.path.join(out_dir, f'scen_overlay_{tag}.png'))
                 return [im.getpixel(p)[:3] for p in pts]
             px_none = sample('transparent')
-            api.set('ov_bg', 'color'); api.set('ov_bg_color', '#000000'); api.set('ov_opacity', 0.5); api.overlay_apply(); time.sleep(2)
+            ui("setOv('ov_bg','color')"); time.sleep(0.5); ui("setOv('ov_bg_color','#000000')"); time.sleep(0.5); ui("setOv('ov_opacity',0.5)"); time.sleep(2)
             api._overlay.evaluate_js("LY=null;a.textContent='';b.textContent=''"); time.sleep(0.3)
             px_half = sample('half')
-            api.set('ov_opacity', 1.0); api.overlay_apply(); time.sleep(2)
+            ui("setOv('ov_opacity',1)"); time.sleep(2)
             px_full = sample('solid')
             mg.kill()
             near = lambda p, q, tol: all(abs(a - b) <= tol for a, b in zip(p, q))
@@ -286,6 +317,31 @@ def run(api, out_dir, scen_dir):
         api._win.evaluate_js("go('lib')"); time.sleep(2); shot('library')
         r = ui("JSON.stringify({rows:document.querySelectorAll('.trow').length, del:document.querySelectorAll('.trow .del').length, overflow:[...document.querySelectorAll('.trow')].some(r=>r.scrollWidth>r.clientWidth+2)})")
         d = json.loads(r); check('歌曲庫：每一列都有刪除按鈕、長標題不會撐破表格', d['rows'] == d['del'] and not d['overflow'], ui=d)
+        # ---------- 5. 每一頁的每個按鈕都按一次，畫面不能出現任何錯誤 ----------
+        ui("window.__errs=[]; window.addEventListener('error',e=>__errs.push('error: '+e.message)); window.addEventListener('unhandledrejection',e=>__errs.push('reject: '+(e.reason&&e.reason.message||e.reason)))")
+        clicked = {}
+        for pg in ('now', 'lib', 'learn', 'src', 'set', 'about'):
+            api._win.evaluate_js(f"go('{pg}')"); time.sleep(2)
+            total = ui("document.querySelectorAll('#main button, #main .sw, #main .seg button, #main [onclick]').length")
+            total = total if isinstance(total, int) else 0; n_ok = 0
+            for i in range(min(total, 60)):
+                api._win.evaluate_js(f"go('{pg}')") if ui("page") != pg else None
+                lab = ui(f"(()=>{{const b=[...document.querySelectorAll('#main button, #main .sw, #main .seg button, #main [onclick]')][{i}]; if(!b) return null; return (b.textContent||b.title||b.getAttribute('onclick')||'').trim().slice(0,24);}})()")
+                if lab is None: continue
+                if any(w in lab for w in ('刪除', '清除', '匯出', '開啟資料夾', '桌面歌詞')): continue   # 刪除另外測；匯出、開資料夾會開檔案總管；桌面歌詞另外測
+                ui(f"(()=>{{const b=[...document.querySelectorAll('#main button, #main .sw, #main .seg button, #main [onclick]')][{i}]; b&&b.click();}})()"); time.sleep(0.7)
+                n_ok += 1
+            clicked[pg] = [total, n_ok]
+        errs = ui("JSON.stringify(window.__errs||[])")
+        try: errs = json.loads(errs)
+        except Exception: errs = [errs]
+        api.drill_stop(); eng.ab = None
+        check('每一頁的每個按鈕都按過一次，沒有任何錯誤（設定按鈕沒反應這類問題會在這裡抓到）', clicked and not errs, pages=clicked, errors=errs[:10])
+        # 繁體／簡體切換要真的改變歌詞
+        api._win.evaluate_js("go('set')"); time.sleep(1.5)
+        ui("setKey('trad',false)"); time.sleep(1); t_off = api.settings().get('trad')
+        ui("setKey('trad',true)"); time.sleep(1); t_on = api.settings().get('trad')
+        check('設定頁「繁體」開關會存起來', t_off is False and t_on is True, off=t_off, on=t_on)
         for pg in ('learn', 'src', 'set', 'about'):
             api._win.evaluate_js(f"go('{pg}')"); time.sleep(2.5)
             n = ui("document.querySelector('#main').innerText.length")

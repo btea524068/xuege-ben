@@ -110,6 +110,10 @@ class Api:
     def update_song(self, sid, field, value): self._eng.lib.update(int(sid), **{field: value})
     def mark(self, sid, idx, state): self._eng.lib.mark(int(sid), int(idx), state)
     def settings(self): return self._cfg
+    def set(self, k, v):
+        self._cfg[k] = v
+        json.dump(self._cfg, open(CFG_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        return True
     def hotkey_list(self):
         from xuegeben import hotkeys
         reg = getattr(self, '_hotkeys', {}) or {}

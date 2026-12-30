@@ -20,6 +20,9 @@ jobs:
         shell: pwsh
         run: |
           @{ date = (Get-Date).AddHours(8).ToString('yyyy-MM-dd HH:mm'); sha = '${{ github.sha }}' } | ConvertTo-Json | Set-Content ui\build.json -Encoding utf8
+      - name: 畫面呼叫的功能 Python 都要有（防止按鈕沒反應）
+        run: python tools/check_api.py
+        env: { PYTHONIOENCODING: utf-8 }
       - name: 準備真實情境測試資料（真人唱歌的試聽、YouTube 式標題；不存進專案）
         run: python tools/prep_scenarios.py scen
         env: { PYTHONIOENCODING: utf-8 }
