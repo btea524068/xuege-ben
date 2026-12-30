@@ -1,0 +1,154 @@
+Timeout (0:01:00)!
+Thread 0x00002168 (most recent call first):
+  <no Python frame>
+
+Thread 0x00000cf4 (most recent call first):
+  File "threading.py", line 359 in wait
+  File "threading.py", line 655 in wait
+  File "tqdm\_monitor.py", line 69 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x000021bc (most recent call first):
+  File "webview\platforms\winforms.py", line 808 in create
+
+Thread 0x00002550 (most recent call first):
+  File "main.py", line 296 in gui_selftest
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00001114 (most recent call first):
+  File "selectors.py", line 314 in _select
+  File "selectors.py", line 323 in select
+  File "socketserver.py", line 235 in serve_forever
+  File "webview\http.py", line 72 in run
+  File "bottle.py", line 4025 in run
+  File "webview\http.py", line 142 in <lambda>
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x000010bc (most recent call first):
+  File "xuegeben\hotkeys.py", line 21 in run
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x000024a4 (most recent call first):
+  File "xuegeben\engine.py", line 326 in _asr_loop
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00002094 (most recent call first):
+  File "xuegeben\engine.py", line 134 in _practice_loop
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00002284 (most recent call first):
+  File "xuegeben\engine.py", line 370 in _ui_loop
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00001dbc (most recent call first):
+  File "xuegeben\engine.py", line 192 in _loop
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00001614 (most recent call first):
+  File "threading.py", line 359 in wait
+  File "threading.py", line 655 in wait
+  File "xuegeben\capture.py", line 115 in _run
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00002010 (most recent call first):
+  <no Python frame>
+
+Thread 0x00002360 (most recent call first):
+  File "webview\platforms\winforms.py", line 834 in create_window
+  File "webview\__init__.py", line 303 in start
+  File "main.py", line 442 in main
+  File "main.py", line 457 in <module>
+Timeout (0:01:00)!
+Thread 0x00002168 (most recent call first):
+  <no Python frame>
+
+Thread 0x00000cf4 (most recent call first):
+  File "threading.py", line 359 in wait
+  File "threading.py", line 655 in wait
+  File "tqdm\_monitor.py", line 69 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x000021bc (most recent call first):
+  File "webview\platforms\winforms.py", line 808 in create
+
+Thread 0x00002550 (most recent call first):
+  File "main.py", line 403 in gui_selftest
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00001114 (most recent call first):
+  File "selectors.py", line 314 in _select
+  File "selectors.py", line 323 in select
+  File "socketserver.py", line 235 in serve_forever
+  File "webview\http.py", line 72 in run
+  File "bottle.py", line 4025 in run
+  File "webview\http.py", line 142 in <lambda>
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x000010bc (most recent call first):
+  File "xuegeben\hotkeys.py", line 21 in run
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x000024a4 (most recent call first):
+  File "xuegeben\engine.py", line 326 in _asr_loop
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00002094 (most recent call first):
+  File "xuegeben\engine.py", line 134 in _practice_loop
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00002284 (most recent call first):
+  File "xuegeben\engine.py", line 370 in _ui_loop
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00001dbc (most recent call first):
+  File "xuegeben\engine.py", line 192 in _loop
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00001614 (most recent call first):
+  File "threading.py", line 359 in wait
+  File "threading.py", line 655 in wait
+  File "xuegeben\capture.py", line 115 in _run
+  File "threading.py", line 1012 in run
+  File "threading.py", line 1075 in _bootstrap_inner
+  File "threading.py", line 1032 in _bootstrap
+
+Thread 0x00002010 (most recent call first):
+  <no Python frame>
+
+Thread 0x00002360 (most recent call first):
+  File "webview\platforms\winforms.py", line 834 in create_window
+  File "webview\__init__.py", line 303 in start
+  File "main.py", line 442 in main
+  File "main.py", line 457 in <module>

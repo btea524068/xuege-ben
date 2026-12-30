@@ -1,0 +1,1164 @@
+{
+ "code": "0",
+ "message": "",
+ "data": {
+  "date": "2026-12-28",
+  "charts": {
+   "song": [
+    {
+     "rankings": {
+      "this_period": 1,
+      "last_period": 1
+     },
+     "type": "song",
+     "song_id": "4t44kqL4LX0lE-pzFi",
+     "is_auth": true,
+     "song_name": "莫等以後 - 電影《辛亥隧道》主題曲",
+     "artist_name": "徐若瑄 (Vivian Hsu)",
+     "artist_roles": "徐若瑄 (Vivian Hsu), 蕭煌奇 (Ricky Hsiao)",
+     "album_name": "莫等以後 - 電影《辛亥隧道》主題曲",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/302319154,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/302319154,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4t44kqL4LX0lE-pzFi",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OqCwN822THuFpV7ENJ",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OmggrtkYP4HnB-7sby",
+     "is_artist_va": false,
+     "release_date": 1797436800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 2,
+      "last_period": 4
+     },
+     "type": "song",
+     "song_id": "9XaJ9vuy3wYrDtQPvN",
+     "is_auth": true,
+     "song_name": "你講的話",
+     "artist_name": "江蕙 (Jody Jiang)",
+     "artist_roles": "江蕙",
+     "album_name": "遠走高飛",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/170091105,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/170091105,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/9XaJ9vuy3wYrDtQPvN",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Csw6Xao952obVfdTkB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/H_u4rr6n2kp-94lIRt",
+     "is_artist_va": false,
+     "release_date": 1368806400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 3,
+      "last_period": 2
+     },
+     "type": "song",
+     "song_id": "0q5yzrkakH9Q_NjEi7",
+     "is_auth": true,
+     "song_name": "必巡 (三立戲劇《含笑食堂》片尾曲／《嘉慶君遊臺灣》片頭曲)",
+     "artist_name": "曾瑋中 (Kuljelje)",
+     "artist_roles": "曾瑋中",
+     "album_name": "總會有一工",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/195825888,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/195825888,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/0q5yzrkakH9Q_NjEi7",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/4rsh7Sak_yCH9Sd02d",
+     "album_url": "https://www.kkbox.com/tw/tc/album/5XcXK54xTkffK4Et3Z",
+     "is_artist_va": false,
+     "release_date": 1657123200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 4,
+      "last_period": 3
+     },
+     "type": "song",
+     "song_id": "1-G_QnGnWDhie4i3A1",
+     "is_auth": true,
+     "song_name": "運轉人生 - 影集《華麗計程車行》插曲",
+     "artist_name": "邱軍",
+     "artist_roles": "邱軍",
+     "album_name": "情歌手",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/266926386,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/266926386,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/1-G_QnGnWDhie4i3A1",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/0t1kz5eK91sO-1msvJ",
+     "album_url": "https://www.kkbox.com/tw/tc/album/9-c64miSmwqbKkpfq4",
+     "is_artist_va": false,
+     "release_date": 1708617600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 5,
+      "last_period": 5
+     },
+     "type": "song",
+     "song_id": "SpUhAs8c1sYnpNS7W3",
+     "is_auth": true,
+     "song_name": "人生的歌",
+     "artist_name": "黃乙玲",
+     "artist_roles": "黃乙玲",
+     "album_name": "人生的歌",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/55687,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/55687,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/SpUhAs8c1sYnpNS7W3",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/CphsaztnOiWI6Gmzy3",
+     "album_url": "https://www.kkbox.com/tw/tc/album/D-JeBcpddbwdPByP4J",
+     "is_artist_va": false,
+     "release_date": 1126800000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 6,
+      "last_period": 6
+     },
+     "type": "song",
+     "song_id": "4mF-SIg3f387qJrpfs",
+     "is_auth": true,
+     "song_name": "綿綿無絕期",
+     "artist_name": "黃奇斌",
+     "artist_roles": "黃奇斌",
+     "album_name": "虛華的夢想是一支刀",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/295417051,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/295417051,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4mF-SIg3f387qJrpfs",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KsmzXE5HFpT3WCi_Ls",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8ktHSstuGTiCLudE3z",
+     "is_artist_va": false,
+     "release_date": 1783612800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 7,
+      "last_period": 7
+     },
+     "type": "song",
+     "song_id": "8mQNYMfgJRsalROxvP",
+     "is_auth": true,
+     "song_name": "我甘願重新愛過 (Feat.狗柏)",
+     "artist_name": "洋蔥",
+     "artist_roles": "洋蔥, 狗柏",
+     "album_name": "我甘願重新愛過 (Feat.狗柏)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/293565001,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/293565001,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8mQNYMfgJRsalROxvP",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/GtqFDx_Fw6HSDdTErn",
+     "album_url": "https://www.kkbox.com/tw/tc/album/DZik5Wsv1aDjFeZaBL",
+     "is_artist_va": false,
+     "release_date": 1779206400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 8,
+      "last_period": 13
+     },
+     "type": "song",
+     "song_id": "L_EOFmmZ_NyBqxpx_m",
+     "is_auth": true,
+     "song_name": "心裡有針",
+     "artist_name": "蕭煌奇 (Ricky Hsiao)",
+     "artist_roles": "蕭煌奇 (Ricky Hsiao)",
+     "album_name": "愛作夢的人",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/138368,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/138368,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/L_EOFmmZ_NyBqxpx_m",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Oqegp822THuFq2XV45",
+     "album_url": "https://www.kkbox.com/tw/tc/album/GnGiIv1XPEfOArq5Qn",
+     "is_artist_va": false,
+     "release_date": 1261065600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 9,
+      "last_period": 8
+     },
+     "type": "song",
+     "song_id": "-lU8WkG_SD43kVIONu",
+     "is_auth": true,
+     "song_name": "夢中的情話",
+     "artist_name": "江蕙 (Jody Jiang)",
+     "artist_roles": "江蕙 (Jody Jiang)",
+     "album_name": "紅線",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/44657,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/44657,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/-lU8WkG_SD43kVIONu",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Csw6Xao952obVfdTkB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/DXeJ-1MfYpMkhrBTK9",
+     "is_artist_va": false,
+     "release_date": 1038585600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 10,
+      "last_period": 12
+     },
+     "type": "song",
+     "song_id": "L-5MRg8BXlYLuRkTQh",
+     "is_auth": true,
+     "song_name": "自信勇敢咱的名",
+     "artist_name": "滅火器 (Fire EX.)",
+     "artist_roles": "滅火器 (Fire EX.)",
+     "album_name": "自信勇敢咱的名",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/67214723,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/67214723,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/L-5MRg8BXlYLuRkTQh",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8q3_xzjl89Yakn_7GB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OkkAZalKH9M2vyh5rG",
+     "is_artist_va": false,
+     "release_date": 1576080000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 11,
+      "last_period": 9
+     },
+     "type": "song",
+     "song_id": "1-aTVABnWDhidcCTVk",
+     "is_auth": true,
+     "song_name": "講袂出喙的情話",
+     "artist_name": "許富凱 (Hsu FuKai)",
+     "artist_roles": "許富凱 (Hsu FuKai)",
+     "album_name": "講袂出喙的情話",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/291369783,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/291369783,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/1-aTVABnWDhidcCTVk",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/_YFWFTP5N1J1tNGr8Y",
+     "album_url": "https://www.kkbox.com/tw/tc/album/TYrzs10fOR7QjBtD2b",
+     "is_artist_va": false,
+     "release_date": 1774972800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 12,
+      "last_period": 10
+     },
+     "type": "song",
+     "song_id": "P-uwYBEmhnTePaIBmS",
+     "is_auth": true,
+     "song_name": "棉照被",
+     "artist_name": "許富凱 (Hsu FuKai)",
+     "artist_roles": "許富凱 (Hsu FuKai)",
+     "album_name": "少年夢",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/8630456,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/8630456,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/P-uwYBEmhnTePaIBmS",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/_YFWFTP5N1J1tNGr8Y",
+     "album_url": "https://www.kkbox.com/tw/tc/album/L_sb6_4eYWLlTG_2Ya",
+     "is_artist_va": false,
+     "release_date": 1442419200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 13,
+      "last_period": 11
+     },
+     "type": "song",
+     "song_id": "Kq7TBG3B3UapHROuil",
+     "is_auth": true,
+     "song_name": "咱到遮就為止",
+     "artist_name": "黃奇斌",
+     "artist_roles": "黃奇斌",
+     "album_name": "虛華的夢想是一支刀",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/295417051,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/295417051,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Kq7TBG3B3UapHROuil",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KsmzXE5HFpT3WCi_Ls",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8ktHSstuGTiCLudE3z",
+     "is_artist_va": false,
+     "release_date": 1783612800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 14,
+      "last_period": 14
+     },
+     "type": "song",
+     "song_id": "0k8xjJ04qf_DgjsW3s",
+     "is_auth": true,
+     "song_name": "無字的情批",
+     "artist_name": "黃乙玲",
+     "artist_roles": "黃乙玲",
+     "album_name": "無字的情批",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/46532,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/46532,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/0k8xjJ04qf_DgjsW3s",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/CphsaztnOiWI6Gmzy3",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Kn0qHe1ZbvUVIPGCRs",
+     "is_artist_va": false,
+     "release_date": 941299200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 15,
+      "last_period": 15
+     },
+     "type": "song",
+     "song_id": "HajwZMFVE8K3bEULf4",
+     "is_auth": true,
+     "song_name": "愛到無命不知驚",
+     "artist_name": "王識賢",
+     "artist_roles": "王識賢",
+     "album_name": "愛到無命不知驚",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/46730,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/46730,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/HajwZMFVE8K3bEULf4",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8sZH0Wl8zbMOm1mT-9",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8rib9tQrLZoqN2jdZ6",
+     "is_artist_va": false,
+     "release_date": 993830400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 16,
+      "last_period": 18
+     },
+     "type": "song",
+     "song_id": "ClAMWqvYFKtg3mfRIf",
+     "is_auth": true,
+     "song_name": "落雨聲",
+     "artist_name": "江蕙 (Jody Jiang)",
+     "artist_roles": "江蕙 (Jody Jiang)",
+     "album_name": "黃金典藏版精選.1",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/47691,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/47691,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/ClAMWqvYFKtg3mfRIf",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Csw6Xao952obVfdTkB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gn0YQt1XPEfOBbg56N",
+     "is_artist_va": false,
+     "release_date": 1038672000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 17,
+      "last_period": 16
+     },
+     "type": "song",
+     "song_id": "Om74gPedTsIBeQekw8",
+     "is_auth": true,
+     "song_name": "心花開",
+     "artist_name": "李千娜 (Nana Lee)",
+     "artist_roles": "李千娜 (Nana Lee)",
+     "album_name": "愛到站了",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/3165761,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/3165761,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Om74gPedTsIBeQekw8",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/WtZEndUWvn57Wt8tEr",
+     "album_url": "https://www.kkbox.com/tw/tc/album/1_ma2SXtt3XPX7m-mm",
+     "is_artist_va": false,
+     "release_date": 1388505600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 18,
+      "last_period": 20
+     },
+     "type": "song",
+     "song_id": "8qoqKvJcYrrZNdmM55",
+     "is_auth": true,
+     "song_name": "島嶼天光",
+     "artist_name": "滅火器 (Fire EX.)",
+     "artist_roles": "滅火器 (Fire EX.)",
+     "album_name": "島嶼天光",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/68402276,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/68402276,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8qoqKvJcYrrZNdmM55",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8q3_xzjl89Yakn_7GB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4oRJ5qoRVgY_bA72Q5",
+     "is_artist_va": false,
+     "release_date": 1419868800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 19,
+      "last_period": 17
+     },
+     "type": "song",
+     "song_id": "H-5wxDsaCJ6qx-BWf_",
+     "is_auth": true,
+     "song_name": "寫一條歌，寫你我爾爾",
+     "artist_name": "蕭煌奇 (Ricky Hsiao)",
+     "artist_roles": "蕭煌奇, 茄子蛋",
+     "album_name": "舞台",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/111548776,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/111548776,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/H-5wxDsaCJ6qx-BWf_",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Oqegp822THuFq2XV45",
+     "album_url": "https://www.kkbox.com/tw/tc/album/LZZoCqhO2Z7b04JxfB",
+     "is_artist_va": false,
+     "release_date": 1617292800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 20,
+      "last_period": 24
+     },
+     "type": "song",
+     "song_id": "Op-gs3IQzUmSbO9u4g",
+     "is_auth": true,
+     "song_name": "別人的 - 電影《孤味》片尾曲",
+     "artist_name": "徐若瑄 (Vivian Hsu)",
+     "artist_roles": "徐若瑄 (Vivian Hsu)",
+     "album_name": "別人的 - 電影《孤味》片尾曲",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/70803255,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/70803255,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Op-gs3IQzUmSbO9u4g",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OqCwN822THuFpV7ENJ",
+     "album_url": "https://www.kkbox.com/tw/tc/album/H-4Tbo4ZibEcXFkAJw",
+     "is_artist_va": false,
+     "release_date": 1584547200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 21,
+      "last_period": 21
+     },
+     "type": "song",
+     "song_id": "OomwJN9K32Aqaw7VCH",
+     "is_auth": true,
+     "song_name": "愛到才知痛",
+     "artist_name": "黃乙玲",
+     "artist_roles": "黃乙玲",
+     "album_name": "愛到才知痛-雨傘情",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/2481808,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/2481808,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/OomwJN9K32Aqaw7VCH",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/CphsaztnOiWI6Gmzy3",
+     "album_url": "https://www.kkbox.com/tw/tc/album/TZLhDfuPIu_YfeY6SD",
+     "is_artist_va": false,
+     "release_date": 880905600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 22,
+      "last_period": 23
+     },
+     "type": "song",
+     "song_id": "8t0vgvKjsnPsGOCnu5",
+     "is_auth": true,
+     "song_name": "我愛你一句話",
+     "artist_name": "蕭秉治Xiao Bing Chih",
+     "artist_roles": "蕭秉治Xiao Bing Chih, 洋蔥",
+     "album_name": "我愛你一句話",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/299498471,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/299498471,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8t0vgvKjsnPsGOCnu5",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Okn41XNM0d0goNRbqH",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4qk_kxzlwYJTTUNZAX",
+     "is_artist_va": false,
+     "release_date": 1791993600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 23,
+      "last_period": 19
+     },
+     "type": "song",
+     "song_id": "Gq2d9RUPHxj7MIC8Z3",
+     "is_auth": true,
+     "song_name": "對我祝福",
+     "artist_name": "許富凱 (Hsu FuKai)",
+     "artist_roles": "許富凱 (Hsu FuKai)",
+     "album_name": "對我祝福",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/287682956,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/287682956,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Gq2d9RUPHxj7MIC8Z3",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/_YFWFTP5N1J1tNGr8Y",
+     "album_url": "https://www.kkbox.com/tw/tc/album/SmpTAzqigNqlSx_OGD",
+     "is_artist_va": false,
+     "release_date": 1766419200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 24,
+      "last_period": 22
+     },
+     "type": "song",
+     "song_id": "-sjFsXtDgs1-AKNQX4",
+     "is_auth": true,
+     "song_name": "心狠手辣",
+     "artist_name": "江蕙 (Jody Jiang)",
+     "artist_roles": "江蕙 (Jody Jiang)",
+     "album_name": "風吹的願望",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/47690,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/47690,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/-sjFsXtDgs1-AKNQX4",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Csw6Xao952obVfdTkB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/-lrwrtcGp_79w15tKd",
+     "is_artist_va": false,
+     "release_date": 1067529600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 25,
+      "last_period": 28
+     },
+     "type": "song",
+     "song_id": "Cp5v3JSPXVWGtp8A9W",
+     "is_auth": true,
+     "song_name": "查某囡仔",
+     "artist_name": "李千娜 (Nana Lee)",
+     "artist_roles": "李千娜 (Nana Lee)",
+     "album_name": "查某囡仔",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/42852919,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/42852919,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Cp5v3JSPXVWGtp8A9W",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/WtZEndUWvn57Wt8tEr",
+     "album_url": "https://www.kkbox.com/tw/tc/album/D-ldvRp9dbwdNDZV3c",
+     "is_artist_va": false,
+     "release_date": 1542902400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 26,
+      "last_period": 32
+     },
+     "type": "song",
+     "song_id": "4kqR8t0fWkaL-84XFd",
+     "is_auth": true,
+     "song_name": "愛我你會死2018 - OT:愛我你會死",
+     "artist_name": "草屯囝仔",
+     "artist_roles": "草屯囝仔, 洋蔥",
+     "album_name": "愛我你會死2018",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/35052657,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/35052657,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4kqR8t0fWkaL-84XFd",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Gm4DWu8n1D6m68bd0F",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Goi-P9ttzZWl9jgrJk",
+     "is_artist_va": false,
+     "release_date": 1526832000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 27,
+      "last_period": 27
+     },
+     "type": "song",
+     "song_id": "OqRvDjpPMMmVe0gtPR",
+     "is_auth": true,
+     "song_name": "伊的身邊已經有別人2023（feat. 血肉果汁機）",
+     "artist_name": "許富凱 (Hsu FuKai)",
+     "artist_roles": "許富凱, 血肉果汁機",
+     "album_name": "伊的身邊已經有別人2023（feat. 血肉果汁機）",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/250727272,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/250727272,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/OqRvDjpPMMmVe0gtPR",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/_YFWFTP5N1J1tNGr8Y",
+     "album_url": "https://www.kkbox.com/tw/tc/album/P_d4Ord-KjgS7epvvG",
+     "is_artist_va": false,
+     "release_date": 1687017600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 28,
+      "last_period": 35
+     },
+     "type": "song",
+     "song_id": "Okb3c7F3wySdJpFukE",
+     "is_auth": true,
+     "song_name": "無夢無望《角頭》原聲帶",
+     "artist_name": "王識賢",
+     "artist_roles": "王識賢",
+     "album_name": "無夢無望《角頭》原聲帶",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/271061356,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/271061356,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Okb3c7F3wySdJpFukE",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8sZH0Wl8zbMOm1mT-9",
+     "album_url": "https://www.kkbox.com/tw/tc/album/WmWzvjWIO3Gyl53wSK",
+     "is_artist_va": false,
+     "release_date": 1718640000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 29,
+      "last_period": 25
+     },
+     "type": "song",
+     "song_id": "TZ1p_A8AH5GcNakNRP",
+     "is_auth": true,
+     "song_name": "阿嬤的話",
+     "artist_name": "蕭煌奇 (Ricky Hsiao)",
+     "artist_roles": "蕭煌奇 (Ricky Hsiao)",
+     "album_name": "黑色吉他",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/81047,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/81047,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/TZ1p_A8AH5GcNakNRP",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Oqegp822THuFq2XV45",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4s2tmbsyxHs9Al9Koi",
+     "is_artist_va": false,
+     "release_date": 1103817600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 30,
+      "last_period": 31
+     },
+     "type": "song",
+     "song_id": "0r9urlVB97Udzg5q5U",
+     "is_auth": true,
+     "song_name": "想你的形影",
+     "artist_name": "草屯囝仔",
+     "artist_roles": "草屯囝仔",
+     "album_name": "想你的形影",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/168339225,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/168339225,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/0r9urlVB97Udzg5q5U",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Gm4DWu8n1D6m68bd0F",
+     "album_url": "https://www.kkbox.com/tw/tc/album/LXIrby6TKFATt4JG-Y",
+     "is_artist_va": false,
+     "release_date": 1650816000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 31,
+      "last_period": 26
+     },
+     "type": "song",
+     "song_id": "CpJKmMDfXVWGvCx2-r",
+     "is_auth": true,
+     "song_name": "有你有我 (Feat.王識賢)",
+     "artist_name": "春風",
+     "artist_roles": "春風, 王識賢",
+     "album_name": "有你有我 (Feat.王識賢)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/294480785,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/294480785,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/CpJKmMDfXVWGvCx2-r",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/1-HQibhINgmCM3RQ0-",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Op9-8vIQB1A8_pwObV",
+     "is_artist_va": false,
+     "release_date": 1781625600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 32,
+      "last_period": 29
+     },
+     "type": "song",
+     "song_id": "WlgRGg9BHya3BebPP1",
+     "is_auth": true,
+     "song_name": "癡情玫瑰花",
+     "artist_name": "Under Lover (地下情人)",
+     "artist_roles": "Under Lover (地下情人)",
+     "album_name": "Lover",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/68361755,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/68361755,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/WlgRGg9BHya3BebPP1",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/PZ7grgZg4cM7t7R3be",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Cl_9I82BhWIkAZgwj0",
+     "is_artist_va": false,
+     "release_date": 1449849600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 33,
+      "last_period": 33
+     },
+     "type": "song",
+     "song_id": "HYdaBgI4zKb7cOsqP_",
+     "is_auth": true,
+     "song_name": "返來我身邊",
+     "artist_name": "江蕙 (Jody Jiang)",
+     "artist_roles": "江蕙 (Jody Jiang)",
+     "album_name": "世紀金選",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/27529,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/27529,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/HYdaBgI4zKb7cOsqP_",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Csw6Xao952obVfdTkB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8nvk8ofEHSCv2i2Yv9",
+     "is_artist_va": false,
+     "release_date": 914342400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 34,
+      "last_period": 34
+     },
+     "type": "song",
+     "song_id": "ClhCX5voFKtg1esW93",
+     "is_auth": true,
+     "song_name": "晚安台灣",
+     "artist_name": "滅火器 (Fire EX.)",
+     "artist_roles": "Fire Ex.",
+     "album_name": "海上的人",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/5762401,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/5762401,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/ClhCX5voFKtg1esW93",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8q3_xzjl89Yakn_7GB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8rYuQ6QrLZoqPOAXJp",
+     "is_artist_va": false,
+     "release_date": 1254326400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 35,
+      "last_period": 40
+     },
+     "type": "song",
+     "song_id": "OmUDRCe9TsIBcvqVRZ",
+     "is_auth": true,
+     "song_name": "堅持",
+     "artist_name": "翁立友",
+     "artist_roles": "翁立友",
+     "album_name": "媽媽的背影",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/122872,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/122872,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/OmUDRCe9TsIBcvqVRZ",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/5X4ebVHk-xgqdNMH5b",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8tZWA8N8ZgqWdh3ys1",
+     "is_artist_va": false,
+     "release_date": 1112803200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 36,
+      "last_period": 42
+     },
+     "type": "song",
+     "song_id": "Kt6krZFlIXgP3OMhjG",
+     "is_auth": true,
+     "song_name": "愛你無條件",
+     "artist_name": "黃乙玲",
+     "artist_roles": "黃乙玲",
+     "album_name": "愛你無條件",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/2481664,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/2481664,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Kt6krZFlIXgP3OMhjG",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/CphsaztnOiWI6Gmzy3",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OmsNLNg4P4HnCktRHg",
+     "is_artist_va": false,
+     "release_date": 862416000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 37,
+      "last_period": 37
+     },
+     "type": "song",
+     "song_id": "1YzKfW5z0Olxq_W31z",
+     "is_auth": true,
+     "song_name": "紀念品",
+     "artist_name": "曾心梅, 莊振凱, 林俊吉, 郭之儀",
+     "artist_roles": "曾心梅",
+     "album_name": "珍愛心梅",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/269715401,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/269715401,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/1YzKfW5z0Olxq_W31z",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/-n-DAIScLGYcG63tgW",
+     "album_url": "https://www.kkbox.com/tw/tc/album/CqMoUVERmpvC_wGf3p",
+     "is_artist_va": false,
+     "release_date": 1715270400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 38,
+      "last_period": 36
+     },
+     "type": "song",
+     "song_id": "8pc-yKbb2c2ek7aX4d",
+     "is_auth": true,
+     "song_name": "花若離枝",
+     "artist_name": "江蕙 (Jody Jiang)",
+     "artist_roles": "江蕙 (Jody Jiang)",
+     "album_name": "黃金典藏版精選.2",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/47692,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/47692,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8pc-yKbb2c2ek7aX4d",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Csw6Xao952obVfdTkB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OnD3iRHers6SrUGCub",
+     "is_artist_va": false,
+     "release_date": 1038585600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 39,
+      "last_period": 39
+     },
+     "type": "song",
+     "song_id": "LXC89y3RU4Yl51WzAv",
+     "is_auth": true,
+     "song_name": "家後",
+     "artist_name": "江蕙 (Jody Jiang)",
+     "artist_roles": "江蕙 (Jody Jiang)",
+     "album_name": "黃金典藏版精選.1",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/47691,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/47691,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/LXC89y3RU4Yl51WzAv",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Csw6Xao952obVfdTkB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gn0YQt1XPEfOBbg56N",
+     "is_artist_va": false,
+     "release_date": 1038672000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 40,
+      "last_period": 38
+     },
+     "type": "song",
+     "song_id": "5_GAhT4DMf04gho3Td",
+     "is_auth": true,
+     "song_name": "反背",
+     "artist_name": "王識賢",
+     "artist_roles": "王識賢",
+     "album_name": "情難忘",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/86474,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/86474,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5_GAhT4DMf04gho3Td",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8sZH0Wl8zbMOm1mT-9",
+     "album_url": "https://www.kkbox.com/tw/tc/album/DZCW0oo_1aDjEl1FWp",
+     "is_artist_va": false,
+     "release_date": 1161100800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 41,
+      "last_period": 45
+     },
+     "type": "song",
+     "song_id": "TZKU6K8wH5GcPX9HOA",
+     "is_auth": true,
+     "song_name": "海上的人",
+     "artist_name": "滅火器 (Fire EX.)",
+     "artist_roles": "Fire Ex.",
+     "album_name": "海上的人",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/5762401,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/5762401,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/TZKU6K8wH5GcPX9HOA",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8q3_xzjl89Yakn_7GB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8rYuQ6QrLZoqPOAXJp",
+     "is_artist_va": false,
+     "release_date": 1254326400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 42,
+      "last_period": 41
+     },
+     "type": "song",
+     "song_id": "Omc9wzL9TsIBfcU4F4",
+     "is_auth": true,
+     "song_name": "鹹酸苦汫 - 電影《網紅老爸》片尾曲",
+     "artist_name": "麋先生 聖皓",
+     "artist_roles": "麋先生 聖皓, 王識賢",
+     "album_name": "鹹酸苦汫",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/297639176,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/297639176,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Omc9wzL9TsIBfcU4F4",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/TagutTz6ixtKdwlUdy",
+     "album_url": "https://www.kkbox.com/tw/tc/album/P_F9XnaOKjgS55ejtH",
+     "is_artist_va": false,
+     "release_date": 1787760000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 43,
+      "last_period": 50
+     },
+     "type": "song",
+     "song_id": "H-NVetnKCJ6qwD5WVD",
+     "is_auth": true,
+     "song_name": "勇敢",
+     "artist_name": "五月天 (Mayday)",
+     "artist_roles": "五月天 (Mayday)",
+     "album_name": "勇敢",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/12503727,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/12503727,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/H-NVetnKCJ6qwD5WVD",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/9XN-7yg5vg3gYnCdsM",
+     "album_url": "https://www.kkbox.com/tw/tc/album/XYzgIiKPROdefwsrF6",
+     "is_artist_va": false,
+     "release_date": 1451404800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 44,
+      "last_period": 43
+     },
+     "type": "song",
+     "song_id": "StuZY3yi4xyDIrGdAQ",
+     "is_auth": true,
+     "song_name": "心愛的再會啦",
+     "artist_name": "伍佰 & China Blue",
+     "artist_roles": "伍佰 & China Blue",
+     "album_name": "樹枝孤鳥",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/33197,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/33197,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/StuZY3yi4xyDIrGdAQ",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/5ZKg8Wda-SSccsePBU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/SldEkn3NTiaK0b5zzo",
+     "is_artist_va": false,
+     "release_date": 883497600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 45,
+      "last_period": 46
+     },
+     "type": "song",
+     "song_id": "CpRJZ9CvXVWGuu10IT",
+     "is_auth": true,
+     "song_name": "老朋友",
+     "artist_name": "黃奇斌",
+     "artist_roles": "黃奇斌",
+     "album_name": "虛華的夢想是一支刀",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/295417051,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/295417051,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/CpRJZ9CvXVWGuu10IT",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KsmzXE5HFpT3WCi_Ls",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8ktHSstuGTiCLudE3z",
+     "is_artist_va": false,
+     "release_date": 1783612800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 46,
+      "last_period": 48
+     },
+     "type": "song",
+     "song_id": "SoWeXnzc1DbhbOQCLM",
+     "is_auth": true,
+     "song_name": "做一個惜情軟心的人",
+     "artist_name": "蕭煌奇 (Ricky Hsiao)",
+     "artist_roles": "蕭煌奇",
+     "album_name": "做一個惜情軟心的人",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/283166514,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/283166514,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/SoWeXnzc1DbhbOQCLM",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Oqegp822THuFq2XV45",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OpVENCIAB1A89G0Tyz",
+     "is_artist_va": false,
+     "release_date": 1753113600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 47,
+      "last_period": 44
+     },
+     "type": "song",
+     "song_id": "La4suSlpzEPTjccKtX",
+     "is_auth": true,
+     "song_name": "雨傘情",
+     "artist_name": "許富凱 (Hsu FuKai)",
+     "artist_roles": "許富凱",
+     "album_name": "雨傘情",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/92718054,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/92718054,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/La4suSlpzEPTjccKtX",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/_YFWFTP5N1J1tNGr8Y",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4oxuH_oBVgY_aYzsFP",
+     "is_artist_va": false,
+     "release_date": 1604937600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 48,
+      "last_period": 47
+     },
+     "type": "song",
+     "song_id": "-pqFRR5BzoZVp1BNuS",
+     "is_auth": true,
+     "song_name": "伊是阮老爸",
+     "artist_name": "賴銘偉",
+     "artist_roles": "賴銘偉",
+     "album_name": "心內話",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/21418843,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/21418843,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/-pqFRR5BzoZVp1BNuS",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/WlEYxBV5c-7cQFGOUw",
+     "album_url": "https://www.kkbox.com/tw/tc/album/DaXjQNFOnP600-XDUO",
+     "is_artist_va": false,
+     "release_date": 1482940800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 49,
+      "last_period": 55
+     },
+     "type": "song",
+     "song_id": "Orcdw6UVf78HUaX01I",
+     "is_auth": true,
+     "song_name": "我問天",
+     "artist_name": "翁立友",
+     "artist_roles": "翁立友",
+     "album_name": "我問天",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/122873,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/122873,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Orcdw6UVf78HUaX01I",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/5X4ebVHk-xgqdNMH5b",
+     "album_url": "https://www.kkbox.com/tw/tc/album/PY5_aQqWqns_Rghqpt",
+     "is_artist_va": false,
+     "release_date": 1177430400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 50,
+      "last_period": 52
+     },
+     "type": "song",
+     "song_id": "8shZ1Z7NV0ZqnYBnSc",
+     "is_auth": true,
+     "song_name": "半醉半清醒",
+     "artist_name": "江蕙 (Jody Jiang)",
+     "artist_roles": "江蕙 (Jody Jiang)",
+     "album_name": "黃金典藏版精選.1",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/47691,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/47691,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8shZ1Z7NV0ZqnYBnSc",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Csw6Xao952obVfdTkB",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gn0YQt1XPEfOBbg56N",
+     "is_artist_va": false,
+     "release_date": 1038672000,
+     "status": 0
+    }
+   ]
+  },
+  "playlist_id": {
+   "song": "CpyH2NEwINR0XYHlXu"
+  }
+ }
+}

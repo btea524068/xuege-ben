@@ -1,0 +1,1164 @@
+{
+ "code": "0",
+ "message": "",
+ "data": {
+  "date": "2026-12-28",
+  "charts": {
+   "song": [
+    {
+     "rankings": {
+      "this_period": 1,
+      "last_period": 1
+     },
+     "type": "song",
+     "song_id": "8oLTwXsglULSDo-kgx",
+     "is_auth": true,
+     "song_name": "喜歡你",
+     "artist_name": "G.E.M. 鄧紫棋",
+     "artist_roles": "G.E.M. 鄧紫棋",
+     "album_name": "喜歡你",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/4497341,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/4497341,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8oLTwXsglULSDo-kgx",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/WsiS7mTku7eU0Z8S7R",
+     "album_url": "https://www.kkbox.com/tw/tc/album/-rs4kFbZ1XBjJ941n0",
+     "is_artist_va": false,
+     "release_date": 1411660800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 2,
+      "last_period": 2
+     },
+     "type": "song",
+     "song_id": "KrLtHJRH6Il0AuMy0e",
+     "is_auth": true,
+     "song_name": "海闊天空 - Edit",
+     "artist_name": "Beyond",
+     "artist_roles": "Beyond",
+     "album_name": "華納廿三週年紀念精選系列 - Beyond - - Beyond",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/926,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/926,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/KrLtHJRH6Il0AuMy0e",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Gk6asPZnap2pJAD667",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Stnz0FOOyDQXwJH9n-",
+     "is_artist_va": false,
+     "release_date": 712512000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 3,
+      "last_period": 3
+     },
+     "type": "song",
+     "song_id": "H_gsTa4Y6JmyzzECT7",
+     "is_auth": true,
+     "song_name": "浮誇 - Album Version",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅 (Eason Chan)",
+     "album_name": "Solidays - 2 CD",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/109715,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/109715,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/H_gsTa4Y6JmyzzECT7",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OoW2lVaYhoFhFQVw8t",
+     "is_artist_va": false,
+     "release_date": 1230739200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 4,
+      "last_period": 4
+     },
+     "type": "song",
+     "song_id": "DZe-gdx6M7Espy1gY2",
+     "is_auth": true,
+     "song_name": "光輝歲月 - Album Version",
+     "artist_name": "Various Artists",
+     "artist_roles": "Beyond",
+     "album_name": "ELEMENTS -勵志歌曲",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/125889,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/125889,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/DZe-gdx6M7Espy1gY2",
+     "artist_url": "#",
+     "album_url": "https://www.kkbox.com/tw/tc/album/L_yOU94eYWLlSsGfSW",
+     "is_artist_va": true,
+     "release_date": 1230739200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 5,
+      "last_period": 5
+     },
+     "type": "song",
+     "song_id": "KkjOYnkz5hrtBY4ajm",
+     "is_auth": true,
+     "song_name": "富士山下 - Album Version",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅 (Eason Chan)",
+     "album_name": "Solidays - 2 CD",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/109715,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/109715,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/KkjOYnkz5hrtBY4ajm",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OoW2lVaYhoFhFQVw8t",
+     "is_artist_va": false,
+     "release_date": 1230739200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 6,
+      "last_period": 6
+     },
+     "type": "song",
+     "song_id": "4ozEhnq6tWt5kbx1Nb",
+     "is_auth": true,
+     "song_name": "暗裡著迷 - 粵",
+     "artist_name": "劉德華 (Andy Lau)",
+     "artist_roles": "劉德華",
+     "album_name": "繼續談情 新歌 & 精選",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/56677,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/56677,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4ozEhnq6tWt5kbx1Nb",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Ooxk_R87hVgge7VJst",
+     "album_url": "https://www.kkbox.com/tw/tc/album/9_GxIc1NrjpYatnw7k",
+     "is_artist_va": false,
+     "release_date": 1404144000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 7,
+      "last_period": 8
+     },
+     "type": "song",
+     "song_id": "La5VkK55zEPTinPUp_",
+     "is_auth": true,
+     "song_name": "季候風",
+     "artist_name": "王菲 (Faye Wong)",
+     "artist_roles": "王菲 (Faye Wong)",
+     "album_name": "季候風",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/300598032,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/300598032,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/La5VkK55zEPTinPUp_",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KrpafwYDyXr4kzK6ZX",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Cs70zoyP0h_RngfYvC",
+     "is_artist_va": false,
+     "release_date": 1793203200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 8,
+      "last_period": 11
+     },
+     "type": "song",
+     "song_id": "SpPtDdpc1sYnqIRjUg",
+     "is_auth": true,
+     "song_name": "我年輕過",
+     "artist_name": "劉德華 (Andy Lau)",
+     "artist_roles": "劉德華 (Andy Lau)",
+     "album_name": "我年輕過",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/301265731,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/301265731,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/SpPtDdpc1sYnqIRjUg",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Ooxk_R87hVgge7VJst",
+     "album_url": "https://www.kkbox.com/tw/tc/album/HaFrHKuf_dvJKRTYe_",
+     "is_artist_va": false,
+     "release_date": 1794499200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 9,
+      "last_period": 7
+     },
+     "type": "song",
+     "song_id": "PZyam3HlfVd6j7ii1a",
+     "is_auth": true,
+     "song_name": "無賴",
+     "artist_name": "鄭中基 (Ronald Cheng)",
+     "artist_roles": "鄭中基 (Ronald Cheng)",
+     "album_name": "Before After",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/91946,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/91946,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/PZyam3HlfVd6j7ii1a",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OmpElJy93wEMDSstXi",
+     "album_url": "https://www.kkbox.com/tw/tc/album/GlTXRGUQs-18Cc8Gtt",
+     "is_artist_va": false,
+     "release_date": 1123776000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 10,
+      "last_period": 22
+     },
+     "type": "song",
+     "song_id": "GpOJOone-IKc3b3498",
+     "is_auth": true,
+     "song_name": "一起老去 - 電影: 閨密 主題曲",
+     "artist_name": "薛凱琪 (Fiona Sit)",
+     "artist_roles": "薛凱琪",
+     "album_name": "Tonight",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/4016207,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/4016207,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GpOJOone-IKc3b3498",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/La0iLoHfMgHOt3r77w",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Ko-zLJoK1IXU8BHiTJ",
+     "is_artist_va": false,
+     "release_date": 1412870400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 11,
+      "last_period": 9
+     },
+     "type": "song",
+     "song_id": "Sn_jw9u82cLmwFNnmE",
+     "is_auth": true,
+     "song_name": "無間道 - 粵",
+     "artist_name": "劉德華 (Andy Lau)",
+     "artist_roles": "劉德華",
+     "album_name": "繼續談情 新歌 & 精選",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/56677,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/56677,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Sn_jw9u82cLmwFNnmE",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Ooxk_R87hVgge7VJst",
+     "album_url": "https://www.kkbox.com/tw/tc/album/9_GxIc1NrjpYatnw7k",
+     "is_artist_va": false,
+     "release_date": 1404144000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 12,
+      "last_period": null
+     },
+     "type": "song",
+     "song_id": "LaZM3_s5zEPTjtzPHx",
+     "is_auth": true,
+     "song_name": "葡萄成熟時 - Album Version",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅 (Eason Chan)",
+     "album_name": "U87 - 正東 10 X 10 我至愛唱片",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/61846,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/61846,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/LaZM3_s5zEPTjtzPHx",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4nu1b8OkzvZw19u8bM",
+     "is_artist_va": false,
+     "release_date": 1136044800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 13,
+      "last_period": 12
+     },
+     "type": "song",
+     "song_id": "9ZYryDgOs_ZpF88hAV",
+     "is_auth": true,
+     "song_name": "追",
+     "artist_name": "張國榮 (Leslie Cheung)",
+     "artist_roles": "張國榮 (Leslie Cheung)",
+     "album_name": "永遠的張國榮",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/100563,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/100563,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/9ZYryDgOs_ZpF88hAV",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/OrfxOC6WblPkarHEpq",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4snm2bsyxHs9BHPjAh",
+     "is_artist_va": false,
+     "release_date": 1194537600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 14,
+      "last_period": 50
+     },
+     "type": "song",
+     "song_id": "OmBqxHe9TsIBcQGZ2e",
+     "is_auth": true,
+     "song_name": "玉蝴蝶",
+     "artist_name": "謝霆鋒 (Nicholas Tse)",
+     "artist_roles": "謝霆鋒",
+     "album_name": "玉蝴蝶",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/26151,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/26151,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/OmBqxHe9TsIBcQGZ2e",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/9_FcWzeJGTMFJ68BLi",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OnZKSRHers6SoigiSc",
+     "is_artist_va": false,
+     "release_date": 1087228800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 15,
+      "last_period": 10
+     },
+     "type": "song",
+     "song_id": "GrT71-XCk9ZkyMB1gt",
+     "is_auth": true,
+     "song_name": "陀飛輪 - Album Version",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅 (Eason Chan)",
+     "album_name": "Time Flies - CD",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/138369,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/138369,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GrT71-XCk9ZkyMB1gt",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/SsjHx_-z-Mm6d1djXW",
+     "is_artist_va": false,
+     "release_date": 1262275200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 16,
+      "last_period": 14
+     },
+     "type": "song",
+     "song_id": "So6gzmn81DbhaF6oF7",
+     "is_auth": true,
+     "song_name": "活著Viva",
+     "artist_name": "謝霆鋒 (Nicholas Tse)",
+     "artist_roles": "謝霆鋒",
+     "album_name": "霆鋒 Viva",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/41797,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/41797,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/So6gzmn81DbhaF6oF7",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/9_FcWzeJGTMFJ68BLi",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8saUnK6TI8uirNimrC",
+     "is_artist_va": false,
+     "release_date": 973008000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 17,
+      "last_period": 16
+     },
+     "type": "song",
+     "song_id": "1_H8fGuk_TKl56HC18",
+     "is_auth": true,
+     "song_name": "曖昧 - Album Version",
+     "artist_name": "王菲 (Faye Wong)",
+     "artist_roles": "王菲",
+     "album_name": "王菲2CD精選 - 2CD (G.H.)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/47480,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/47480,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/1_H8fGuk_TKl56HC18",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KrpafwYDyXr4kzK6ZX",
+     "album_url": "https://www.kkbox.com/tw/tc/album/CrUljZ_ZyWtohnacfc",
+     "is_artist_va": false,
+     "release_date": 1041350400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 18,
+      "last_period": 15
+     },
+     "type": "song",
+     "song_id": "TYCtr6vVGziN6nfaWR",
+     "is_auth": true,
+     "song_name": "極速",
+     "artist_name": "鄭伊健 (Ekin Cheng)",
+     "artist_roles": "鄭伊健",
+     "album_name": "Friends For Life",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/139282,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/139282,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/TYCtr6vVGziN6nfaWR",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/GnPlQTRjnXAaTKlr2_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/_Z6hWJ2lKVWPsJe4bV",
+     "is_artist_va": false,
+     "release_date": 1261929600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 19,
+      "last_period": 13
+     },
+     "type": "song",
+     "song_id": "0tcciDnwKUfrBASI7I",
+     "is_auth": true,
+     "song_name": "真的愛妳 - Album Version",
+     "artist_name": "Beyond",
+     "artist_roles": "Beyond",
+     "album_name": "Back To Black Series - Beyond IV真的愛妳",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/93499,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/93499,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/0tcciDnwKUfrBASI7I",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Gk6asPZnap2pJAD667",
+     "album_url": "https://www.kkbox.com/tw/tc/album/D_XiyxHKsaFcM3agB4",
+     "is_artist_va": false,
+     "release_date": 599587200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 20,
+      "last_period": 18
+     },
+     "type": "song",
+     "song_id": "Kt3xVDF1IXgP0rtpKL",
+     "is_auth": true,
+     "song_name": "護花使者 - Album Version",
+     "artist_name": "李克勤 (Hacken Lee)",
+     "artist_roles": "李克勤 (Hacken Lee)",
+     "album_name": "真經典 - 李克勤",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/55347,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/55347,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Kt3xVDF1IXgP0rtpKL",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/On4HLY4Ue0DkNeeM4_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4oE_p5pRVgY_ZrjX7V",
+     "is_artist_va": false,
+     "release_date": 1009814400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 21,
+      "last_period": 46
+     },
+     "type": "song",
+     "song_id": "4mw0uQ13f387oS6r8P",
+     "is_auth": true,
+     "song_name": "餓狼傳說 - Album Version",
+     "artist_name": "張學友 (Jacky Cheung)",
+     "artist_roles": "張學友",
+     "album_name": "餓狼傳說",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/11053,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/11053,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4mw0uQ13f387oS6r8P",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8kPNUkSEC4BFXMrZzl",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Cpp9MUWkaw7YCXv06L",
+     "is_artist_va": false,
+     "release_date": 757353600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 22,
+      "last_period": 26
+     },
+     "type": "song",
+     "song_id": "KrCCTZRH6Il0AJKSYl",
+     "is_auth": true,
+     "song_name": "下一站天后",
+     "artist_name": "Twins",
+     "artist_roles": "Twins",
+     "album_name": "人人彈起 精選",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/145081,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/145081,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/KrCCTZRH6Il0AJKSYl",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/CqL7zCAUuRkVZqaNcJ",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4p8KxMv83PHEbosIlI",
+     "is_artist_va": false,
+     "release_date": 1269792000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 23,
+      "last_period": 20
+     },
+     "type": "song",
+     "song_id": "-s0C70tDgs1-AOppGc",
+     "is_auth": true,
+     "song_name": "歲月如歌",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅",
+     "album_name": "陳奕迅 廣東精選 - HQCDII",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/1471811,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/1471811,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/-s0C70tDgs1-AOppGc",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gn2Us71XPEfOBrwqPn",
+     "is_artist_va": false,
+     "release_date": 1369152000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 24,
+      "last_period": 34
+     },
+     "type": "song",
+     "song_id": "5aFL29KjyKyO6L9t6l",
+     "is_auth": true,
+     "song_name": "愛與痛的邊緣 - Album Version",
+     "artist_name": "王菲 (Faye Wong)",
+     "artist_roles": "王菲",
+     "album_name": "王菲2CD精選 - 2CD (G.H.)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/47480,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/47480,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5aFL29KjyKyO6L9t6l",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KrpafwYDyXr4kzK6ZX",
+     "album_url": "https://www.kkbox.com/tw/tc/album/CrUljZ_ZyWtohnacfc",
+     "is_artist_va": false,
+     "release_date": 1041350400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 25,
+      "last_period": 21
+     },
+     "type": "song",
+     "song_id": "0qoEU4rqkH9Q_msGBy",
+     "is_auth": true,
+     "song_name": "Lonely Christmas",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅",
+     "album_name": "陳奕迅 廣東精選 - HQCDII",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/1471811,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/1471811,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/0qoEU4rqkH9Q_msGBy",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gn2Us71XPEfOBrwqPn",
+     "is_artist_va": false,
+     "release_date": 1369152000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 26,
+      "last_period": 28
+     },
+     "type": "song",
+     "song_id": "4qWdZX58WUFou78cDQ",
+     "is_auth": true,
+     "song_name": "友情歲月（電影《古惑仔之人在江湖》主題曲）",
+     "artist_name": "鄭伊健 (Ekin Cheng)",
+     "artist_roles": "鄭伊健",
+     "album_name": "Friends For Life",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/139282,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/139282,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4qWdZX58WUFou78cDQ",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/GnPlQTRjnXAaTKlr2_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/_Z6hWJ2lKVWPsJe4bV",
+     "is_artist_va": false,
+     "release_date": 1261929600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 27,
+      "last_period": 19
+     },
+     "type": "song",
+     "song_id": "_XtMhfAu0EWg89Pa3e",
+     "is_auth": true,
+     "song_name": "甘心替代你（電影《古惑仔3之隻手遮天》插曲）",
+     "artist_name": "鄭伊健 (Ekin Cheng)",
+     "artist_roles": "鄭伊健",
+     "album_name": "Friends For Life",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/139282,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/139282,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/_XtMhfAu0EWg89Pa3e",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/GnPlQTRjnXAaTKlr2_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/_Z6hWJ2lKVWPsJe4bV",
+     "is_artist_va": false,
+     "release_date": 1261929600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 28,
+      "last_period": 30
+     },
+     "type": "song",
+     "song_id": "HXLU0AboaXJ8aUny98",
+     "is_auth": true,
+     "song_name": "祇想一生跟你走",
+     "artist_name": "張學友 (Jacky Cheung)",
+     "artist_roles": "張學友",
+     "album_name": "張學友 愛得比你深",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/661671,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/661671,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/HXLU0AboaXJ8aUny98",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8kPNUkSEC4BFXMrZzl",
+     "album_url": "https://www.kkbox.com/tw/tc/album/LYgZNCiiCNxEvA1s2h",
+     "is_artist_va": false,
+     "release_date": 1325347200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 29,
+      "last_period": 31
+     },
+     "type": "song",
+     "song_id": "Cr_9WSQBa7_3MeMU9t",
+     "is_auth": true,
+     "song_name": "灰色軌跡 - 電影《天若有情》歌曲",
+     "artist_name": "Beyond",
+     "artist_roles": "Beyond",
+     "album_name": "Beyond 30th Anniversary",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/1697205,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/1697205,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Cr_9WSQBa7_3MeMU9t",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Gk6asPZnap2pJAD667",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8plNpZ4svmYiNxebPX",
+     "is_artist_va": false,
+     "release_date": 1356969600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 30,
+      "last_period": 17
+     },
+     "type": "song",
+     "song_id": "DakF_hZZK9m6Gv14r7",
+     "is_auth": true,
+     "song_name": "明年今日",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅 (Eason Chan)",
+     "album_name": "The Line Up",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/42549,1v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/42549,1v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/DakF_hZZK9m6Gv14r7",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/KsYrzHNedkIB_LmdDb",
+     "is_artist_va": false,
+     "release_date": 1028044800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 31,
+      "last_period": 58
+     },
+     "type": "song",
+     "song_id": "Cqm1suQiUh-7_Fcsj5",
+     "is_auth": true,
+     "song_name": "你離開，我失控",
+     "artist_name": "黃俊榮 Amsden",
+     "artist_roles": "黃俊榮 Amsden",
+     "album_name": "A26",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/300055445,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/300055445,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Cqm1suQiUh-7_Fcsj5",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KpizgMh1g8xEvkEfDu",
+     "album_url": "https://www.kkbox.com/tw/tc/album/DYuol1k9I9ARVMUG7p",
+     "is_artist_va": false,
+     "release_date": 1793289600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 32,
+      "last_period": 39
+     },
+     "type": "song",
+     "song_id": "9aZj43Hd1jmuKdJdYU",
+     "is_auth": true,
+     "song_name": "甲乙丙丁Strangers - 粵語版",
+     "artist_name": "李佳薇 (Jess Lee)",
+     "artist_roles": "李佳薇 (Jess Lee)",
+     "album_name": "甲乙丙丁Strangers - 粵語版",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/297857958,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/297857958,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/9aZj43Hd1jmuKdJdYU",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Sr05tTDYLFcrm7ZrG5",
+     "album_url": "https://www.kkbox.com/tw/tc/album/KoEok0sa1IXU-zKh5Z",
+     "is_artist_va": false,
+     "release_date": 1788364800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 33,
+      "last_period": 23
+     },
+     "type": "song",
+     "song_id": "5XZ8-TA_ELRudzGBbg",
+     "is_auth": true,
+     "song_name": "當我遇上你 - 粵",
+     "artist_name": "劉德華 (Andy Lau)",
+     "artist_roles": "劉德華",
+     "album_name": "心藍 - 典藏版",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/47592,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/47592,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5XZ8-TA_ELRudzGBbg",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Ooxk_R87hVgge7VJst",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OtZauXYBEqbM_Mp1bJ",
+     "is_artist_va": false,
+     "release_date": 1404144000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 34,
+      "last_period": 29
+     },
+     "type": "song",
+     "song_id": "8sWDdb7NV0ZqnQhVpR",
+     "is_auth": true,
+     "song_name": "一起走過的日子 - 電影《至尊無上II之永霸天下》歌曲",
+     "artist_name": "劉德華 (Andy Lau)",
+     "artist_roles": "劉德華",
+     "album_name": "一起走過的日子",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/56948,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/56948,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8sWDdb7NV0ZqnQhVpR",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Ooxk_R87hVgge7VJst",
+     "album_url": "https://www.kkbox.com/tw/tc/album/KnYsre1ZbvUVICt8r3",
+     "is_artist_va": false,
+     "release_date": 683481600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 35,
+      "last_period": 27
+     },
+     "type": "song",
+     "song_id": "-pwiED6xzoZVrBbAE4",
+     "is_auth": true,
+     "song_name": "月半小夜曲",
+     "artist_name": "李克勤 (Hacken Lee)",
+     "artist_roles": "李克勤 (Hacken Lee)",
+     "album_name": "李克勤精選到無朋友",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/3966478,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/3966478,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/-pwiED6xzoZVrBbAE4",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/On4HLY4Ue0DkNeeM4_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/PXOcW0PXQ7mrzovexg",
+     "is_artist_va": false,
+     "release_date": 1388505600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 36,
+      "last_period": 35
+     },
+     "type": "song",
+     "song_id": "HXyYucboaXJ8aIRwAw",
+     "is_auth": true,
+     "song_name": "K 歌之王",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅",
+     "album_name": "陳奕迅 廣東精選 - HQCDII",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/1471811,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/1471811,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/HXyYucboaXJ8aIRwAw",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gn2Us71XPEfOBrwqPn",
+     "is_artist_va": false,
+     "release_date": 1369152000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 37,
+      "last_period": 37
+     },
+     "type": "song",
+     "song_id": "Csea5Czt3ZiY0hBhbQ",
+     "is_auth": true,
+     "song_name": "喜歡妳",
+     "artist_name": "Beyond",
+     "artist_roles": "Beyond",
+     "album_name": "Beyond 30th Anniversary",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/1697205,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/1697205,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Csea5Czt3ZiY0hBhbQ",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Gk6asPZnap2pJAD667",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8plNpZ4svmYiNxebPX",
+     "is_artist_va": false,
+     "release_date": 1356969600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 38,
+      "last_period": 36
+     },
+     "type": "song",
+     "song_id": "4qQmBG58WUFovXT9F7",
+     "is_auth": true,
+     "song_name": "紅日 - 電視劇「他來自天堂」主題曲",
+     "artist_name": "李克勤 (Hacken Lee)",
+     "artist_roles": "李克勤 (Hacken Lee)",
+     "album_name": "真經典 - 李克勤",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/55347,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/55347,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4qQmBG58WUFovXT9F7",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/On4HLY4Ue0DkNeeM4_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4oE_p5pRVgY_ZrjX7V",
+     "is_artist_va": false,
+     "release_date": 1009814400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 39,
+      "last_period": 38
+     },
+     "type": "song",
+     "song_id": "PZAIesHlfVd6ieyQqe",
+     "is_auth": true,
+     "song_name": "單車",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅 (Eason Chan)",
+     "album_name": "4 A Change & Hits",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/47654,1v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/47654,1v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/PZAIesHlfVd6ieyQqe",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Cnh_L-RV4d6Z219hE5",
+     "is_artist_va": false,
+     "release_date": 1038585600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 40,
+      "last_period": 40
+     },
+     "type": "song",
+     "song_id": "WnC0WVMDwvj1yOyL1y",
+     "is_auth": true,
+     "song_name": "處處吻",
+     "artist_name": "楊千嬅 (Miriam Yeung)",
+     "artist_roles": "楊千嬅",
+     "album_name": "電光幻影",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/58674,1v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/58674,1v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/WnC0WVMDwvj1yOyL1y",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/9ajmgD_q8L4ImGk3Ly",
+     "album_url": "https://www.kkbox.com/tw/tc/album/GkFpufGex3YZKlEwtp",
+     "is_artist_va": false,
+     "release_date": 1406822400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 41,
+      "last_period": 33
+     },
+     "type": "song",
+     "song_id": "LXTttw3RU4Yl7yfjNo",
+     "is_auth": true,
+     "song_name": "一生不變 - Album Version",
+     "artist_name": "李克勤 (Hacken Lee)",
+     "artist_roles": "李克勤 (Hacken Lee)",
+     "album_name": "真經典 - 李克勤",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/55347,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/55347,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/LXTttw3RU4Yl7yfjNo",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/On4HLY4Ue0DkNeeM4_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4oE_p5pRVgY_ZrjX7V",
+     "is_artist_va": false,
+     "release_date": 1009814400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 42,
+      "last_period": 56
+     },
+     "type": "song",
+     "song_id": "GnRs_InGJNIVKENLeH",
+     "is_auth": true,
+     "song_name": "好心分手",
+     "artist_name": "盧巧音 (Candy Lo)",
+     "artist_roles": "盧巧音 (Candy Lo)",
+     "album_name": "4 Seasons In One Day 34首新歌+精選",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/10117,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/10117,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GnRs_InGJNIVKENLeH",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/0t2d2qeq91sO8XXVyI",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8qIyajvVOgKcuRH0H5",
+     "is_artist_va": false,
+     "release_date": 1090512000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 43,
+      "last_period": 24
+     },
+     "type": "song",
+     "song_id": "_aa9g29AAvqjZRWmBo",
+     "is_auth": true,
+     "song_name": "野孩子 - Album Version",
+     "artist_name": "楊千嬅 (Miriam Yeung)",
+     "artist_roles": "楊千嬅 (Miriam Yeung)",
+     "album_name": "千嬅盛放 - Digtial Only",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/139552,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/139552,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/_aa9g29AAvqjZRWmBo",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/9ajmgD_q8L4ImGk3Ly",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OpRqWgMAB1A88PhB82",
+     "is_artist_va": false,
+     "release_date": 1230739200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 44,
+      "last_period": 67
+     },
+     "type": "song",
+     "song_id": "KqMn9LiB3UapETMBZ2",
+     "is_auth": true,
+     "song_name": "於心有愧 - Album Version",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅 (Eason Chan)",
+     "album_name": "H3M",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/126572,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/126572,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/KqMn9LiB3UapETMBZ2",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/5-BCnxVpFSVSCu3Ce5",
+     "is_artist_va": false,
+     "release_date": 1230739200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 45,
+      "last_period": 48
+     },
+     "type": "song",
+     "song_id": "KokLsLehP2VFsNMiHD",
+     "is_auth": true,
+     "song_name": "千千闋歌",
+     "artist_name": "陳慧嫻 (Priscilla Chan)",
+     "artist_roles": "陳慧嫻",
+     "album_name": "環球2000超巨星系列 - 陳慧嫻",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/55338,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/55338,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/KokLsLehP2VFsNMiHD",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/L_o7UXz6gunFOW1Suu",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gtu4k2i-PnecdcY5Sw",
+     "is_artist_va": false,
+     "release_date": 915120000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 46,
+      "last_period": 42
+     },
+     "type": "song",
+     "song_id": "CsY5pAz93ZiY2n9HTH",
+     "is_auth": true,
+     "song_name": "約定 - Album Version",
+     "artist_name": "王菲 (Faye Wong)",
+     "artist_roles": "王菲",
+     "album_name": "王菲2CD精選 - 2CD (G.H.)",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/47480,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/47480,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/CsY5pAz93ZiY2n9HTH",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KrpafwYDyXr4kzK6ZX",
+     "album_url": "https://www.kkbox.com/tw/tc/album/CrUljZ_ZyWtohnacfc",
+     "is_artist_va": false,
+     "release_date": 1041350400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 47,
+      "last_period": 54
+     },
+     "type": "song",
+     "song_id": "5Y-5YA13hYuu2UfeL8",
+     "is_auth": true,
+     "song_name": "苦瓜 - Album Version",
+     "artist_name": "陳奕迅 (Eason Chan)",
+     "artist_roles": "陳奕迅 (Eason Chan)",
+     "album_name": "STRANGER UNDER MY SKIN",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/167725,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/167725,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5Y-5YA13hYuu2UfeL8",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8qTY9zjl89YameIK9D",
+     "album_url": "https://www.kkbox.com/tw/tc/album/CkZ6rdlzW4Ta0U6wxn",
+     "is_artist_va": false,
+     "release_date": 1293811200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 48,
+      "last_period": 41
+     },
+     "type": "song",
+     "song_id": "L-X_qX9BXlYLs2Rc5k",
+     "is_auth": true,
+     "song_name": "光輝歲月",
+     "artist_name": "Beyond",
+     "artist_roles": "Beyond",
+     "album_name": "Beyond - 25th Anniversary",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/55304401,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/55304401,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/L-X_qX9BXlYLs2Rc5k",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Gk6asPZnap2pJAD667",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4qpeKj3FwYJTTKEvER",
+     "is_artist_va": false,
+     "release_date": 1202054400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 49,
+      "last_period": 52
+     },
+     "type": "song",
+     "song_id": "9X6Qjjgy3wYrCOhGl2",
+     "is_auth": true,
+     "song_name": "情人",
+     "artist_name": "Beyond",
+     "artist_roles": "Beyond",
+     "album_name": "華納廿三週年紀念精選系列 - Beyond - - Beyond",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/926,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/926,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/9X6Qjjgy3wYrCOhGl2",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Gk6asPZnap2pJAD667",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Stnz0FOOyDQXwJH9n-",
+     "is_artist_va": false,
+     "release_date": 712512000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 50,
+      "last_period": 44
+     },
+     "type": "song",
+     "song_id": "DardAUZZK9m6FmyZx6",
+     "is_auth": true,
+     "song_name": "總有一天等到你 - 電影「超級學校霸王」主題曲",
+     "artist_name": "張學友 (Jacky Cheung)",
+     "artist_roles": "張學友",
+     "album_name": "等你等到我心痛精選",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/tw/1548682,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/tw/1548682,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/DardAUZZK9m6FmyZx6",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8kPNUkSEC4BFXMrZzl",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Snmmwl6u_eOqOaGg9K",
+     "is_artist_va": false,
+     "release_date": 1356969600,
+     "status": 0
+    }
+   ]
+  },
+  "playlist_id": {
+   "song": "PaA9Q6xZVCjbnjJeMq"
+  }
+ }
+}

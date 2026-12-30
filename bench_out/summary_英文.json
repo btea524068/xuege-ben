@@ -1,0 +1,26 @@
+{
+ "英文": {
+  "songs": 100,
+  "found_any": 97.0,
+  "synced": 96.0,
+  "word": 62.0,
+  "agree2": 95.0,
+  "conf80": 93.0,
+  "with_dur": 93.0,
+  "shazam_tested": 93,
+  "shazam_ok": 39.8,
+  "shazam_timeout": 74,
+  "median_total_sec": 96.0,
+  "shazam_ok_b": 21.5,
+  "offset_err_median": 0.0,
+  "offset_err_p90": 0.0,
+  "sz_lyric_same": 36.6,
+  "src": {
+   "網易雲": 48,
+   "QQ 音樂": 6,
+   "酷狗": 39,
+   "LRCLIB": 4
+  },
+  "errors": 0
+ }
+}

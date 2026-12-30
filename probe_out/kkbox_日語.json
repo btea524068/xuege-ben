@@ -1,0 +1,1164 @@
+{
+ "code": "0",
+ "message": "",
+ "data": {
+  "date": "2026-12-28",
+  "charts": {
+   "song": [
+    {
+     "rankings": {
+      "this_period": 1,
+      "last_period": 1
+     },
+     "type": "song",
+     "song_id": "Gl0SSwbJylVNHBg1G9",
+     "is_auth": true,
+     "song_name": "Lemon",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "STRAY SHEEP",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83019209,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83019209,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Gl0SSwbJylVNHBg1G9",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4kUU08ZXF4KmWQhM86",
+     "is_artist_va": false,
+     "release_date": 1596556800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 2,
+      "last_period": 2
+     },
+     "type": "song",
+     "song_id": "X-rukn0L-uxSg85u8t",
+     "is_auth": true,
+     "song_name": "IRIS OUT",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "IRIS OUT",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/284683632,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/284683632,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/X-rukn0L-uxSg85u8t",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/L-w2z01VKwYNoeBb-J",
+     "is_artist_va": false,
+     "release_date": 1757865600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 3,
+      "last_period": 4
+     },
+     "type": "song",
+     "song_id": "8q5mUlbsYrrZO49VDi",
+     "is_auth": true,
+     "song_name": "春が灯り - When Spring Glows",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "春が灯り - When Spring Glows",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/302445917,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/302445917,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8q5mUlbsYrrZO49VDi",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/_-8MSPYBQDQcUj3z0u",
+     "is_artist_va": false,
+     "release_date": 1797177600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 4,
+      "last_period": 3
+     },
+     "type": "song",
+     "song_id": "LYz10YUUB5NiqRTqD8",
+     "is_auth": true,
+     "song_name": "LOSER",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "LOSER / ナンバーナイン",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83021602,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83021602,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/LYz10YUUB5NiqRTqD8",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/L-kU7xwVKwYNr3eDnS",
+     "is_artist_va": false,
+     "release_date": 1474992000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 5,
+      "last_period": 5
+     },
+     "type": "song",
+     "song_id": "GpWk-Cju-IKc1FRrhp",
+     "is_auth": true,
+     "song_name": "First Love",
+     "artist_name": "宇多田光",
+     "artist_roles": "宇多田光",
+     "album_name": "First Love",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/30579665,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/30579665,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GpWk-Cju-IKc1FRrhp",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Cno9q5i5Ft4y5vDR3_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/P-O35slzmaj9quPAlP",
+     "is_artist_va": false,
+     "release_date": 920995200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 6,
+      "last_period": 6
+     },
+     "type": "song",
+     "song_id": "OofHuX2a32Aqar88ft",
+     "is_auth": true,
+     "song_name": "死神",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "Pale Blue",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/120456125,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/120456125,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/OofHuX2a32Aqar88ft",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/GsCSE56DG1L3EX2Xgs",
+     "is_artist_va": false,
+     "release_date": 1623772800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 7,
+      "last_period": 8
+     },
+     "type": "song",
+     "song_id": "GmvMVSCD7q4F5571pF",
+     "is_auth": true,
+     "song_name": "JANE DOE",
+     "artist_name": "米津玄師, 宇多田ヒカル",
+     "artist_roles": "米津玄師, 宇多田光",
+     "album_name": "JANE DOE",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/285004697,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/285004697,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GmvMVSCD7q4F5571pF",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/DYq1tGL7TDw-Ce4CIf",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gp25pZ3jWop23UkSvj",
+     "is_artist_va": false,
+     "release_date": 1758470400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 8,
+      "last_period": 12
+     },
+     "type": "song",
+     "song_id": "9YkriwQOtUrZ291iUo",
+     "is_auth": true,
+     "song_name": "Sakihokoru Toki o Matsu no wa",
+     "artist_name": "藝聲 (YESUNG)",
+     "artist_roles": "藝聲 (YESUNG)",
+     "album_name": "Sakihokoru Toki o Matsu no wa",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/292418873,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/292418873,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/9YkriwQOtUrZ291iUo",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/HZMUBx0zUOvYT1_vKk",
+     "album_url": "https://www.kkbox.com/tw/tc/album/CowCcc-O1JHryIv9e_",
+     "is_artist_va": false,
+     "release_date": 1776960000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 9,
+      "last_period": 7
+     },
+     "type": "song",
+     "song_id": "-pIN8I1hzoZVrG5NLW",
+     "is_auth": true,
+     "song_name": "KICK BACK",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "KICK BACK",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/196814049,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/196814049,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/-pIN8I1hzoZVrG5NLW",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/_XOIwdBW4bYZvmlmWI",
+     "is_artist_va": false,
+     "release_date": 1665504000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 10,
+      "last_period": 10
+     },
+     "type": "song",
+     "song_id": "8lRB4zjXvIvokos71S",
+     "is_auth": true,
+     "song_name": "さよーならまたいつか！- Sayonara",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "さよーならまたいつか！- Sayonara",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/268057731,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/268057731,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8lRB4zjXvIvokos71S",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/PXtH9yMnQ7mrzoHw6d",
+     "is_artist_va": false,
+     "release_date": 1712505600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 11,
+      "last_period": 9
+     },
+     "type": "song",
+     "song_id": "HamlOuN1E8K3Y617Ab",
+     "is_auth": true,
+     "song_name": "感電",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "STRAY SHEEP",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83019209,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83019209,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/HamlOuN1E8K3Y617Ab",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4kUU08ZXF4KmWQhM86",
+     "is_artist_va": false,
+     "release_date": 1596556800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 12,
+      "last_period": 11
+     },
+     "type": "song",
+     "song_id": "HY2jGtOYzKb7ejEgvK",
+     "is_auth": true,
+     "song_name": "海之幽靈",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "海之幽靈",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/55559220,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/55559220,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/HY2jGtOYzKb7ejEgvK",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/HYPwLlmQU1EtWj_izq",
+     "is_artist_va": false,
+     "release_date": 1559491200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 13,
+      "last_period": 16
+     },
+     "type": "song",
+     "song_id": "Gn6PHInmJNIVIiP4tS",
+     "is_auth": true,
+     "song_name": "そばにいるね",
+     "artist_name": "Aoyama Thelma (青山黛瑪)",
+     "artist_roles": "青山テルマ, SoulJa",
+     "album_name": "そばにいるね",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/3139079,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/3139079,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Gn6PHInmJNIVIiP4tS",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/TZo5yHbKIgUdoehmgk",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OscvAiA4qcVQYJGHfC",
+     "is_artist_va": false,
+     "release_date": 1201017600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 14,
+      "last_period": 15
+     },
+     "type": "song",
+     "song_id": "L_wU4Aup_NyBq3s3_p",
+     "is_auth": true,
+     "song_name": "群青",
+     "artist_name": "YOASOBI",
+     "artist_roles": "YOASOBI",
+     "album_name": "群青",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/85196445,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/85196445,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/L_wU4Aup_NyBq3s3_p",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZShQXVlw4lbgxexbP",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8ssRTZ7DI8uiq86Z4-",
+     "is_artist_va": false,
+     "release_date": 1598889600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 15,
+      "last_period": 14
+     },
+     "type": "song",
+     "song_id": "DXuZQuUCg_DL8VHi9S",
+     "is_auth": true,
+     "song_name": "たぶん",
+     "artist_name": "YOASOBI",
+     "artist_roles": "YOASOBI",
+     "album_name": "たぶん",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/79505131,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/79505131,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/DXuZQuUCg_DL8VHi9S",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZShQXVlw4lbgxexbP",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Kkukf_VQLfA_PyyqgP",
+     "is_artist_va": false,
+     "release_date": 1595174400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 16,
+      "last_period": 13
+     },
+     "type": "song",
+     "song_id": "GrY0SOfik9ZkxqA_Tm",
+     "is_auth": true,
+     "song_name": "ピースサイン - Peace Sign",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "ピースサイン - Peace Sign",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83021595,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83021595,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GrY0SOfik9ZkxqA_Tm",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/P_BIeofeKjgS7NSzzS",
+     "is_artist_va": false,
+     "release_date": 1497974400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 17,
+      "last_period": 18
+     },
+     "type": "song",
+     "song_id": "0ohjb6E3hv4OSNV4sZ",
+     "is_auth": true,
+     "song_name": "夜に駆ける",
+     "artist_name": "YOASOBI",
+     "artist_roles": "YOASOBI",
+     "album_name": "夜に駆ける",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/66951781,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/66951781,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/0ohjb6E3hv4OSNV4sZ",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZShQXVlw4lbgxexbP",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8oAwUjKg3_AF4N-L5J",
+     "is_artist_va": false,
+     "release_date": 1576339200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 18,
+      "last_period": 20
+     },
+     "type": "song",
+     "song_id": "8pP0o_Kr2c2eknMDM0",
+     "is_auth": true,
+     "song_name": "LADY",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "LADY",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/232992990,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/232992990,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8pP0o_Kr2c2eknMDM0",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8s8top5DI8uipc5JKL",
+     "is_artist_va": false,
+     "release_date": 1679328000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 19,
+      "last_period": 19
+     },
+     "type": "song",
+     "song_id": "GlbT8QBpylVNGSuGIU",
+     "is_auth": true,
+     "song_name": "Idol",
+     "artist_name": "YOASOBI",
+     "artist_roles": "YOASOBI",
+     "album_name": "Idol",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/234991839,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/234991839,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GlbT8QBpylVNGSuGIU",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZShQXVlw4lbgxexbP",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gsa5IW4TG1L3HcQdXW",
+     "is_artist_va": false,
+     "release_date": 1681228800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 20,
+      "last_period": 21
+     },
+     "type": "song",
+     "song_id": "GmkWTgeD7q4F4vK3kN",
+     "is_auth": true,
+     "song_name": "灰色と青 ( + 菅田将暉 )",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師, 菅田將暉",
+     "album_name": "BOOTLEG",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83021630,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83021630,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GmkWTgeD7q4F4vK3kN",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OpWEtQNAB1A8_Lp8ak",
+     "is_artist_va": false,
+     "release_date": 1509465600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 21,
+      "last_period": 17
+     },
+     "type": "song",
+     "song_id": "Cs_XOi7d3ZiY3N-8lZ",
+     "is_auth": true,
+     "song_name": "打上花火",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "BOOTLEG",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83021630,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83021630,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Cs_XOi7d3ZiY3N-8lZ",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OpWEtQNAB1A8_Lp8ak",
+     "is_artist_va": false,
+     "release_date": 1509465600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 22,
+      "last_period": 26
+     },
+     "type": "song",
+     "song_id": "8kgMATUYsZ01P5SMpx",
+     "is_auth": true,
+     "song_name": "BOW AND ARROW",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "BOW AND ARROW",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/277993788,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/277993788,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8kgMATUYsZ01P5SMpx",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/LZMkCdku2Z7b1DlVZl",
+     "is_artist_va": false,
+     "release_date": 1737907200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 23,
+      "last_period": 25
+     },
+     "type": "song",
+     "song_id": "GmSfujDj7q4F5_nGws",
+     "is_auth": true,
+     "song_name": "結び",
+     "artist_name": "Ayumu Imazu",
+     "artist_roles": "Ayumu Imazu",
+     "album_name": "結び",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/299207634,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/299207634,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GmSfujDj7q4F5_nGws",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/CkwBTADtLnwAcWN1w-",
+     "album_url": "https://www.kkbox.com/tw/tc/album/KmZl7a96mUrTl9Jlgg",
+     "is_artist_va": false,
+     "release_date": 1790870400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 24,
+      "last_period": 23
+     },
+     "type": "song",
+     "song_id": "Ws2kzZw2ZsiE9bWgm1",
+     "is_auth": true,
+     "song_name": "春雷",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "BOOTLEG",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83021630,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83021630,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Ws2kzZw2ZsiE9bWgm1",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OpWEtQNAB1A8_Lp8ak",
+     "is_artist_va": false,
+     "release_date": 1509465600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 25,
+      "last_period": 39
+     },
+     "type": "song",
+     "song_id": "XY8qApKSJrx2F0JusQ",
+     "is_auth": true,
+     "song_name": "クランベリーとパンケーキ",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "Lemon",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83021616,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83021616,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/XY8qApKSJrx2F0JusQ",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/LXC94I5zKFATuypO7-",
+     "is_artist_va": false,
+     "release_date": 1520956800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 26,
+      "last_period": 24
+     },
+     "type": "song",
+     "song_id": "Wt2UEWIwoKRKWQo8Ur",
+     "is_auth": true,
+     "song_name": "怪物",
+     "artist_name": "YOASOBI",
+     "artist_roles": "YOASOBI",
+     "album_name": "怪物",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/96568260,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/96568260,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Wt2UEWIwoKRKWQo8Ur",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZShQXVlw4lbgxexbP",
+     "album_url": "https://www.kkbox.com/tw/tc/album/CsOwzD3P0h_Rn3si44",
+     "is_artist_va": false,
+     "release_date": 1609862400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 27,
+      "last_period": 30
+     },
+     "type": "song",
+     "song_id": "Wozgik5j7FdqMCbD64",
+     "is_auth": true,
+     "song_name": "烏 - Raven",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "烏 - Raven",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/294198444,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/294198444,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Wozgik5j7FdqMCbD64",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/LXlw1z8jKFATsIVXYl",
+     "is_artist_va": false,
+     "release_date": 1781452800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 28,
+      "last_period": 22
+     },
+     "type": "song",
+     "song_id": "8ng7FFpFMjx8RJy-qf",
+     "is_auth": true,
+     "song_name": "地球儀 - Spinning Globe",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "地球儀 - Spinning Globe",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/255974904,5v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/255974904,5v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8ng7FFpFMjx8RJy-qf",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gk3KPeFux3YZLppO8p",
+     "is_artist_va": false,
+     "release_date": 1689523200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 29,
+      "last_period": 29
+     },
+     "type": "song",
+     "song_id": "1YJ0RV_D0OlxrDP0Fw",
+     "is_auth": true,
+     "song_name": "夜鷹 - Yodaka",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "夜鷹 - Yodaka",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/295286782,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/295286782,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/1YJ0RV_D0OlxrDP0Fw",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/CoB2Xo-O1JHrw9HCW6",
+     "is_artist_va": false,
+     "release_date": 1783872000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 30,
+      "last_period": 27
+     },
+     "type": "song",
+     "song_id": "DammmYN5K9m6HKV-O6",
+     "is_auth": true,
+     "song_name": "1991",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "1991",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/285553424,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/285553424,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/DammmYN5K9m6HKV-O6",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/-s42ALRVs6muvjETSB",
+     "is_artist_va": false,
+     "release_date": 1760284800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 31,
+      "last_period": 32
+     },
+     "type": "song",
+     "song_id": "_X5o5iVu0EWg8WNaJB",
+     "is_auth": true,
+     "song_name": "KISS N TELL",
+     "artist_name": "aespa",
+     "artist_roles": "aespa",
+     "album_name": "KISS N TELL",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/295819544,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/295819544,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/_X5o5iVu0EWg8WNaJB",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/9-icI58ApgvpPEhWSV",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8sNDNr-DI8uipPmgFI",
+     "is_artist_va": false,
+     "release_date": 1784822400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 32,
+      "last_period": 35
+     },
+     "type": "song",
+     "song_id": "Knlnfs8cKmKv4wro8o",
+     "is_auth": true,
+     "song_name": "Flamingo",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "STRAY SHEEP",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83019209,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83019209,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Knlnfs8cKmKv4wro8o",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4kUU08ZXF4KmWQhM86",
+     "is_artist_va": false,
+     "release_date": 1596556800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 33,
+      "last_period": 36
+     },
+     "type": "song",
+     "song_id": "5YMyi5-3hYuu2Mp0Ss",
+     "is_auth": true,
+     "song_name": "ゆめうつつ - Daydream",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "ゆめうつつ - Daydream",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/121693955,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/121693955,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/5YMyi5-3hYuu2Mp0Ss",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/-s8LROU1s6mutQv8yu",
+     "is_artist_va": false,
+     "release_date": 1623772800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 34,
+      "last_period": 34
+     },
+     "type": "song",
+     "song_id": "DawQT9NZK9m6HfV-A1",
+     "is_auth": true,
+     "song_name": "YELLOW GHOST",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "LOST CORNER",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/272795500,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/272795500,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/DawQT9NZK9m6HfV-A1",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/5YmyLBtHsLpPyjG0Cj",
+     "is_artist_va": false,
+     "release_date": 1724169600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 35,
+      "last_period": 28
+     },
+     "type": "song",
+     "song_id": "GtovM6Ke-2a58p_KLO",
+     "is_auth": true,
+     "song_name": "紅蓮華",
+     "artist_name": "LiSA",
+     "artist_roles": "LiSA",
+     "album_name": "紅蓮華",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/57281892,3v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/57281892,3v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/GtovM6Ke-2a58p_KLO",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Ok4Hb-NM0d0goeUbbf",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Gr7562wpSVBLb_P64X",
+     "is_artist_va": false,
+     "release_date": 1562083200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 36,
+      "last_period": 37
+     },
+     "type": "song",
+     "song_id": "-pgO83-hzoZVpvSP5N",
+     "is_auth": true,
+     "song_name": "Let Go",
+     "artist_name": "BTS防彈少年團",
+     "artist_roles": "BTS防彈少年團",
+     "album_name": "FACE YOURSELF",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/33571900,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/33571900,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/-pgO83-hzoZVpvSP5N",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/PaE4NNTCBoelD0bYjc",
+     "album_url": "https://www.kkbox.com/tw/tc/album/OsSVINAYqcVQZVlZKj",
+     "is_artist_va": false,
+     "release_date": 1522771200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 37,
+      "last_period": 33
+     },
+     "type": "song",
+     "song_id": "4o56KQl6tWt5k55ttq",
+     "is_auth": true,
+     "song_name": "NIGHT DANCER",
+     "artist_name": "imase",
+     "artist_roles": "imase",
+     "album_name": "NIGHT DANCER",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/187499743,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/187499743,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4o56KQl6tWt5k55ttq",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LX0sYIxxSEf7TN-fy7",
+     "album_url": "https://www.kkbox.com/tw/tc/album/9ZWJ-RiX_BzuOMjxYs",
+     "is_artist_va": false,
+     "release_date": 1660838400,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 38,
+      "last_period": 40
+     },
+     "type": "song",
+     "song_id": "Oom0xvoa32AqYuN_Vi",
+     "is_auth": true,
+     "song_name": "MATADAYO",
+     "artist_name": "藝聲 (YESUNG)",
+     "artist_roles": "藝聲 (YESUNG)",
+     "album_name": "第二張正規專輯『Where We Are』",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/299485388,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/299485388,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Oom0xvoa32AqYuN_Vi",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/HZMUBx0zUOvYT1_vKk",
+     "album_url": "https://www.kkbox.com/tw/tc/album/5_3Wd5xKO3eqKwmuk9",
+     "is_artist_va": false,
+     "release_date": 1791216000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 39,
+      "last_period": 53
+     },
+     "type": "song",
+     "song_id": "LZzX84AcMFHajr5Ku5",
+     "is_auth": true,
+     "song_name": "Intentions",
+     "artist_name": "宇多田光",
+     "artist_roles": "宇多田光",
+     "album_name": "Intentions",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/300167176,0v3/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/300167176,0v3/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/LZzX84AcMFHajr5Ku5",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/Cno9q5i5Ft4y5vDR3_",
+     "album_url": "https://www.kkbox.com/tw/tc/album/-rBialfJ1XBjK4t1KN",
+     "is_artist_va": false,
+     "release_date": 1795536000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 40,
+      "last_period": 38
+     },
+     "type": "song",
+     "song_id": "TaBM9PqnNCtw9JWaFh",
+     "is_auth": true,
+     "song_name": "打上花火",
+     "artist_name": "DAOKO",
+     "artist_roles": "DAOKO×米津玄師",
+     "album_name": "打上花火",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/21671186,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/21671186,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/TaBM9PqnNCtw9JWaFh",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/KlgIq4Yxd1n-AE6FIO",
+     "album_url": "https://www.kkbox.com/tw/tc/album/9_bGJW1drjpYaK-BZO",
+     "is_artist_va": false,
+     "release_date": 1502812800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 41,
+      "last_period": 94
+     },
+     "type": "song",
+     "song_id": "Sm0eO1N52bwp5IFnmm",
+     "is_auth": true,
+     "song_name": "告白",
+     "artist_name": "Ayumu Imazu",
+     "artist_roles": "Ayumu Imazu",
+     "album_name": "告白",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/302012201,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/302012201,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Sm0eO1N52bwp5IFnmm",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/CkwBTADtLnwAcWN1w-",
+     "album_url": "https://www.kkbox.com/tw/tc/album/1-fYCsf3CvM0eZJ_tr",
+     "is_artist_va": false,
+     "release_date": 1796313600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 42,
+      "last_period": 45
+     },
+     "type": "song",
+     "song_id": "9_vC7DwOL75jJZhmb7",
+     "is_auth": true,
+     "song_name": "革命途中 - On The Way (TV動畫「膽大黨」第二季片頭曲)",
+     "artist_name": "AiNA THE END",
+     "artist_roles": "AiNA THE END",
+     "album_name": "革命途中 - On The Way",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/282004334,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/282004334,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/9_vC7DwOL75jJZhmb7",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/XaQLYxZXejH-nUU4bJ",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4llJA-Vx6leseGbLHO",
+     "is_artist_va": false,
+     "release_date": 1751385600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 43,
+      "last_period": 54
+     },
+     "type": "song",
+     "song_id": "X-m9zrpb-uxSi21Xe_",
+     "is_auth": true,
+     "song_name": "優しい彗星",
+     "artist_name": "YOASOBI",
+     "artist_roles": "YOASOBI",
+     "album_name": "優しい彗星",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/100781873,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/100781873,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/X-m9zrpb-uxSi21Xe_",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZShQXVlw4lbgxexbP",
+     "album_url": "https://www.kkbox.com/tw/tc/album/0oravB1Uu_GpCN0Erf",
+     "is_artist_va": false,
+     "release_date": 1611072000,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 44,
+      "last_period": 58
+     },
+     "type": "song",
+     "song_id": "SmKzebNp2bwp6K_91V",
+     "is_auth": true,
+     "song_name": "Boku no Hoshi",
+     "artist_name": "厲旭 (RYEOWOOK)",
+     "artist_roles": "厲旭 (RYEOWOOK)",
+     "album_name": "Boku no Hoshi",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/296225153,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/296225153,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/SmKzebNp2bwp6K_91V",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/4k0LRsxqN3_1LJVQLW",
+     "album_url": "https://www.kkbox.com/tw/tc/album/Kk0GjqQALfA_PILhew",
+     "is_artist_va": false,
+     "release_date": 1785859200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 45,
+      "last_period": 41
+     },
+     "type": "song",
+     "song_id": "9XBRIdzi3wYrDq5D6G",
+     "is_auth": true,
+     "song_name": "晩餐歌 - Bansanka",
+     "artist_name": "tuki.",
+     "artist_roles": "tuki.",
+     "album_name": "晩餐歌 - Bansanka",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/261385553,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/261385553,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/9XBRIdzi3wYrDq5D6G",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/9XXXnOgJvg3gbktcmj",
+     "album_url": "https://www.kkbox.com/tw/tc/album/DXWFwhPvYpMki3f-Eq",
+     "is_artist_va": false,
+     "release_date": 1695916800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 46,
+      "last_period": 31
+     },
+     "type": "song",
+     "song_id": "8tR4N3XDsnPsHjtkrO",
+     "is_auth": true,
+     "song_name": "馬と鹿",
+     "artist_name": "米津玄師",
+     "artist_roles": "米津玄師",
+     "album_name": "STRAY SHEEP",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/83019209,2v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/83019209,2v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/8tR4N3XDsnPsHjtkrO",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/8oRs6ttmEEYzg2nyTU",
+     "album_url": "https://www.kkbox.com/tw/tc/album/4kUU08ZXF4KmWQhM86",
+     "is_artist_va": false,
+     "release_date": 1596556800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 47,
+      "last_period": 49
+     },
+     "type": "song",
+     "song_id": "4nNfMdzo3TYuq2ZlGF",
+     "is_auth": true,
+     "song_name": "あの夢をなぞって",
+     "artist_name": "YOASOBI",
+     "artist_roles": "YOASOBI",
+     "album_name": "あの夢をなぞって",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/67954836,1v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/67954836,1v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/4nNfMdzo3TYuq2ZlGF",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZShQXVlw4lbgxexbP",
+     "album_url": "https://www.kkbox.com/tw/tc/album/8ptddM5svmYiMzYS-W",
+     "is_artist_va": false,
+     "release_date": 1579276800,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 48,
+      "last_period": 51
+     },
+     "type": "song",
+     "song_id": "1aiV4L2n0t4ryN4iQw",
+     "is_auth": true,
+     "song_name": "Lights",
+     "artist_name": "BTS防彈少年團",
+     "artist_roles": "BTS",
+     "album_name": "Lights/Boy With Luv",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/57361310,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/57361310,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/1aiV4L2n0t4ryN4iQw",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/PaE4NNTCBoelD0bYjc",
+     "album_url": "https://www.kkbox.com/tw/tc/album/KniFe11pbvUVJ4l4HS",
+     "is_artist_va": false,
+     "release_date": 1562083200,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 49,
+      "last_period": null
+     },
+     "type": "song",
+     "song_id": "Olm4RZ3YS497ZJYD6b",
+     "is_auth": true,
+     "song_name": "Afterglow",
+     "artist_name": "Ryosuke Yamada & JEONGHAN",
+     "artist_roles": "Ryosuke Yamada, JEONGHAN (정한)",
+     "album_name": "Afterglow",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/301981302,0v2/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/301981302,0v2/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/Olm4RZ3YS497ZJYD6b",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/-s68U3lXlhBTwYUSAh",
+     "album_url": "https://www.kkbox.com/tw/tc/album/9Z8UVDk3_BzuNKxv3i",
+     "is_artist_va": false,
+     "release_date": 1797177600,
+     "status": 0
+    },
+    {
+     "rankings": {
+      "this_period": 50,
+      "last_period": 44
+     },
+     "type": "song",
+     "song_id": "CrhnaMDxa7_3MkGV4t",
+     "is_auth": true,
+     "song_name": "勇者",
+     "artist_name": "YOASOBI",
+     "artist_roles": "YOASOBI",
+     "album_name": "勇者",
+     "cover_image": {
+      "normal": "https://i.kfs.io/album/global/262096943,0v1/fit/500x500.jpg",
+      "small": "https://i.kfs.io/album/global/262096943,0v1/fit/160x160.jpg"
+     },
+     "song_url": "https://www.kkbox.com/tw/tc/song/CrhnaMDxa7_3MkGV4t",
+     "artist_url": "https://www.kkbox.com/tw/tc/artist/LZShQXVlw4lbgxexbP",
+     "album_url": "https://www.kkbox.com/tw/tc/album/P-xa0hmTmaj9p-vw10",
+     "is_artist_va": false,
+     "release_date": 1695916800,
+     "status": 0
+    }
+   ]
+  },
+  "playlist_id": {
+   "song": "Kl16pFYhW8GE5uWACb"
+  }
+ }
+}

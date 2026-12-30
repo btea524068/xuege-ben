@@ -1,0 +1,79 @@
+{
+ "main_run": [
+  [
+   0.18,
+   true
+  ],
+  [
+   0.11,
+   true
+  ],
+  [
+   0.11,
+   true
+  ]
+ ],
+ "main_run_zhTW": [
+  [
+   103.58,
+   true
+  ],
+  [
+   0.11,
+   true
+  ],
+  [
+   0.11,
+   true
+  ]
+ ],
+ "thread_run": [
+  [
+   26.46,
+   true
+  ],
+  [
+   0.11,
+   true
+  ],
+  [
+   0.12,
+   true
+  ]
+ ],
+ "persistent_loop": [
+  [
+   52.19,
+   true
+  ],
+  [
+   0.09,
+   true
+  ],
+  [
+   0.09,
+   true
+  ]
+ ],
+ "persistent_bytes": [
+  [
+   103.54,
+   true
+  ],
+  [
+   0.1,
+   true
+  ],
+  [
+   0.1,
+   true
+  ]
+ ],
+ "version": "?",
+ "pkg": {
+  "shazamio": "0.9.0",
+  "shazamio-core": "2.0.0",
+  "aiohttp": "3.14.5",
+  "aiohttp-retry": "2.9.1"
+ }
+}

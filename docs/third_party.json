@@ -1,0 +1,20 @@
+[
+ ["Python", "PSF License", "程式語言與執行環境"],
+ ["pywebview", "BSD-3-Clause", "視窗與畫面"],
+ ["Microsoft Edge WebView2", "Microsoft 軟體授權", "畫面顯示（Windows 內建）"],
+ ["PyWinRT（winrt）", "MIT", "讀取 Windows 媒體控制"],
+ ["SoundCard", "BSD-3-Clause", "錄電腦聲音、播放"],
+ ["shazamio", "MIT", "聲紋辨識（呼叫 Shazam 服務）"],
+ ["faster-whisper", "MIT", "歌聲比對"],
+ ["CTranslate2", "MIT", "語音模型執行"],
+ ["Whisper large-v3-turbo 模型", "MIT", "語音模型（第一次使用時下載）"],
+ ["SudachiPy、SudachiDict", "Apache-2.0", "日文讀音"],
+ ["pypinyin", "MIT", "中文拼音"],
+ ["OpenCC（opencc-python-reimplemented）", "Apache-2.0", "簡體轉繁體"],
+ ["RapidFuzz", "MIT", "文字比對"],
+ ["PyAV、FFmpeg", "BSD-3-Clause、LGPL-2.1", "聲音解碼"],
+ ["NumPy", "BSD-3-Clause", "數值運算"],
+ ["Requests", "Apache-2.0", "網路連線"],
+ ["Pillow", "MIT-CMU", "截圖與圖片"],
+ ["PyInstaller", "GPL-2.0（含例外條款，可用於任何授權的軟體）", "打包成 EXE"]
+]
