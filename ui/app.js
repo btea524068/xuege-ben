@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s);
 const api = () => window.pywebview && window.pywebview.api;
 let page = 'now', S = {}, LY = null, lyKey = '', lastSnapAt = 0, cfg = {};
-const NAV = [['now','正在播放','now'],['lib','歌曲庫','lib'],['learn','學歌練習','learn'],['set','設定','set']];
+const NAV = [['now','正在播放','now'],['lib','歌曲庫','lib'],['learn','學歌練習','learn'],['set','設定','set'],['about','關於','note']];
 const LANGS = ['國語','台語','粵語','日文','英文'];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function fmt(t){ if(t==null||t<0) return '--:--'; t=Math.max(0,t); return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'); }
@@ -17,7 +17,7 @@ function side(){
     ${ok&&S.playing?'<div class="eq"><span></span><span></span><span></span><span></span></div>':''}</div>
     ${ok?`來源：${esc(st.app||'偵測中')}<br>不用麥克風，只聽電腦播放的聲音`:esc(st.capture_err)}</div>`;
 }
-function go(p){ page=p; render(); if(p==='lib') loadLib(); if(p==='set') loadSet(); }
+function go(p){ page=p; render(); if(p==='lib') loadLib(); if(p==='set') loadSet(); if(p==='about') loadAbout(); }
 
 // ---------- 正在播放 ----------
 function nowPage(){
@@ -156,10 +156,26 @@ function setPage(){
     <div class="glass sec"><h3>${ic('wave')}辨識</h3>${opt('use_media',true,'媒體資訊＋聲紋都用（建議）','先讀 Windows 媒體控制的歌名，再用聲紋確認')}${opt('use_media',false,'只用聲紋','播放軟體沒有提供歌名時用')}</div></div>`;
 }
 
+// ---------- 關於 ----------
+let AB = null;
+async function loadAbout(){ AB = await api().about(); render(); }
+function mdLite(t){ return esc(t).replace(/^## (.*)$/gm,'<h4>$1</h4>').replace(/^# (.*)$/gm,'').replace(/^- (.*)$/gm,'<li>$1</li>').replace(/\n{2,}/g,'<br>'); }
+function aboutPage(){
+  if(!AB) return '<div class="top"><h1>關於</h1></div>';
+  const b = AB.build||{};
+  return `<div class="top"><h1>關於</h1></div><div class="about">
+    <div class="glass sec ahead"><div class="logo big">${ic('note')}</div><div><h2>${esc(AB.app)}</h2><p class="slogan">聽到就會唱</p>
+      <div class="kv"><span>版本</span><b>v${esc(AB.version)}</b><span>建置日期</span><b>${esc(b.date||'開發版')}</b><span>程式碼版本</span><b>${esc((b.sha||'—').slice(0,7))}</b><span>歌聲比對</span><b>${esc(AB.asr==='cuda'?'顯示卡模式':AB.asr==='cpu'?'處理器模式':AB.asr||'—')}</b><span>資料存放位置</span><b class="path">${esc(AB.data_dir)}</b></div></div></div>
+    <div class="glass sec notice"><h3>${ic('shield')}使用聲明</h3><p class="em">本軟體僅供個人免費使用，不得販售或用於任何營利用途。</p><pre>${esc(AB.terms)}</pre></div>
+    <div class="glass sec"><h3>${ic('list')}版本紀錄</h3><div class="log">${mdLite(AB.changelog)}</div></div>
+    <div class="glass sec"><h3>${ic('chip')}使用的開放原始碼元件</h3><table class="tp"><tr><th>元件</th><th>授權</th><th>用途</th></tr>${(AB.third||[]).map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</table></div>
+  </div>`;
+}
+
 // ---------- 共用 ----------
 function render(){
   $('#side').innerHTML = side();
-  $('#main').innerHTML = ({now:nowPage, lib:libPage, learn:learnPage, src:srcPage, set:setPage}[page]||nowPage)();
+  $('#main').innerHTML = ({now:nowPage, lib:libPage, learn:learnPage, src:srcPage, set:setPage, about:aboutPage}[page]||nowPage)();
   if(page==='now') buildLyrics();
 }
 let lastSig = '';

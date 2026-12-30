@@ -92,6 +92,12 @@ def run(out_path):
         c = Loopback(); c.start(); time.sleep(4); c.stop()
         return {'device': c.device, 'err': c.err, 'chunks': len(c.buf)}
     step('capture', capture_test)
+    def ja_test():
+        from xuegeben import verify
+        r = ''.join(verify.phon('夜に駆ける', 'ja'))
+        assert r.startswith('よるにかけ'), r
+        return r
+    step('ja_reading', ja_test, 60)
     def audio_test():
         import numpy as np
         from xuegeben.capture import Loopback, list_devices, play, RATE

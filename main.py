@@ -118,6 +118,20 @@ class Api:
                                              frameless=True, on_top=True, transparent=True, easy_drag=True)
         return True
     def version(self): return VERSION
+    def about(self):
+        def rd(*parts):
+            for base in (RES, BASE):
+                f = os.path.join(base, *parts)
+                if os.path.exists(f):
+                    return open(f, encoding='utf-8').read()
+            return ''
+        build = {}
+        try: build = json.loads(rd('ui', 'build.json') or '{}')
+        except Exception: pass
+        st = self._eng.status
+        return {'app': APP, 'version': VERSION, 'build': build, 'terms': rd('LICENSE.txt'), 'changelog': rd('版本紀錄.md'),
+                'third': json.loads(rd('docs', 'third_party.json') or '[]'), 'data_dir': DATA,
+                'asr': st.get('asr_device') or st.get('asr_state') or '', 'device': st.get('device', '')}
 
 def gui_selftest(api, out_dir):
     """開視窗、等畫面載入、檢查每一頁都畫得出來，截圖存檔後關掉"""
@@ -167,9 +181,9 @@ def gui_selftest(api, out_dir):
         ch.kill(); api._win.on_top = False
     except Exception as e:
         res['flow'] = 'error: ' + str(e)
-    for p in ('now', 'lib', 'learn', 'set'):
+    for p in ('now', 'lib', 'learn', 'set', 'about'):
         try:
-            api._win.evaluate_js(f"go('{p}')"); time.sleep(1.5)
+            api._win.evaluate_js(f"go('{p}')"); time.sleep(2.5 if p == 'about' else 1.5)
             ok = api._win.evaluate_js("document.querySelector('#main').innerText.length")
             api._win.evaluate_js("document.querySelectorAll('#lyr, .lines').forEach(e => e.style.filter='blur(16px)')"); time.sleep(0.3)
             res[p] = ok

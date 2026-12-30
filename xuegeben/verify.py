@@ -58,18 +58,36 @@ def _hallu(t):
     k = key(t)
     return len(k) >= 6 and len(set(k)) <= 2      # 一直重複同一個字
 
-_kks = None
+JA_MODE = 'sudachi'      # 日文轉讀音的方法：sudachi（Apache-2.0 授權）、chars（直接比字）；kakasi 只在實測比較用（GPL 授權，不放進軟體）
+_ja = {}
+def _hira(s):
+    return ''.join(chr(ord(c) - 0x60) if '\u30a1' <= c <= '\u30f6' else c for c in s)
+def _ja_phon(raw):
+    mode = JA_MODE
+    if mode == 'sudachi':
+        try:
+            if 'tok' not in _ja:
+                from sudachipy import dictionary
+                _ja['tok'] = dictionary.Dictionary(dict='small').create()
+            t = ''.join(m.reading_form() for m in _ja['tok'].tokenize(raw) if m.surface().strip() and m.part_of_speech()[0] != '補助記号')
+            return tuple(c for c in _hira(t) if re.match(r'[\u3040-\u309f\w]', c))
+        except Exception:
+            mode = 'chars'
+    if mode == 'kakasi':
+        if 'kks' not in _ja:
+            import pykakasi; _ja['kks'] = pykakasi.kakasi()
+        t = ''.join(x['hira'] for x in _ja['kks'].convert(raw))
+        return tuple(c for c in t if re.match(r'[\u3040-\u309f\w]', c) and not c.isspace())
+    return tuple(c for c in _hira(raw) if re.match(r'[\u3040-\u309f\u4e00-\u9fff\w]', c))
+
 def phon(text, lang=None):
     """轉成「讀音的音節序列」再比：中文每個字一個拼音、日文每個假名一個、英文每個單字一個。
     用音節比可以避免同音不同字、漢字假名寫法不同，也不會因為字母重複造成「隨便兩句都像」"""
-    global _kks
-    t = to_simp(nfkc(text)).lower()
+    raw = nfkc(text).lower()
+    t = to_simp(raw)
     try:
         if lang == 'ja' or re.search(r'[\u3040-\u30ff]', t):
-            if _kks is None:
-                import pykakasi; _kks = pykakasi.kakasi()
-            t = ''.join(x['hira'] for x in _kks.convert(t))
-            return tuple(c for c in t if re.match(r'[\u3040-\u309f\w]', c) and not c.isspace())
+            return _ja_phon(raw)
         if re.search(r'[\u4e00-\u9fff]', t):
             from pypinyin import lazy_pinyin
             out = []

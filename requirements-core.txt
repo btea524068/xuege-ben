@@ -5,4 +5,5 @@ shazamio
 av
 numpy
 pypinyin
-pykakasi
+sudachipy
+sudachidict_small
