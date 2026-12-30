@@ -1,28 +1,46 @@
-23:27:55 通過 讀得到 Chrome 正在播的影片標題、播放中、秒數會往前走 {"seconds": 3.0, "pos": [124.46864500000001, 127.65166824345397], "media_read_now": [["Chrome", "張遠 - 看著我的眼睛說【動態歌詞Lyrics】", true, 127.7]], "chrome_alive": true, "engine_status": {"level": 0.3146, "device": "測試用：直接讀試聽音檔", "apps": [["Chrome", "Chrome"]], "app": "Chrome"}, "engine_thread": ["MainThread
-23:27:56 通過 第 1 首（國語，標題「張遠 - 看著我的眼睛說【動態歌詞L」）認對歌並找到歌詞 {"seconds": 0.0, "expect": "看著我的眼睛說", "got": "看着我的眼睛说", "conf": 94, "lyric_kind": "line", "ui": "{\"title\":\"看著我的眼睛說\",\"artist\":\"張遠\",\"n\":50}", "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", true, 128.6]}
-23:27:56 通過 第 1 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "看着我的眼睛说", "shown_artist": "张远", "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", true, 128.6]}
-23:27:59 通過 第 2 首（國語，標題「愛情你比我想的閣較偉大 (《當男人戀」）認對歌並找到歌詞 {"seconds": 1.0, "expect": "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲)", "got": "爱情你比我想的阁较伟大", "conf": 98, "lyric_kind": "word", "ui": "{\"title\":\"愛情你比我想的閣較偉大\",\"artist\":\"茄子蛋\",\"n\":49}", "media_seen": ["愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ", true, 48.7]}
-23:27:59 通過 第 2 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "爱情你比我想的阁较伟大", "shown_artist": "茄子蛋", "media_seen": ["愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ", true, 48.7]}
-23:28:12 通過 第 2 首：影片前奏比原曲長 4.0 秒，歌詞時間自動補上 {"vid_off": -4.0, "seconds": 13.0, "media_seen": ["愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ", true, 61.9]}
-23:28:24 通過 第 2 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "爱情你比我想的阁较伟大", "media_seen": ["愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ", true, 73.6]}
-23:28:27 通過 第 3 首（國語，標題「一遍兩遍『真的好想再見你一面』」）認對歌並找到歌詞 {"seconds": 2.0, "expect": "一遍兩遍", "got": "一遍两遍", "conf": 98, "lyric_kind": "line", "ui": "{\"title\":\"一遍兩遍\",\"artist\":\"8lak/INHON\",\"n\":81}", "media_seen": ["一遍兩遍『真的好想再見你一面』", true, 51.0]}
-23:28:27 通過 第 3 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "一遍两遍", "shown_artist": "8lak/INHON", "media_seen": ["一遍兩遍『真的好想再見你一面』", true, 51.0]}
-23:28:47 通過 第 3 首：聲紋說是「How It's Done (Instrumental)」時，不會被換掉 {"title_after_20s": "一遍两遍", "conflict_note": "聲紋聽到「How It's Done (Instrumental)」，但播放程式顯示的是「一遍两遍」，以播放程式為準", "media_seen": ["一遍兩遍『真的好想再見你一面』", true, 70.9]}
-23:28:59 通過 第 3 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "一遍两遍", "media_seen": ["一遍兩遍『真的好想再見你一面』", true, 52.6]}
-23:29:25 通過 不是歌的影片不會被當成歌：支持美國製造反被勒索1萬… {"state": "notfound", "shown_title": "支持美國製造反被勒索1萬3千美金!美國工", "saved_in_library": false, "media_seen": ["支持美國製造反被勒索1萬3千美金!美國工廠大叔徹底迷上中國製", true, 145.9]}
-23:29:28 通過 第 5 首（粵語，標題「鄭秀文「一場自我對話」Officia」）認對歌並找到歌詞 {"seconds": 1.0, "expect": "一場自我對話", "got": "一场自我对话", "conf": 100, "lyric_kind": "word", "ui": "{\"title\":\"一場自我對話\",\"artist\":\"鄭秀文\",\"n\":38}", "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", true, 44.8]}
-23:29:28 通過 第 5 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "一场自我对话", "shown_artist": "郑秀文", "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", true, 44.8]}
-23:29:40 通過 第 5 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "一场自我对话", "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", true, 57.0]}
-23:29:50 通過 第 6 首（日文，標題「春が灯り - When Spring」）認對歌並找到歌詞 {"seconds": 1.5, "expect": "春が灯り - When Spring Glows", "got": "春が灯り - When Spring Glows", "conf": 98, "lyric_kind": "line", "ui": "{\"title\":\"春が灯り - When Spring Glows\",\"artist\":\"米津玄師\",\"n\":28}", "media_seen": ["春が灯り - When Spring Glows (Offi", true, 58.8]}
-23:29:50 通過 第 6 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "春が灯り - When Spring Glows", "shown_artist": "米津玄師", "media_seen": ["春が灯り - When Spring Glows (Offi", true, 58.8]}
-23:30:02 通過 第 6 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "春が灯り - When Spring Glows", "media_seen": ["春が灯り - When Spring Glows (Offi", true, 70.7]}
-23:30:06 通過 第 7 首（英文，標題「【Power Trip】Grand 」）認對歌並找到歌詞 {"seconds": 1.0, "expect": "Power Trip", "got": "Power Trip (from GTAVI: The Album)", "conf": 98, "lyric_kind": "line", "ui": "{\"title\":\"Power Trip (from GTAVI: The Album)\",\"artist\":\"JENNIE、Grand Theft Auto VI\",\"n\":84}", "media_seen": ["【Power Trip】Grand Theft Auto V", true, 31.4]}
-23:30:06 通過 第 7 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "Power Trip (from GTAVI: The Album)", "shown_artist": "JENNIE、Grand Theft Auto VI", "media_seen": ["【Power Trip】Grand Theft Auto V", true, 31.4]}
-23:30:18 通過 第 7 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "Power Trip (from GTAVI: The Album)", "media_seen": ["【Power Trip】Grand Theft Auto V", true, 43.7]}
-23:30:21 通過 第 8 首（台語，標題「許富凱 放風吹 - 台視八點檔《生生」）認對歌並找到歌詞 {"seconds": 2.0, "expect": "放風吹 - 台視八點檔《生生世世》片尾曲", "got": "放风吹", "conf": 79, "lyric_kind": "word", "ui": "{\"title\":\"放風吹\",\"artist\":\"許富凱\",\"n\":0}", "media_seen": ["許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M", true, 47.7]}
-23:30:21 通過 第 8 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "放风吹", "shown_artist": "许富凯", "media_seen": ["許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M", true, 47.7]}
-23:30:33 通過 第 8 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "放风吹", "media_seen": ["許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M", true, 60.0]}
-23:30:47 通過 標題不是歌名、但其實在放歌：聽兩次聲紋後換成那首歌 {"seconds": 12.0, "final": "<xuegeben.engine.Song object at 0x000001C947F58350>", "media_seen": ["週末去海邊騎車拍夕陽 vlog #12", true, 133.1]}
-23:30:59 通過 歌詞一個字一個字填色：只亮唱到的字、換行也不會錯位、其他句不會亮 {"wrapped_somewhere": false, "samples": [{"cur": true, "done": 2, "expected": 2, "mono": true, "rows": 1, "others": 0, "width": 960, "frac": 0.15}, {"cur": true, "done": 7, "expected": 7, "mono": true, "rows": 1, "others": 0, "width": 960, "frac": 0.5}, {"cur": true, "done": 11, "expected": 11, "mon
-23:30:59 通過 間奏檢查：這首歌詞沒有超過 4 秒的空檔（改用下一首） {"note": "skip", "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", false, 121.1]}
-23:30:59 沒過 情境測試途中出錯 {"error": "Traceback (most recent call last):\n  File \"xuegeben\\scenario.py\", line 216, in run\n    api.set('ov_bg', 'none'); api.toggle_overlay(); time.sleep(4)\n    ^^^^^^^\nAttributeError: 'Api' object has no attribute 'set'\n", "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", false, 121.1]}
+23:39:42 通過 讀得到 Chrome 正在播的影片標題、播放中、秒數會往前走 {"seconds": 3.0, "pos": [124.170031, 127.23726753186035], "media_read_now": [["Chrome", "張遠 - 看著我的眼睛說【動態歌詞Lyrics】", true, 127.2]], "chrome_alive": true, "engine_status": {"level": 0.3138, "device": "測試用：直接讀試聽音檔", "apps": [["Chrome", "Chrome"]], "app": "Chrome"}, "engine_thread": ["MainThread", "Thre
+23:39:43 通過 第 1 首（國語，標題「張遠 - 看著我的眼睛說【動態歌詞L」）認對歌並找到歌詞 {"seconds": 0.0, "expect": "看著我的眼睛說", "got": "看着我的眼睛说", "conf": 94, "lyric_kind": "line", "ui": "{\"title\":\"看著我的眼睛說\",\"artist\":\"張遠\",\"n\":50,\"rows\":50}", "ui_wait": 0.1, "lyric_api": "ok", "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", true, 128.3]}
+23:39:43 通過 第 1 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "看着我的眼睛说", "shown_artist": "张远", "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", true, 128.3]}
+23:39:46 通過 第 2 首（國語，標題「愛情你比我想的閣較偉大 (《當男人戀」）認對歌並找到歌詞 {"seconds": 1.5, "expect": "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲)", "got": "爱情你比我想的阁较伟大", "conf": 98, "lyric_kind": "word", "ui": "{\"title\":\"愛情你比我想的閣較偉大\",\"artist\":\"茄子蛋\",\"n\":49,\"rows\":49}", "ui_wait": 0.2, "lyric_api": "ok", "media_seen": ["愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ", true, 49.3]}
+23:39:46 通過 第 2 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "爱情你比我想的阁较伟大", "shown_artist": "茄子蛋", "media_seen": ["愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ", true, 49.3]}
+23:39:59 通過 第 2 首：影片前奏比原曲長 4.0 秒，歌詞時間自動補上 {"vid_off": -4.01, "seconds": 13.0, "media_seen": ["愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ", true, 62.6]}
+23:40:11 通過 第 2 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "爱情你比我想的阁较伟大", "media_seen": ["愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ", true, 74.3]}
+23:40:14 通過 第 3 首（國語，標題「一遍兩遍『真的好想再見你一面』」）認對歌並找到歌詞 {"seconds": 1.0, "expect": "一遍兩遍", "got": "一遍两遍", "conf": 98, "lyric_kind": "line", "ui": "{\"title\":\"一遍兩遍\",\"artist\":\"8lak、INHON\",\"n\":81,\"rows\":81}", "ui_wait": 0.0, "lyric_api": "ok", "media_seen": ["一遍兩遍『真的好想再見你一面』", true, 49.6]}
+23:40:14 通過 第 3 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "一遍两遍", "shown_artist": "8lak、INHON", "media_seen": ["一遍兩遍『真的好想再見你一面』", true, 49.6]}
+23:40:34 通過 第 3 首：聲紋說是「How It's Done (Instrumental)」時，不會被換掉 {"title_after_20s": "一遍两遍", "conflict_note": "聲紋聽到「How It's Done (Instrumental)」，但播放程式顯示的是「一遍两遍」，以播放程式為準", "media_seen": ["一遍兩遍『真的好想再見你一面』", true, 70.0]}
+23:40:46 通過 第 3 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "一遍两遍", "media_seen": ["一遍兩遍『真的好想再見你一面』", true, 51.7]}
+23:41:12 通過 不是歌的影片不會被當成歌：支持美國製造反被勒索1萬… {"state": "notfound", "shown_title": "支持美國製造反被勒索1萬3千美金!美國工", "saved_in_library": false, "media_seen": ["支持美國製造反被勒索1萬3千美金!美國工廠大叔徹底迷上中國製", true, 145.6]}
+23:41:15 通過 第 5 首（粵語，標題「鄭秀文「一場自我對話」Officia」）認對歌並找到歌詞 {"seconds": 2.0, "expect": "一場自我對話", "got": "一场自我对话", "conf": 100, "lyric_kind": "word", "ui": "{\"title\":\"一場自我對話\",\"artist\":\"鄭秀文\",\"n\":38,\"rows\":38}", "ui_wait": 0.0, "lyric_api": "ok", "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", true, 45.6]}
+23:41:15 通過 第 5 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "一场自我对话", "shown_artist": "郑秀文", "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", true, 45.6]}
+23:41:27 通過 第 5 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "一场自我对话", "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", true, 57.8]}
+23:41:30 通過 第 6 首（日文，標題「春が灯り - When Spring」）認對歌並找到歌詞 {"seconds": 1.0, "expect": "春が灯り - When Spring Glows", "got": "春が灯り - When Spring Glows", "conf": 98, "lyric_kind": "line", "ui": "{\"title\":\"春が灯り - When Spring Glows\",\"artist\":\"米津玄師\",\"n\":28,\"rows\":28}", "ui_wait": 0.4, "lyric_api": "ok", "media_seen": ["春が灯り - When Spring Glows (Offi", t
+23:41:30 通過 第 6 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "春が灯り - When Spring Glows", "shown_artist": "米津玄師", "media_seen": ["春が灯り - When Spring Glows (Offi", true, 51.2]}
+23:41:42 通過 第 6 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "春が灯り - When Spring Glows", "media_seen": ["春が灯り - When Spring Glows (Offi", true, 63.0]}
+23:41:46 通過 第 7 首（英文，標題「【Power Trip】Grand 」）認對歌並找到歌詞 {"seconds": 2.5, "expect": "Power Trip", "got": "Power Trip (from GTAVI: The Album)", "conf": 98, "lyric_kind": "line", "ui": "{\"title\":\"Power Trip (from GTAVI: The Album)\",\"artist\":\"JENNIE、Grand Theft Auto VI\",\"n\":84,\"rows\":84}", "ui_wait": 0.0, "lyric_api": "ok", "media_seen": ["【Power
+23:41:46 通過 第 7 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "Power Trip (from GTAVI: The Album)", "shown_artist": "JENNIE、Grand Theft Auto VI", "media_seen": ["【Power Trip】Grand Theft Auto V", true, 31.5]}
+23:41:58 通過 第 7 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "Power Trip (from GTAVI: The Album)", "media_seen": ["【Power Trip】Grand Theft Auto V", true, 43.4]}
+23:42:00 通過 第 8 首（台語，標題「許富凱 放風吹 - 台視八點檔《生生」）認對歌並找到歌詞 {"seconds": 0.5, "expect": "放風吹 - 台視八點檔《生生世世》片尾曲", "got": "放风吹", "conf": 79, "lyric_kind": "word", "ui": "{\"title\":\"放風吹\",\"artist\":\"許富凱\",\"n\":50,\"rows\":50}", "ui_wait": 0.5, "lyric_api": "ok", "media_seen": ["許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M", true, 46.9]}
+23:42:00 通過 第 8 首顯示的歌名是正式歌名，不是影片標題 {"shown_title": "放风吹", "shown_artist": "许富凯", "media_seen": ["許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M", true, 46.9]}
+23:42:12 通過 第 8 首：切過來 12 秒後還是這首（不會被聲紋換回上一首） {"now": "放风吹", "media_seen": ["許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M", true, 58.6]}
+23:42:25 通過 標題不是歌名、但其實在放歌：聽兩次聲紋後換成那首歌 {"seconds": 12.1, "final": "<xuegeben.engine.Song object at 0x000001DF825ECF80>", "media_seen": ["週末去海邊騎車拍夕陽 vlog #12", true, 132.8]}
+23:42:25 填色測試用第 5 首（word）
+23:42:46 通過 歌詞一個字一個字填色：只亮唱到的字、其他句不會亮（第 5 首，最長一句 46 字，4 種寬度 × 3 個時間點） {"line": 36, "samples": [{"cur": true, "done": 1, "expected": 1, "mono": true, "rows": 2, "others": 0, "width": 640, "frac": 0.15}, {"cur": true, "done": 2, "expected": 2, "mono": true, "rows": 2, "others": 0, "width": 640, "frac": 0.5}, {"cur": true, "done": 2, "expected": 2, "mono": true, "rows": 
+23:42:46 通過 窄視窗時最長那句真的換行了，換行後填色仍然對（你回報的「陪你去／皮影」問題） {"wrapped_at": [640, 640, 640, 820, 820, 820, 1280, 1280, 1280, 1700, 1700, 1700], "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", false, 44.1]}
+23:42:48 通過 唱完一句進間奏時，不會還顯示「這句還沒唱完」，會顯示間奏；快到下一句時也不會跳回上一句 {"line": 19, "gap_sec": 26.4, "ui": {"cur": 0, "gap": "block"}, "near_next": {"cur": 0}, "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", false, 44.1]}
+23:42:49 通過 設定頁按鈕真的會存設定（桌面歌詞背景選「透明」） {"ov_bg": "none", "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", false, 44.1]}
+23:42:54 通過 桌面歌詞：最長的一句完整顯示（自動縮小或換行，不會變成「…」） {"ui": {"sw": 645, "cw": 645, "sh": 33, "ch": 33, "wrap": false, "len": 46, "font": "26px", "bh": 139, "wh": 139}, "line_chars": 46, "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", false, 44.1]}
+23:43:05 通過 桌面歌詞「透明」：字以外的地方完全透明（後面紫色視窗看得到） {"corners": [[255, 0, 255], [255, 0, 255], [255, 0, 255], [255, 0, 255]], "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", false, 44.1]}
+23:43:05 通過 桌面歌詞「黑色底、透明度 50%」：底色半透明 {"corners": [[128, 0, 128], [128, 0, 128], [128, 0, 128], [128, 0, 128]], "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", false, 44.1]}
+23:43:05 通過 桌面歌詞「黑色底、透明度 100%」：底色不透明 {"corners": [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]], "media_seen": ["鄭秀文「一場自我對話」Official Music Vide", false, 44.1]}
+23:43:26 通過 A-B 循環：直接選句子設 A、B（不用播到那裡），播到 B 會跳回 A {"a": 127.14, "b": 138.39, "positions": [136.0, 136.3, 136.5, 136.8, 137.0, 137.3, 137.5, 137.8, 138.1, 138.3, 138.6, 126.9], "msg": ["A 點設在第 24 句", "B 點設在第 25 句，A-B 循環開始"], "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", true, 138.6]}
+23:43:32 沒過 重聽這句：會先暫停播放程式（不會兩個聲音疊在一起），之後恢復播放 {"result": {"ok": false, "msg": "播放失敗：找不到音效裝置（0x80070490），請確認喇叭或虛擬音效線有接上並啟用", "paused_player": true}, "playing_before": true, "playing_after": false, "note": "測試機沒有喇叭，聲音本身播不出來，只能檢查暫停與恢復", "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", false, 130.9]}
+23:43:47 沒過 跟著唸：播一句、停、再播一次、換下一句 {"states": [[23, "gap", 1], [23, "gap", 2], [23, "play", 1], [23, "play", 2]], "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", false, 133.6]}
+23:43:47 通過 快速鍵可以改：重唱這句改成 Ctrl+Alt+Shift+Y {"now": {"action": "again", "keys": ["Ctrl", "Alt", "Shift", "Y"], "combo": "CTRL+ALT+SHIFT+Y", "desc": "重唱這句", "ok": true}, "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", false, 133.6]}
+23:43:47 通過 歌曲庫可以刪除一首 {"before": 7, "after": 6, "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", false, 133.6]}
+23:43:50 通過 歌曲庫：每一列都有刪除按鈕、長標題不會撐破表格 {"ui": {"rows": 6, "del": 6, "overflow": false}, "media_seen": ["張遠 - 看著我的眼睛說【動態歌詞Lyrics】", false, 133.6]}
+23:46:36 沒過 每一頁的每個按鈕都按過一次，沒有任何錯誤（設定按鈕沒反應這類問題會在這裡抓到） {"pages": {"now": [66, 58], "lib": [14, 7], "learn": [116, 60], "src": [56, 56], "set": [35, 34], "about": [0, 0]}, "errors": ["error: Uncaught SyntaxError: Failed to execute 'click' on 'HTMLElement': Unexpected end of input", "error: Uncaught SyntaxError: Failed to execute 'click' on 'HTMLElement':
+23:46:39 通過 設定頁「繁體」開關會存起來 {"off": false, "on": true, "media_seen": null}
+23:46:42 通過 「learn」頁畫得出來、沒有超出畫面的元素 {"text_len": 1107, "overflow_elems": "0", "media_seen": null}
+23:46:45 通過 「src」頁畫得出來、沒有超出畫面的元素 {"text_len": 1882, "overflow_elems": "0", "media_seen": null}
+23:46:48 通過 「set」頁畫得出來、沒有超出畫面的元素 {"text_len": 882, "overflow_elems": "0", "media_seen": null}
+23:46:50 通過 「about」頁畫得出來、沒有超出畫面的元素 {"text_len": 3014, "overflow_elems": "0", "media_seen": null}
