@@ -1,23 +1,478 @@
 {
- "started": "2026-12-30 23:21:30",
+ "started": "2026-12-30 23:27:40",
  "checks": [
   {
    "name": "讀得到 Chrome 正在播的影片標題、播放中、秒數會往前走",
-   "ok": false,
-   "seconds": 33.2,
+   "ok": true,
+   "seconds": 3.0,
    "pos": [
-    null,
-    null
+    124.46864500000001,
+    127.65166824345397
    ],
-   "media_seen": null
+   "media_read_now": [
+    [
+     "Chrome",
+     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+     true,
+     127.7
+    ]
+   ],
+   "chrome_alive": true,
+   "engine_status": {
+    "level": 0.3146,
+    "device": "測試用：直接讀試聽音檔",
+    "apps": [
+     [
+      "Chrome",
+      "Chrome"
+     ]
+    ],
+    "app": "Chrome"
+   },
+   "engine_thread": [
+    "MainThread",
+    "Thread-13 (_run)",
+    "Thread-14 (_loop)",
+    "Thread-15 (_ui_loop)",
+    "Thread-16 (_practice_loop)",
+    "Thread-17 (_asr_loop)",
+    "Thread-18 (run)",
+    "Thread-19 (<lambda>)",
+    "Thread-20 (gui_selftest)",
+    "tqdm_monitor",
+    "Dummy-36"
+   ],
+   "scen_files": [
+    "page.html",
+    "t0.npy",
+    "t0.wav",
+    "t1.npy",
+    "t1.wav",
+    "t2.npy",
+    "t2.wav",
+    "t3.npy",
+    "t3.wav",
+    "t4.npy",
+    "t4.wav",
+    "t5.npy"
+   ],
+   "expect": "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    true,
+    127.6
+   ]
+  },
+  {
+   "name": "第 1 首（國語，標題「張遠 - 看著我的眼睛說【動態歌詞L」）認對歌並找到歌詞",
+   "ok": true,
+   "seconds": 0.0,
+   "expect": "看著我的眼睛說",
+   "got": "看着我的眼睛说",
+   "conf": 94,
+   "lyric_kind": "line",
+   "ui": "{\"title\":\"看著我的眼睛說\",\"artist\":\"張遠\",\"n\":50}",
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    true,
+    128.6
+   ]
+  },
+  {
+   "name": "第 1 首顯示的歌名是正式歌名，不是影片標題",
+   "ok": true,
+   "shown_title": "看着我的眼睛说",
+   "shown_artist": "张远",
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    true,
+    128.6
+   ]
+  },
+  {
+   "name": "第 2 首（國語，標題「愛情你比我想的閣較偉大 (《當男人戀」）認對歌並找到歌詞",
+   "ok": true,
+   "seconds": 1.0,
+   "expect": "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲)",
+   "got": "爱情你比我想的阁较伟大",
+   "conf": 98,
+   "lyric_kind": "word",
+   "ui": "{\"title\":\"愛情你比我想的閣較偉大\",\"artist\":\"茄子蛋\",\"n\":49}",
+   "media_seen": [
+    "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
+    true,
+    48.7
+   ]
+  },
+  {
+   "name": "第 2 首顯示的歌名是正式歌名，不是影片標題",
+   "ok": true,
+   "shown_title": "爱情你比我想的阁较伟大",
+   "shown_artist": "茄子蛋",
+   "media_seen": [
+    "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
+    true,
+    48.7
+   ]
+  },
+  {
+   "name": "第 2 首：影片前奏比原曲長 4.0 秒，歌詞時間自動補上",
+   "ok": true,
+   "vid_off": -4.0,
+   "seconds": 13.0,
+   "media_seen": [
+    "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
+    true,
+    61.9
+   ]
+  },
+  {
+   "name": "第 2 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）",
+   "ok": true,
+   "now": "爱情你比我想的阁较伟大",
+   "media_seen": [
+    "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
+    true,
+    73.6
+   ]
+  },
+  {
+   "name": "第 3 首（國語，標題「一遍兩遍『真的好想再見你一面』」）認對歌並找到歌詞",
+   "ok": true,
+   "seconds": 2.0,
+   "expect": "一遍兩遍",
+   "got": "一遍两遍",
+   "conf": 98,
+   "lyric_kind": "line",
+   "ui": "{\"title\":\"一遍兩遍\",\"artist\":\"8lak/INHON\",\"n\":81}",
+   "media_seen": [
+    "一遍兩遍『真的好想再見你一面』",
+    true,
+    51.0
+   ]
+  },
+  {
+   "name": "第 3 首顯示的歌名是正式歌名，不是影片標題",
+   "ok": true,
+   "shown_title": "一遍两遍",
+   "shown_artist": "8lak/INHON",
+   "media_seen": [
+    "一遍兩遍『真的好想再見你一面』",
+    true,
+    51.0
+   ]
+  },
+  {
+   "name": "第 3 首：聲紋說是「How It's Done (Instrumental)」時，不會被換掉",
+   "ok": true,
+   "title_after_20s": "一遍两遍",
+   "conflict_note": "聲紋聽到「How It's Done (Instrumental)」，但播放程式顯示的是「一遍两遍」，以播放程式為準",
+   "media_seen": [
+    "一遍兩遍『真的好想再見你一面』",
+    true,
+    70.9
+   ]
+  },
+  {
+   "name": "第 3 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）",
+   "ok": true,
+   "now": "一遍两遍",
+   "media_seen": [
+    "一遍兩遍『真的好想再見你一面』",
+    true,
+    52.6
+   ]
+  },
+  {
+   "name": "不是歌的影片不會被當成歌：支持美國製造反被勒索1萬…",
+   "ok": true,
+   "state": "notfound",
+   "shown_title": "支持美國製造反被勒索1萬3千美金!美國工",
+   "saved_in_library": false,
+   "media_seen": [
+    "支持美國製造反被勒索1萬3千美金!美國工廠大叔徹底迷上中國製",
+    true,
+    145.9
+   ]
+  },
+  {
+   "name": "第 5 首（粵語，標題「鄭秀文「一場自我對話」Officia」）認對歌並找到歌詞",
+   "ok": true,
+   "seconds": 1.0,
+   "expect": "一場自我對話",
+   "got": "一场自我对话",
+   "conf": 100,
+   "lyric_kind": "word",
+   "ui": "{\"title\":\"一場自我對話\",\"artist\":\"鄭秀文\",\"n\":38}",
+   "media_seen": [
+    "鄭秀文「一場自我對話」Official Music Vide",
+    true,
+    44.8
+   ]
+  },
+  {
+   "name": "第 5 首顯示的歌名是正式歌名，不是影片標題",
+   "ok": true,
+   "shown_title": "一场自我对话",
+   "shown_artist": "郑秀文",
+   "media_seen": [
+    "鄭秀文「一場自我對話」Official Music Vide",
+    true,
+    44.8
+   ]
+  },
+  {
+   "name": "第 5 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）",
+   "ok": true,
+   "now": "一场自我对话",
+   "media_seen": [
+    "鄭秀文「一場自我對話」Official Music Vide",
+    true,
+    57.0
+   ]
+  },
+  {
+   "name": "第 6 首（日文，標題「春が灯り - When Spring」）認對歌並找到歌詞",
+   "ok": true,
+   "seconds": 1.5,
+   "expect": "春が灯り - When Spring Glows",
+   "got": "春が灯り - When Spring Glows",
+   "conf": 98,
+   "lyric_kind": "line",
+   "ui": "{\"title\":\"春が灯り - When Spring Glows\",\"artist\":\"米津玄師\",\"n\":28}",
+   "media_seen": [
+    "春が灯り - When Spring Glows (Offi",
+    true,
+    58.8
+   ]
+  },
+  {
+   "name": "第 6 首顯示的歌名是正式歌名，不是影片標題",
+   "ok": true,
+   "shown_title": "春が灯り - When Spring Glows",
+   "shown_artist": "米津玄師",
+   "media_seen": [
+    "春が灯り - When Spring Glows (Offi",
+    true,
+    58.8
+   ]
+  },
+  {
+   "name": "第 6 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）",
+   "ok": true,
+   "now": "春が灯り - When Spring Glows",
+   "media_seen": [
+    "春が灯り - When Spring Glows (Offi",
+    true,
+    70.7
+   ]
+  },
+  {
+   "name": "第 7 首（英文，標題「【Power Trip】Grand 」）認對歌並找到歌詞",
+   "ok": true,
+   "seconds": 1.0,
+   "expect": "Power Trip",
+   "got": "Power Trip (from GTAVI: The Album)",
+   "conf": 98,
+   "lyric_kind": "line",
+   "ui": "{\"title\":\"Power Trip (from GTAVI: The Album)\",\"artist\":\"JENNIE、Grand Theft Auto VI\",\"n\":84}",
+   "media_seen": [
+    "【Power Trip】Grand Theft Auto V",
+    true,
+    31.4
+   ]
+  },
+  {
+   "name": "第 7 首顯示的歌名是正式歌名，不是影片標題",
+   "ok": true,
+   "shown_title": "Power Trip (from GTAVI: The Album)",
+   "shown_artist": "JENNIE、Grand Theft Auto VI",
+   "media_seen": [
+    "【Power Trip】Grand Theft Auto V",
+    true,
+    31.4
+   ]
+  },
+  {
+   "name": "第 7 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）",
+   "ok": true,
+   "now": "Power Trip (from GTAVI: The Album)",
+   "media_seen": [
+    "【Power Trip】Grand Theft Auto V",
+    true,
+    43.7
+   ]
+  },
+  {
+   "name": "第 8 首（台語，標題「許富凱 放風吹 - 台視八點檔《生生」）認對歌並找到歌詞",
+   "ok": true,
+   "seconds": 2.0,
+   "expect": "放風吹 - 台視八點檔《生生世世》片尾曲",
+   "got": "放风吹",
+   "conf": 79,
+   "lyric_kind": "word",
+   "ui": "{\"title\":\"放風吹\",\"artist\":\"許富凱\",\"n\":0}",
+   "media_seen": [
+    "許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M",
+    true,
+    47.7
+   ]
+  },
+  {
+   "name": "第 8 首顯示的歌名是正式歌名，不是影片標題",
+   "ok": true,
+   "shown_title": "放风吹",
+   "shown_artist": "许富凯",
+   "media_seen": [
+    "許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M",
+    true,
+    47.7
+   ]
+  },
+  {
+   "name": "第 8 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）",
+   "ok": true,
+   "now": "放风吹",
+   "media_seen": [
+    "許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M",
+    true,
+    60.0
+   ]
+  },
+  {
+   "name": "標題不是歌名、但其實在放歌：聽兩次聲紋後換成那首歌",
+   "ok": true,
+   "seconds": 12.0,
+   "final": "<xuegeben.engine.Song object at 0x000001C947F58350>",
+   "media_seen": [
+    "週末去海邊騎車拍夕陽 vlog #12",
+    true,
+    133.1
+   ]
+  },
+  {
+   "name": "歌詞一個字一個字填色：只亮唱到的字、換行也不會錯位、其他句不會亮",
+   "ok": true,
+   "wrapped_somewhere": false,
+   "samples": [
+    {
+     "cur": true,
+     "done": 2,
+     "expected": 2,
+     "mono": true,
+     "rows": 1,
+     "others": 0,
+     "width": 960,
+     "frac": 0.15
+    },
+    {
+     "cur": true,
+     "done": 7,
+     "expected": 7,
+     "mono": true,
+     "rows": 1,
+     "others": 0,
+     "width": 960,
+     "frac": 0.5
+    },
+    {
+     "cur": true,
+     "done": 11,
+     "expected": 11,
+     "mono": true,
+     "rows": 1,
+     "others": 0,
+     "width": 960,
+     "frac": 0.85
+    },
+    {
+     "cur": true,
+     "done": 2,
+     "expected": 2,
+     "mono": true,
+     "rows": 1,
+     "others": 0,
+     "width": 1280,
+     "frac": 0.15
+    },
+    {
+     "cur": true,
+     "done": 7,
+     "expected": 7,
+     "mono": true,
+     "rows": 1,
+     "others": 0,
+     "width": 1280,
+     "frac": 0.5
+    },
+    {
+     "cur": true,
+     "done": 11,
+     "expected": 11,
+     "mono": true,
+     "rows": 1,
+     "others": 0,
+     "width": 1280,
+     "frac": 0.85
+    },
+    {
+     "cur": true,
+     "done": 2,
+     "expected": 2,
+     "mono": true,
+     "rows": 1,
+     "others": 0,
+     "width": 1700,
+     "frac": 0.15
+    },
+    {
+     "cur": true,
+     "done": 7,
+     "expected": 7,
+     "mono": true,
+     "rows": 1,
+     "others": 0,
+     "width": 1700,
+     "frac": 0.5
+    },
+    {
+     "cur": true,
+     "done": 11,
+     "expected": 11,
+     "mono": true,
+     "rows": 1,
+     "others": 0,
+     "width": 1700,
+     "frac": 0.85
+    }
+   ],
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    false,
+    121.1
+   ]
+  },
+  {
+   "name": "間奏檢查：這首歌詞沒有超過 4 秒的空檔（改用下一首）",
+   "ok": true,
+   "note": "skip",
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    false,
+    121.1
+   ]
   },
   {
    "name": "情境測試途中出錯",
    "ok": false,
-   "error": "Traceback (most recent call last):\n  File \"xuegeben\\scenario.py\", line 131, in run\n    raise RuntimeError('讀不到 Chrome 的播放資訊，後面的測試沒有意義')\nRuntimeError: 讀不到 Chrome 的播放資訊，後面的測試沒有意義\n",
-   "media_seen": null
+   "error": "Traceback (most recent call last):\n  File \"xuegeben\\scenario.py\", line 216, in run\n    api.set('ov_bg', 'none'); api.toggle_overlay(); time.sleep(4)\n    ^^^^^^^\nAttributeError: 'Api' object has no attribute 'set'\n",
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    false,
+    121.1
+   ]
   }
  ],
- "passed": 0,
- "total": 2
+ "passed": 27,
+ "total": 28
 }
