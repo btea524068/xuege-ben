@@ -12,12 +12,23 @@ SHAZAM_EVERY = 20        # 秒：沒換歌時多久用聲紋再對一次時間
 SHAZAM_BACKOFF = 45      # 秒：聲紋服務沒回應時先等多久再試（實測短時間連續查會被限速約 1 分鐘）
 SILENCE = 0.004          # 小於這個音量當成沒聲音
 
-def detect_lang(text):
+# 粵語、台語的口語用字（繁簡都列）。粵語歌很多用書面語寫，這時要靠歌手或聲音，不能只看字
+YUE_MARK = ['嘅', '咗', '唔', '冇', '喺', '啲', '嚟', '佢', '哋', '嗰', '乜嘢', '嘢', '噉', '睇', '搵', '揾', '諗', '谂', '畀', '咪', '囉', '啰', '㗎', '嘞', '喎', '冚', '攰', '嬲', '瞓', '攞']
+NAN_MARK = ['毋', '袂', '佇', '恁', '阮', '啥物', '按怎', '遮爾', '足濟', '攏', '拢', '閣', '阁', '囝', '欲', '嘛是', '抑是', '共款', '心肝', '堅心', '无', '甲伊', '予', '乎你', '惦惦', '歹勢', '的確', '遐', '遮', '呣', '嘸', '袜', '伊']
+
+def _count(text, marks):
+    return sum(text.count(m) for m in marks)
+
+def detect_lang(text, artist=''):
     if re.search(r'[\u3040-\u30ff]', text): return '日文'
     han = len(re.findall(r'[\u4e00-\u9fff]', text)); lat = len(re.findall(r'[A-Za-z]', text))
     if lat > han * 2: return '英文'
-    if re.search(r'[嘅咗唔冇喺啲嚟佢哋嗰乜嘢咁]', text): return '粵語'
-    if re.search(r'毋|袂|佇|恁|阮|咧|啥物|按怎|遮爾|足濟|予|轉來|攏|閣|囝|伊講|甲你|欲去', text): return '台語'
+    if han == 0: return '國語'
+    y, n = _count(text, YUE_MARK), _count(text, NAN_MARK)
+    # 依每百字的出現次數判斷，避免一個字就誤判（台語歌也會出現「咁」「唔」這種字）
+    yr, nr = y * 100 / han, n * 100 / han
+    if yr >= 1.0 and yr > nr * 1.5: return '粵語'
+    if nr >= 1.5 and nr > yr * 1.5: return '台語'
     return '國語'
 
 class Song:

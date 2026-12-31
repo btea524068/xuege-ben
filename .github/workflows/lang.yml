@@ -1,0 +1,22 @@
+name: lang
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  lang:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q -r requirements-core.txt
+      - run: python tools/bench_lang.py
+        env: { PYTHONIOENCODING: utf-8 }
+      - name: 存回專案
+        if: always()
+        shell: bash
+        run: |
+          git config user.name "bench-bot"; git config user.email "bench-bot@users.noreply.github.com"
+          git add bench_out/lang.json; git commit -m "語言判斷實測 [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
