@@ -216,7 +216,7 @@ function learnPage(){
       <div class="tg">顯示翻譯<div class="switch ${SHOW_TR?'on':''}" onclick="SHOW_TR=!SHOW_TR;render()"></div></div>
       <div style="display:flex;gap:10px;margin-top:4px"><button class="btn" style="flex:1" onclick="setMark(${sel},'ok')">${ic('check')}這句我會了</button><button class="btn" style="flex:1" onclick="setMark(${sel},'hard')">${ic('flag')}標成難句</button></div>
       <div style="display:flex;gap:10px"><button class="btn" style="flex:1" ${caps.seek?'':'disabled'} onclick="api().seek_line(${sel})">${ic('redo')}從這句開始播</button></div>
-      <div style="display:flex;gap:10px"><button class="btn" style="flex:1" onclick="abSet(${sel},'a')">${ic('ab')}這句設為 A 點</button><button class="btn" style="flex:1" onclick="abSet(${sel},'b')">${ic('ab')}這句設為 B 點</button>${S.ab?`<button class="btn" onclick="abClear()">取消循環</button>`:''}</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="btn" style="min-width:0" title="這句設為 A 點" onclick="abSet(${sel},'a')">${ic('ab')}設為 A 點</button><button class="btn" style="min-width:0" title="這句設為 B 點" onclick="abSet(${sel},'b')">${ic('ab')}設為 B 點</button>${S.ab?`<button class="btn" style="grid-column:1/3" onclick="abClear()">取消 A-B 循環</button>`:''}</div>
       <div style="margin-top:6px"><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--ink2);margin-bottom:8px"><span>整首進度</span><span>已會 ${okN} 句．共 ${n} 句</span></div>
         <div class="meter"><i style="height:8px;width:100%"><b style="width:${n?okN/n*100:0}%"></b></i></div></div>
       <div style="font-size:12px;color:var(--ink3);line-height:1.6;margin-top:4px">${romanNote}${romanNote?'<br>':''}點句子選取、點兩下從那句開始播；點右邊標籤切換練習狀態</div>

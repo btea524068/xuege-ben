@@ -345,6 +345,7 @@ def run(api, out_dir, scen_dir):
         r = ui("JSON.stringify({rows:document.querySelectorAll('.trow').length, del:document.querySelectorAll('.trow .del').length, overflow:[...document.querySelectorAll('.trow')].some(r=>r.scrollWidth>r.clientWidth+2)})")
         d = json.loads(r); check('歌曲庫：每一列都有刪除按鈕、長標題不會撐破表格', d['rows'] == d['del'] and not d['overflow'], ui=d)
         # ---------- 5. 每一頁的每個按鈕都按一次，畫面不能出現任何錯誤 ----------
+        cfg_keep = json.loads(json.dumps(api.settings()))
         ui("window.__errs=[]; window.addEventListener('error',e=>__errs.push('error: '+e.message)); window.addEventListener('unhandledrejection',e=>__errs.push('reject: '+(e.reason&&e.reason.message||e.reason)))")
         clicked = {}
         for pg in ('now', 'lib', 'learn', 'src', 'set', 'about'):
@@ -363,6 +364,9 @@ def run(api, out_dir, scen_dir):
         try: errs = json.loads(errs)
         except Exception: errs = [errs]
         api.drill_stop(); eng.ab = None
+        for kk in ('use_media', 'asr', 'trad', 'autosave', 'media_app', 'ov_bg', 'ov_bg_color', 'ov_opacity', 'ov_color', 'ov_outline'):   # 按鈕全按會改到設定，改回原本的
+            if kk in cfg_keep: api.set(kk, cfg_keep[kk])
+        api._win.evaluate_js("go('set')"); time.sleep(1.5)
         check('每一頁的每個按鈕都按過一次，沒有任何錯誤（設定按鈕沒反應這類問題會在這裡抓到）', clicked and not errs, pages=clicked, errors=errs[:10])
         # 繁體／簡體切換要真的改變歌詞
         api._win.evaluate_js("go('set')"); time.sleep(1.5)
@@ -373,11 +377,13 @@ def run(api, out_dir, scen_dir):
         ui("[...document.querySelectorAll('.opt')].find(e=>e.textContent.includes('只用處理器')).click()"); time.sleep(1); m1 = api.settings().get('asr')
         ui("[...document.querySelectorAll('.opt')].find(e=>e.textContent.includes('自動（建議）')).click()"); time.sleep(1); m2 = api.settings().get('asr')
         check('設定頁「歌聲比對」選項按了會存起來（只用處理器 → 自動）', m1 == 'cpu' and m2 == 'auto', first=m1, then=m2)
-        for pg in ('learn', 'src', 'set', 'about'):
+        for pg in ('now', 'lib', 'learn', 'src', 'set', 'about'):
             api._win.evaluate_js(f"go('{pg}')"); time.sleep(2.5)
             n = ui("document.querySelector('#main').innerText.length")
             err = ui("JSON.stringify([...document.querySelectorAll('#main *')].filter(e=>e.clientWidth>0 && e.scrollWidth>e.clientWidth+40 && getComputedStyle(e).overflowX==='visible' && e.children.length===0 && getComputedStyle(e).display!=='inline').length)")
-            check(f'「{pg}」頁畫得出來、沒有超出畫面的元素', isinstance(n, int) and n > 100 and err == '0', text_len=n, overflow_elems=err)
+            # 按鈕、輸入框不能超出它所在的卡片
+            spill = ui("JSON.stringify([...document.querySelectorAll('#main .glass')].flatMap(g=>{const R=g.getBoundingClientRect(); return [...g.querySelectorAll('button,input,select,.tag,.pill')].filter(b=>{const r=b.getBoundingClientRect(); return r.width>0 && (r.right>R.right+1 || r.left<R.left-1)}).map(b=>(b.textContent||b.className).trim().slice(0,14));}))")
+            check(f'「{pg}」頁畫得出來、沒有超出畫面或超出卡片的元素', isinstance(n, int) and n > 100 and err == '0' and spill == '[]', text_len=n, overflow_elems=err, out_of_card=spill)
             shot(f'page_{pg}')
         api._win.evaluate_js("go('now')")
     except Exception:
