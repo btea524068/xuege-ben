@@ -5,19 +5,29 @@
 所以：日文、英文看字；粵語看香港商店的曲風或粵語口語字；台語看口語用字或台灣商店的曲風。"""
 import re
 from .providers.base import http
-from .textnorm import key, to_simp
+from .textnorm import key, to_simp, to_trad, split_suffix
+import time
 from rapidfuzz import fuzz
 
 def store_genre(title, artist, country):
     """在 Apple Music（iTunes 搜尋）找這首歌，回傳曲風；找不到回傳空字串"""
-    try:
-        res = http('GET', 'https://itunes.apple.com/search', params={'term': f'{title} {artist}', 'country': country, 'entity': 'song', 'limit': 8}).json().get('results') or []
-    except Exception:
-        return ''
+    t0 = split_suffix(title)[0] or title
+    a0 = re.split(r'[、,&/]| feat\.? | ft\. |\(', artist or '')[0].strip()
+    res = []
+    for term in (f'{to_trad(t0)} {to_trad(a0)}', f'{t0} {a0}'):      # 香港、台灣商店用繁體搜比較找得到
+        for i in range(3):
+            try:
+                r = http('GET', 'https://itunes.apple.com/search', params={'term': term, 'country': country, 'entity': 'song', 'limit': 8})
+                if r.status_code in (403, 429): time.sleep(2 + i * 3); continue
+                res = r.json().get('results') or []
+            except Exception:
+                res = []
+            break
+        if res: break
     best, bs = None, 0
     for r in res:
-        s = fuzz.ratio(key(to_simp(title)), key(to_simp(r.get('trackName', '')))) / 100 * 0.6 + \
-            fuzz.partial_ratio(key(to_simp(artist)), key(to_simp(r.get('artistName', '')))) / 100 * 0.4
+        s = fuzz.ratio(key(to_simp(t0)), key(to_simp(split_suffix(r.get('trackName', ''))[0]))) / 100 * 0.6 + \
+            fuzz.partial_ratio(key(to_simp(a0)), key(to_simp(r.get('artistName', '')))) / 100 * 0.4
         if s > bs: best, bs = r, s
     return (best or {}).get('primaryGenreName', '') if bs >= 0.6 else ''
 
