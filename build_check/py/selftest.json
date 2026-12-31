@@ -7,17 +7,17 @@
  "import_asr": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.5
+  "sec": 0.12
  },
  "import_shazam": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.96
+  "sec": 0.38
  },
  "import_audio": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.07
+  "sec": 0.06
  },
  "lyrics": {
   "ok": true,
@@ -28,7 +28,7 @@
     100,
     "酷狗",
     "word",
-    3.1
+    3.35
    ],
    [
     "海闊天空",
@@ -44,15 +44,15 @@
     100,
     "酷狗",
     "word",
-    1.88
+    1.85
    ]
   ],
-  "sec": 6.78
+  "sec": 7.0
  },
  "library": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.21
+  "sec": 0.55
  },
  "media_read": {
   "ok": true,
@@ -72,11 +72,15 @@
    "chrome_3s_later": [
     [
      "晴天",
+     1.4
+    ],
+    [
+     "晴天",
      0.0
     ]
    ]
   },
-  "sec": 15.09
+  "sec": 15.28
  },
  "capture": {
   "ok": true,
@@ -90,7 +94,7 @@
  "ja_reading": {
   "ok": true,
   "detail": "よるにかける",
-  "sec": 0.04
+  "sec": 0.03
  },
  "audio_path": {
   "ok": true,
@@ -100,7 +104,7 @@
    "err": "",
    "note": "這台機器沒有音效裝置"
   },
-  "sec": 0.01
+  "sec": 0.0
  },
  "song_loopback": {
   "ok": true,
