@@ -620,6 +620,9 @@ def main():
         os.makedirs(out_dir, exist_ok=True)
         from xuegeben import selftest
         selftest.run(os.path.join(out_dir, 'selftest.json'))
+        # 自我檢查前段每分鐘記錄一次所有執行緒的狀態（找卡住用）；這個記錄工具在程式忙的時候去讀別的執行緒，
+        # 實測會讓程式整個關掉（第 12 輪），所以畫面測試前關掉，只保留「真的當掉才記錄」
+        import faulthandler; faulthandler.cancel_dump_traceback_later()
         if '--noselftest-gui' in sys.argv: return
         api = Api()
         api._win = webview.create_window(APP, os.path.join(RES, 'ui', 'app.html'), js_api=api, width=window_size()[0], height=window_size()[1])
