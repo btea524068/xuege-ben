@@ -7,17 +7,17 @@
  "import_asr": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.06
+  "sec": 0.09
  },
  "import_shazam": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.22
+  "sec": 0.35
  },
  "import_audio": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.04
+  "sec": 0.06
  },
  "lyrics": {
   "ok": true,
@@ -28,7 +28,7 @@
     100,
     "酷狗",
     "word",
-    2.07
+    2.39
    ],
    [
     "海闊天空",
@@ -36,7 +36,7 @@
     100,
     "網易雲",
     "word",
-    1.47
+    1.55
    ],
    [
     "Shape of You",
@@ -44,15 +44,15 @@
     100,
     "網易雲",
     "word",
-    0.95
+    1.01
    ]
   ],
-  "sec": 4.5
+  "sec": 4.96
  },
  "library": {
   "ok": true,
   "detail": "ok",
-  "sec": 0.11
+  "sec": 0.13
  },
  "media_read": {
   "ok": true,
@@ -89,7 +89,7 @@
     ]
    ]
   },
-  "sec": 14.37
+  "sec": 14.66
  },
  "capture": {
   "ok": true,
@@ -113,7 +113,7 @@
    "err": "",
    "note": "這台機器沒有音效裝置"
   },
-  "sec": 0.0
+  "sec": 0.01
  },
  "song_loopback": {
   "ok": true,

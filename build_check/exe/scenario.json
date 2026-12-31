@@ -1,25 +1,25 @@
 {
- "started": "2026-12-31 00:58:59",
+ "started": "2026-12-31 01:38:40",
  "checks": [
   {
    "name": "讀得到 Chrome 正在播的影片標題、播放中、秒數會往前走",
    "ok": true,
-   "seconds": 5.0,
+   "seconds": 5.5,
    "pos": [
-    120.301935,
-    123.5392071485138
+    120.31479,
+    123.35684625715636
    ],
    "media_read_now": [
     [
      "Chrome",
      "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
      true,
-     123.5
+     123.4
     ]
    ],
    "chrome_alive": true,
    "engine_status": {
-    "level": 0.302,
+    "level": 0.3035,
     "device": "測試用：直接讀試聽音檔",
     "apps": [
      [
@@ -40,7 +40,12 @@
     "Thread-19 (<lambda>)",
     "Thread-20 (gui_selftest)",
     "tqdm_monitor",
-    "Dummy-28"
+    "ThreadPoolExecutor-6_0",
+    "ThreadPoolExecutor-6_1",
+    "ThreadPoolExecutor-6_2",
+    "ThreadPoolExecutor-6_3",
+    "ThreadPoolExecutor-6_4",
+    "Dummy-27"
    ],
    "scen_files": [
     "page.html",
@@ -60,7 +65,7 @@
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    123.4
+    123.0
    ]
   },
   {
@@ -69,15 +74,15 @@
    "seconds": 0.0,
    "expect": "看著我的眼睛說",
    "got": "看着我的眼睛说",
-   "conf": 95,
-   "lyric_kind": "word",
+   "conf": 94,
+   "lyric_kind": "line",
    "ui": "{\"title\":\"看著我的眼睛說\",\"artist\":\"張遠\",\"n\":50,\"rows\":50}",
    "ui_wait": 0.0,
    "lyric_api": "ok",
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    124.4
+    124.6
    ]
   },
   {
@@ -88,7 +93,7 @@
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    124.4
+    124.6
    ]
   },
   {
@@ -96,20 +101,12 @@
    "ok": true,
    "samples": 20,
    "bad": [],
-   "lagged_at_switch": [
-    {
-     "ci": 23,
-     "exp": 24,
-     "other": 0,
-     "t": 130.29,
-     "since": 0.02
-    }
-   ],
+   "lagged_at_switch": [],
    "fps": {},
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    134.6
+    134.9
    ]
   },
   {
@@ -118,7 +115,7 @@
    "seconds": 1.0,
    "expect": "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲)",
    "got": "爱情你比我想的阁较伟大",
-   "conf": 98,
+   "conf": 84,
    "lyric_kind": "word",
    "ui": "{\"title\":\"愛情你比我想的閣較偉大\",\"artist\":\"茄子蛋\",\"n\":49,\"rows\":49}",
    "ui_wait": 0.0,
@@ -148,7 +145,7 @@
    "media_seen": [
     "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
     true,
-    61.8
+    61.9
    ]
   },
   {
@@ -158,13 +155,13 @@
    "media_seen": [
     "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
     true,
-    74.1
+    73.6
    ]
   },
   {
    "name": "第 3 首（國語，標題「一遍兩遍『真的好想再見你一面』」）認對歌並找到歌詞",
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 1.5,
    "expect": "一遍兩遍",
    "got": "一遍两遍",
    "conf": 98,
@@ -175,7 +172,7 @@
    "media_seen": [
     "一遍兩遍『真的好想再見你一面』",
     true,
-    49.9
+    50.5
    ]
   },
   {
@@ -186,7 +183,7 @@
    "media_seen": [
     "一遍兩遍『真的好想再見你一面』",
     true,
-    49.9
+    50.5
    ]
   },
   {
@@ -197,7 +194,7 @@
    "media_seen": [
     "一遍兩遍『真的好想再見你一面』",
     true,
-    69.7
+    70.4
    ]
   },
   {
@@ -207,7 +204,7 @@
    "media_seen": [
     "一遍兩遍『真的好想再見你一面』",
     true,
-    51.9
+    52.2
    ]
   },
   {
@@ -219,24 +216,24 @@
    "media_seen": [
     "支持美國製造反被勒索1萬3千美金!美國工廠大叔徹底迷上中國製",
     true,
-    146.0
+    145.6
    ]
   },
   {
    "name": "第 5 首（粵語，標題「鄭秀文「一場自我對話」Officia」）認對歌並找到歌詞",
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 2.0,
    "expect": "一場自我對話",
    "got": "一场自我对话",
    "conf": 100,
    "lyric_kind": "word",
    "ui": "{\"title\":\"一場自我對話\",\"artist\":\"鄭秀文\",\"n\":38,\"rows\":38}",
-   "ui_wait": 0.1,
+   "ui_wait": 0.0,
    "lyric_api": "ok",
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     true,
-    44.9
+    45.6
    ]
   },
   {
@@ -247,7 +244,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     true,
-    44.9
+    45.6
    ]
   },
   {
@@ -257,7 +254,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     true,
-    57.1
+    57.8
    ]
   },
   {
@@ -295,7 +292,7 @@
    "media_seen": [
     "春が灯り - When Spring Glows (Offi",
     true,
-    63.6
+    63.3
    ]
   },
   {
@@ -304,7 +301,7 @@
    "seconds": 1.5,
    "expect": "Power Trip",
    "got": "Power Trip (from GTAVI: The Album)",
-   "conf": 98,
+   "conf": 92,
    "lyric_kind": "line",
    "ui": "{\"title\":\"Power Trip (from GTAVI: The Album)\",\"artist\":\"JENNIE、Grand Theft Auto VI\",\"n\":84,\"rows\":84}",
    "ui_wait": 0.0,
@@ -312,7 +309,7 @@
    "media_seen": [
     "【Power Trip】Grand Theft Auto V",
     true,
-    30.4
+    30.3
    ]
   },
   {
@@ -323,7 +320,7 @@
    "media_seen": [
     "【Power Trip】Grand Theft Auto V",
     true,
-    30.4
+    30.3
    ]
   },
   {
@@ -333,24 +330,24 @@
    "media_seen": [
     "【Power Trip】Grand Theft Auto V",
     true,
-    42.6
+    42.5
    ]
   },
   {
    "name": "第 8 首（台語，標題「許富凱 放風吹 - 台視八點檔《生生」）認對歌並找到歌詞",
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 1.1,
    "expect": "放風吹 - 台視八點檔《生生世世》片尾曲",
    "got": "放风吹",
    "conf": 79,
    "lyric_kind": "word",
    "ui": "{\"title\":\"放風吹\",\"artist\":\"許富凱\",\"n\":50,\"rows\":50}",
-   "ui_wait": 1.1,
+   "ui_wait": 0.0,
    "lyric_api": "ok",
    "media_seen": [
     "許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M",
     true,
-    47.3
+    47.1
    ]
   },
   {
@@ -361,7 +358,7 @@
    "media_seen": [
     "許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M",
     true,
-    47.3
+    47.1
    ]
   },
   {
@@ -371,18 +368,18 @@
    "media_seen": [
     "許富凱 放風吹 - 台視八點檔《生生世世》片尾曲 完整版 M",
     true,
-    59.6
+    59.1
    ]
   },
   {
    "name": "標題不是歌名、但其實在放歌：聽兩次聲紋後換成那首歌",
    "ok": true,
-   "seconds": 11.5,
-   "final": "<xuegeben.engine.Song object at 0x0000023630875460>",
+   "seconds": 12.5,
+   "final": "<xuegeben.engine.Song object at 0x000001D87C414C80>",
    "media_seen": [
     "週末去海邊騎車拍夕陽 vlog #12",
     true,
-    132.4
+    133.5
    ]
   },
   {
@@ -514,7 +511,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.3
    ]
   },
   {
@@ -561,7 +558,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.3
    ]
   },
   {
@@ -608,7 +605,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.3
    ]
   },
   {
@@ -631,7 +628,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.3
    ]
   },
   {
@@ -649,7 +646,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.3
    ]
   },
   {
@@ -659,7 +656,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.4
    ]
   },
   {
@@ -680,7 +677,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.3
    ]
   },
   {
@@ -711,7 +708,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.3
    ]
   },
   {
@@ -742,7 +739,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.3
    ]
   },
   {
@@ -773,7 +770,7 @@
    "media_seen": [
     "鄭秀文「一場自我對話」Official Music Vide",
     false,
-    44.1
+    44.3
    ]
   },
   {
@@ -782,18 +779,18 @@
    "a": 127.14,
    "b": 138.39,
    "positions": [
-    135.9,
     136.1,
     136.4,
     136.6,
     136.9,
     137.1,
     137.4,
-    137.7,
+    137.6,
     137.9,
-    138.2,
+    138.1,
     138.4,
-    126.8
+    138.6,
+    127.0
    ],
    "msg": [
     "A 點設在第 24 句",
@@ -802,7 +799,7 @@
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    138.4
+    138.5
    ]
   },
   {
@@ -858,7 +855,7 @@
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    138.8
+    138.7
    ]
   },
   {
@@ -879,7 +876,7 @@
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    138.8
+    138.7
    ]
   },
   {
@@ -890,7 +887,7 @@
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    138.8
+    138.7
    ]
   },
   {
@@ -920,8 +917,8 @@
      7
     ],
     "learn": [
-     116,
-     116
+     115,
+     115
     ],
     "src": [
      56,
@@ -968,7 +965,7 @@
   {
    "name": "「now」頁畫得出來、沒有超出畫面或超出卡片的元素",
    "ok": true,
-   "text_len": 622,
+   "text_len": 621,
    "overflow_elems": "0",
    "out_of_card": "[]",
    "media_seen": [
@@ -998,19 +995,19 @@
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    146.0
+    146.1
    ]
   },
   {
    "name": "「src」頁畫得出來、沒有超出畫面或超出卡片的元素",
    "ok": true,
-   "text_len": 1806,
+   "text_len": 1892,
    "overflow_elems": "0",
    "out_of_card": "[]",
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    149.1
+    149.2
    ]
   },
   {
@@ -1022,7 +1019,7 @@
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    122.1
+    122.2
    ]
   },
   {
@@ -1034,7 +1031,7 @@
    "media_seen": [
     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
     true,
-    124.6
+    125.3
    ]
   }
  ],

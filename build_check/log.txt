@@ -1,41 +1,43 @@
-2026-12-31 00:58:08,659 shazamio_core Initializing shazamio_core module
-2026-12-31 00:58:08,659 shazamio_core shazamio_core module initialized successfully
-2026-12-31 00:58:33,099 httpx2 HTTP Request: GET https://huggingface.co/api/models/mobiuslabsgmbh/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,143 httpx2 HTTP Request: GET https://huggingface.co/api/models/dropbox-dash/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 200 OK"
-2026-12-31 00:58:33,188 httpx2 HTTP Request: GET https://huggingface.co/api/models/mobiuslabsgmbh/faster-whisper-large-v3-turbo/tree/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,232 httpx2 HTTP Request: GET https://huggingface.co/api/models/dropbox-dash/faster-whisper-large-v3-turbo/tree/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf?recursive=true&expand=false "HTTP/1.1 200 OK"
-2026-12-31 00:58:33,284 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,309 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,325 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,325 huggingface_hub.utils._http Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-2026-12-31 00:58:33,331 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,351 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,352 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 200 OK"
-2026-12-31 00:58:33,352 httpx2 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json?%2Fdropbox-dash%2Ffaster-whisper-large-v3-turbo%2Fresolve%2F0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf%2Fconfig.json=&etag=%220351d1d6870005e865747b781b5d7c23ea0459cd%22 "HTTP/1.1 200 OK"
-2026-12-31 00:58:33,370 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,372 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,392 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,414 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,451 huggingface_hub.file_download Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
-2026-12-31 00:58:33,464 httpx2 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json?%2Fdropbox-dash%2Ffaster-whisper-large-v3-turbo%2Fresolve%2F0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf%2Ftokenizer.json=&etag=%2217456db595adc78a973f97d69d8cb50bc87c0b1c%22 "HTTP/1.1 200 OK"
-2026-12-31 00:58:33,469 httpx2 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json?%2Fdropbox-dash%2Ffaster-whisper-large-v3-turbo%2Fresolve%2F0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf%2Fvocabulary.json=&etag=%220adcd01e7c237205d593b707e66dd5d7bc785d2d%22 "HTTP/1.1 200 OK"
-2026-12-31 00:58:33,470 httpx2 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json?%2Fdropbox-dash%2Ffaster-whisper-large-v3-turbo%2Fresolve%2F0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf%2Fpreprocessor_config.json=&etag=%22931c77a740890c46365c7ae0c9d350ba3cca908f%22 "HTTP/1.1 200 OK"
-2026-12-31 00:58:33,497 httpx2 HTTP Request: GET https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 307 Temporary Redirect"
-2026-12-31 00:58:33,542 httpx2 HTTP Request: GET https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 302 Found"
-2026-12-31 00:58:33,655 httpx2 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/6704ed1bd7e8a1ef378bf28d/b5de55e781fd93b7d472c8ca3f7d40d870a3be764f8bb1a9c4a0511c55f9ca5b?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model.bin%3B+filename%3D%22model.bin%22%3B&X-Xet-Cas-Uid=public&user_id=public&xip=XrQCp3mcEkQ&response-content-type=application%2Foctet-stream&Expires=1798682313&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjcwNGVkMWJkN2U4YTFlZjM3OGJmMjhkL2I1ZGU1NWU3ODFmZDkzYjdkNDcyYzhjYTNmN2Q0MGQ4NzBhM2JlNzY0ZjhiYjFhOWM0YTA1MTFjNTVmOWNhNWJcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3bW9kZWwuYmluJTNCK2ZpbGVuYW1lJTNEJTIybW9kZWwuYmluJTIyJTNCJlgtWGV0LUNhcy1VaWQ9cHVibGljJnVzZXJfaWQ9cHVibGljJnhpcD1YclFDcDNtY0VrUSZyZXNwb25zZS1jb250ZW50LXR5cGU9YXBwbGljYXRpb24lMkZvY3RldC1zdHJlYW0iLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5ODY4MjMxM319fV19&Signature=MEQCIBOyJpC%7EZkUJCinD4HVok55Bm6Qwkeujf7A0HA6emxr%7EAiBFmf42uxvirlZiYIfPDQKi2zI9y9gehXh5%7EWUbUXqp8Q__&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256 "HTTP/1.1 200 OK"
-2026-12-31 00:59:14,157 faster_whisper Processing audio with duration 00:12.995
-2026-12-31 00:59:30,703 faster_whisper Processing audio with duration 00:12.490
-2026-12-31 00:59:39,042 faster_whisper Processing audio with duration 00:15.000
-2026-12-31 00:59:58,059 faster_whisper Processing audio with duration 00:12.606
-2026-12-31 01:00:07,250 faster_whisper Processing audio with duration 00:15.000
-2026-12-31 01:00:58,844 faster_whisper Processing audio with duration 00:12.474
-2026-12-31 01:01:12,988 faster_whisper Processing audio with duration 00:12.291
-2026-12-31 01:01:28,112 faster_whisper Processing audio with duration 00:12.688
-2026-12-31 01:01:42,804 faster_whisper Processing audio with duration 00:12.625
-2026-12-31 01:02:46,221 faster_whisper Processing audio with duration 00:15.000
-2026-12-31 01:02:55,749 faster_whisper Processing audio with duration 00:15.000
-2026-12-31 01:03:04,880 faster_whisper Processing audio with duration 00:12.462
-2026-12-31 01:07:17,429 xuegeben.media 讀媒體資訊失敗
+2026-12-31 01:37:59,800 shazamio_core Initializing shazamio_core module
+2026-12-31 01:37:59,801 shazamio_core shazamio_core module initialized successfully
+2026-12-31 01:38:25,451 httpx2 HTTP Request: GET https://huggingface.co/api/models/mobiuslabsgmbh/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,499 httpx2 HTTP Request: GET https://huggingface.co/api/models/dropbox-dash/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 200 OK"
+2026-12-31 01:38:25,553 httpx2 HTTP Request: GET https://huggingface.co/api/models/mobiuslabsgmbh/faster-whisper-large-v3-turbo/tree/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,609 httpx2 HTTP Request: GET https://huggingface.co/api/models/dropbox-dash/faster-whisper-large-v3-turbo/tree/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-31 01:38:25,668 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,709 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,717 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,719 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,720 huggingface_hub.utils._http Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-31 01:38:25,740 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,742 httpx2 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json?%2Fdropbox-dash%2Ffaster-whisper-large-v3-turbo%2Fresolve%2F0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf%2Fconfig.json=&etag=%220351d1d6870005e865747b781b5d7c23ea0459cd%22 "HTTP/1.1 200 OK"
+2026-12-31 01:38:25,751 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,755 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,761 httpx2 HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,769 httpx2 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json?%2Fdropbox-dash%2Ffaster-whisper-large-v3-turbo%2Fresolve%2F0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf%2Fpreprocessor_config.json=&etag=%22931c77a740890c46365c7ae0c9d350ba3cca908f%22 "HTTP/1.1 200 OK"
+2026-12-31 01:38:25,821 httpx2 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json?%2Fdropbox-dash%2Ffaster-whisper-large-v3-turbo%2Fresolve%2F0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf%2Ftokenizer.json=&etag=%2217456db595adc78a973f97d69d8cb50bc87c0b1c%22 "HTTP/1.1 200 OK"
+2026-12-31 01:38:25,821 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,821 httpx2 HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 200 OK"
+2026-12-31 01:38:25,839 huggingface_hub.file_download Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2026-12-31 01:38:25,849 httpx2 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json?%2Fdropbox-dash%2Ffaster-whisper-large-v3-turbo%2Fresolve%2F0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf%2Fvocabulary.json=&etag=%220adcd01e7c237205d593b707e66dd5d7bc785d2d%22 "HTTP/1.1 200 OK"
+2026-12-31 01:38:25,884 httpx2 HTTP Request: GET https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 01:38:25,963 httpx2 HTTP Request: GET https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 302 Found"
+2026-12-31 01:38:26,170 httpx2 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/6704ed1bd7e8a1ef378bf28d/b5de55e781fd93b7d472c8ca3f7d40d870a3be764f8bb1a9c4a0511c55f9ca5b?X-Xet-Cas-Uid=public&response-content-type=application%2Foctet-stream&xip=mwOSiQYGHrI&user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model.bin%3B+filename%3D%22model.bin%22%3B&Expires=1798684705&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjcwNGVkMWJkN2U4YTFlZjM3OGJmMjhkL2I1ZGU1NWU3ODFmZDkzYjdkNDcyYzhjYTNmN2Q0MGQ4NzBhM2JlNzY0ZjhiYjFhOWM0YTA1MTFjNTVmOWNhNWJcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LXR5cGU9YXBwbGljYXRpb24lMkZvY3RldC1zdHJlYW0meGlwPW13T1NpUVlHSHJJJnVzZXJfaWQ9cHVibGljJnJlc3BvbnNlLWNvbnRlbnQtZGlzcG9zaXRpb249aW5saW5lJTNCK2ZpbGVuYW1lJTJBJTNEVVRGLTglMjclMjdtb2RlbC5iaW4lM0IrZmlsZW5hbWUlM0QlMjJtb2RlbC5iaW4lMjIlM0IiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5ODY4NDcwNX19fV19&Signature=MEYCIQCC3BOiq6oTgUTyHGtZz2cunsEe3r1huVESdnxSSr-yWQIhAMKHoH8QxRCJqdvH2NPfwz1DZBMz1kucel33ZfQYLWVc&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256 "HTTP/1.1 200 OK"
+2026-12-31 01:38:56,772 faster_whisper Processing audio with duration 00:13.734
+2026-12-31 01:39:13,181 faster_whisper Processing audio with duration 00:12.807
+2026-12-31 01:39:27,333 faster_whisper Processing audio with duration 00:15.000
+2026-12-31 01:39:42,381 faster_whisper Processing audio with duration 00:14.806
+2026-12-31 01:39:57,680 faster_whisper Processing audio with duration 00:15.000
+2026-12-31 01:40:41,475 faster_whisper Processing audio with duration 00:12.381
+2026-12-31 01:40:57,894 faster_whisper Processing audio with duration 00:13.520
+2026-12-31 01:41:26,152 faster_whisper Processing audio with duration 00:12.210
+2026-12-31 01:42:31,808 faster_whisper Processing audio with duration 00:15.000
+2026-12-31 01:42:51,525 faster_whisper Processing audio with duration 00:12.775
+2026-12-31 01:43:07,716 faster_whisper Processing audio with duration 00:15.000
+2026-12-31 01:44:12,022 faster_whisper Processing audio with duration 00:12.657
+2026-12-31 01:44:55,810 faster_whisper Processing audio with duration 00:15.000
+2026-12-31 01:45:15,418 faster_whisper Processing audio with duration 00:15.000
+2026-12-31 01:47:16,443 xuegeben.media 讀媒體資訊失敗
 Traceback (most recent call last):
   File "xuegeben\media.py", line 71, in read
     res = asyncio.run(_read_all())
@@ -47,4 +49,4 @@ Traceback (most recent call last):
     mgr = await _Mgr.request_async()
           ^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "winrt\runtime\_internals.py", line 672, in wrap_async
-OSError: [WinError -2147023174] The RPC server is unavailable.
+OSError: [WinError -2147023170] The remote procedure call failed.
