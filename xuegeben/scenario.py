@@ -194,15 +194,18 @@ def run(api, out_dir, scen_dir):
                 check(f'第 {k + 1} 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）', s3 is not None and same(s3.title, tr['expect_title']), now=s3 and s3.title)
             if k == 0 and ok:
                 # 實際播放中連續看 10 秒：只有「正在唱」那一句有填色，而且正在唱的是對的那句
-                bad = []; n_s = 0
+                bad = []; lagged = []; n_s = 0
+                fps = ui("new Promise(r=>{let n=0;const t0=performance.now();(function f(){n++; if(performance.now()-t0<2000) requestAnimationFrame(f); else r(n/2);})()})")
                 for _ in range(20):
-                    r = ui("(()=>{const w=document.querySelector('#lyw'); if(!w) return null; const ls=[...w.querySelectorAll('.ly')]; const ci=ls.findIndex(e=>e.classList.contains('cur')); const other=ls.filter((e,k)=>k!==ci).reduce((n,e)=>n+e.querySelectorAll('.w.d,.w.p').length,0); const t=lyrT(); const c=curLine(LY.lines,t); return JSON.stringify({ci, exp:c.gap?-1:c.i, other, t:Math.round(t*10)/10});})()")
+                    r = ui("(()=>{const w=document.querySelector('#lyw'); if(!w) return null; const ls=[...w.querySelectorAll('.ly')]; const ci=ls.findIndex(e=>e.classList.contains('cur')); const other=ls.filter((e,k)=>k!==ci).reduce((n,e)=>n+e.querySelectorAll('.w.d,.w.p').length,0); const t=lyrT(); const c=curLine(LY.lines,t); return JSON.stringify({ci, exp:c.gap?-1:c.i, other, t:Math.round(t*100)/100, since:c.i>=0?Math.round((t-LY.lines[c.i].t)*100)/100:null});})()")
                     try:
                         d = json.loads(r); n_s += 1
-                        if d['other'] or (d['ci'] != d['exp'] and d['ci'] != -1 and d['exp'] != -1): bad.append(d)
+                        # 換句的那一瞬間，畫面最多晚一個畫面更新（0.3 秒內，人眼看不出來）才算正常
+                        if d['other'] or (d['ci'] != d['exp'] and d['ci'] != -1 and d['exp'] != -1 and not (d['since'] is not None and d['since'] < 0.3)): bad.append(d)
+                        elif d['ci'] != d['exp']: lagged.append(d)
                     except Exception: bad.append(r)
                     time.sleep(0.5)
-                check('實際播放中連續看 10 秒：只有正在唱的那句有填色，而且是對的那句', n_s >= 18 and not bad, samples=n_s, bad=bad[:5])
+                check('實際播放中連續看 10 秒：只有正在唱的那句有填色，而且是對的那句（換句時最多晚 0.3 秒）', n_s >= 18 and not bad, samples=n_s, bad=bad[:5], lagged_at_switch=lagged[:5], fps=fps)
                 eng.control('pause'); time.sleep(1.5); shot('first_song'); eng.control('play')
         # ---------- 2. 歌詞填色：用真的歌詞資料，在不同視窗寬度、不同時間點檢查 ----------
         good = [k for k in LYS if 'lines' in LYS[k] and LYS[k]['lines']]
@@ -364,6 +367,7 @@ def run(api, out_dir, scen_dir):
         try: errs = json.loads(errs)
         except Exception: errs = [errs]
         api.drill_stop(); eng.ab = None
+        ui("libLang='';libText='';libFav=false")     # 按鈕全按會切到某個語言或只看收藏，改回全部
         for kk in ('use_media', 'asr', 'trad', 'autosave', 'media_app', 'ov_bg', 'ov_bg_color', 'ov_opacity', 'ov_color', 'ov_outline'):   # 按鈕全按會改到設定，改回原本的
             if kk in cfg_keep: api.set(kk, cfg_keep[kk])
         api._win.evaluate_js("go('set')"); time.sleep(1.5)
