@@ -1,0 +1,1248 @@
+{
+ "summary": {
+  "國語": {
+   "text_only": 83,
+   "final": 83,
+   "n": 97,
+   "final_dist": [
+    [
+     "國語",
+     83
+    ],
+    [
+     "台語",
+     9
+    ],
+    [
+     "粵語",
+     2
+    ],
+    [
+     "日文",
+     2
+    ],
+    [
+     "英文",
+     1
+    ]
+   ]
+  },
+  "台語": {
+   "text_only": 59,
+   "final": 59,
+   "n": 68,
+   "final_dist": [
+    [
+     "台語",
+     59
+    ],
+    [
+     "國語",
+     8
+    ],
+    [
+     "日文",
+     1
+    ]
+   ]
+  },
+  "粵語": {
+   "text_only": 0,
+   "final": 0,
+   "n": 100,
+   "final_dist": [
+    [
+     "國語",
+     89
+    ],
+    [
+     "台語",
+     6
+    ],
+    [
+     "英文",
+     5
+    ]
+   ]
+  },
+  "日文": {
+   "text_only": 91,
+   "final": 91,
+   "n": 93,
+   "final_dist": [
+    [
+     "日文",
+     91
+    ],
+    [
+     "英文",
+     2
+    ]
+   ]
+  },
+  "英文": {
+   "text_only": 94,
+   "final": 94,
+   "n": 96,
+   "final_dist": [
+    [
+     "英文",
+     94
+    ],
+    [
+     "日文",
+     1
+    ],
+    [
+     "國語",
+     1
+    ]
+   ]
+  }
+ },
+ "wrong": [
+  {
+   "cat": "國語",
+   "title": "甲乙丙丁Strangers - 你我怎麼兩清",
+   "artist": "李佳薇 (Jess Lee)",
+   "text": "台語",
+   "final": "粵語",
+   "hk": "廣東歌/香港流行樂",
+   "tw": "粵語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "欲落未落",
+   "artist": "DIOR 大穎",
+   "text": "台語",
+   "final": "台語",
+   "hk": "國語流行樂",
+   "tw": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "莫等以後 - 電影《辛亥隧道》主題曲",
+   "artist": "徐若瑄 (Vivian Hsu)",
+   "text": "台語",
+   "final": "台語",
+   "hk": "國語流行樂",
+   "tw": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "若無你我欲去佗位",
+   "artist": "黃奇斌",
+   "text": "台語",
+   "final": "台語",
+   "hk": "國語流行樂",
+   "tw": ""
+  },
+  {
+   "cat": "國語",
+   "title": "入陣曲",
+   "artist": "Various Artists",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": "原聲帶"
+  },
+  {
+   "cat": "國語",
+   "title": "怎麼偷",
+   "artist": "L.O.O.O.P",
+   "text": "粵語",
+   "final": "粵語",
+   "hk": "國語流行樂",
+   "tw": ""
+  },
+  {
+   "cat": "國語",
+   "title": "你講的話",
+   "artist": "江蕙 (Jody Jiang)",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "國語",
+   "title": "必巡 (三立戲劇《含笑食堂》片尾曲／《嘉慶君遊臺灣》片頭曲)",
+   "artist": "曾瑋中 (Kuljelje)",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "國語",
+   "title": "不在乎",
+   "artist": "icyball 冰球樂團",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "國語",
+   "title": "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲)",
+   "artist": "茄子蛋 (EggPlantEgg)",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "國語",
+   "title": "蓋亞",
+   "artist": "FEniX",
+   "text": "日文",
+   "final": "日文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "國語",
+   "title": "我愛你一句話",
+   "artist": "蕭秉治Xiao Bing Chih",
+   "text": "日文",
+   "final": "日文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "國語",
+   "title": "憨膽",
+   "artist": "琳誼 Ring",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "國語",
+   "title": "All For You - 《蜘蛛人：重生日》電影片尾曲",
+   "artist": "周興哲 (Eric Chou)",
+   "text": "英文",
+   "final": "英文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "台語",
+   "title": "我甘願重新愛過 (Feat.狗柏)",
+   "artist": "洋蔥",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "台語",
+   "title": "夢中的情話",
+   "artist": "江蕙 (Jody Jiang)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "台語",
+   "title": "我愛你一句話",
+   "artist": "蕭秉治Xiao Bing Chih",
+   "text": "日文",
+   "final": "日文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "台語",
+   "title": "晚安台灣",
+   "artist": "滅火器 (Fire EX.)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "台語",
+   "title": "海上的人",
+   "artist": "滅火器 (Fire EX.)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "台語",
+   "title": "勇敢",
+   "artist": "五月天 (Mayday)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "台語",
+   "title": "放風吹 - 台視八點檔《生生世世》片尾曲",
+   "artist": "許富凱 (Hsu FuKai)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "台語",
+   "title": "按呢敢閣有意義",
+   "artist": "草屯囝仔",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "台語",
+   "title": "逆風 - 傳說對決 GCS 2026 主題曲",
+   "artist": "玖壹壹",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "喜歡你",
+   "artist": "G.E.M. 鄧紫棋",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "海闊天空 - Edit",
+   "artist": "Beyond",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "浮誇 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "光輝歲月 - Album Version",
+   "artist": "Various Artists",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "富士山下 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "暗裡著迷 - 粵",
+   "artist": "劉德華 (Andy Lau)",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "季候風",
+   "artist": "王菲 (Faye Wong)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "我年輕過",
+   "artist": "劉德華 (Andy Lau)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "無賴",
+   "artist": "鄭中基 (Ronald Cheng)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "一起老去 - 電影: 閨密 主題曲",
+   "artist": "薛凱琪 (Fiona Sit)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "無間道 - 粵",
+   "artist": "劉德華 (Andy Lau)",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "葡萄成熟時 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "追",
+   "artist": "張國榮 (Leslie Cheung)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "玉蝴蝶",
+   "artist": "謝霆鋒 (Nicholas Tse)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "陀飛輪 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "活著Viva",
+   "artist": "謝霆鋒 (Nicholas Tse)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "曖昧 - Album Version",
+   "artist": "王菲 (Faye Wong)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "極速",
+   "artist": "鄭伊健 (Ekin Cheng)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "真的愛妳 - Album Version",
+   "artist": "Beyond",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "護花使者 - Album Version",
+   "artist": "李克勤 (Hacken Lee)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "餓狼傳說 - Album Version",
+   "artist": "張學友 (Jacky Cheung)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "下一站天后",
+   "artist": "Twins",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "歲月如歌",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "愛與痛的邊緣 - Album Version",
+   "artist": "王菲 (Faye Wong)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "Lonely Christmas",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "友情歲月（電影《古惑仔之人在江湖》主題曲）",
+   "artist": "鄭伊健 (Ekin Cheng)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "甘心替代你（電影《古惑仔3之隻手遮天》插曲）",
+   "artist": "鄭伊健 (Ekin Cheng)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "祇想一生跟你走",
+   "artist": "張學友 (Jacky Cheung)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "灰色軌跡 - 電影《天若有情》歌曲",
+   "artist": "Beyond",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "明年今日",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "你離開，我失控",
+   "artist": "黃俊榮 Amsden",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "甲乙丙丁Strangers - 粵語版",
+   "artist": "李佳薇 (Jess Lee)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "當我遇上你 - 粵",
+   "artist": "劉德華 (Andy Lau)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "一起走過的日子 - 電影《至尊無上II之永霸天下》歌曲",
+   "artist": "劉德華 (Andy Lau)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "月半小夜曲",
+   "artist": "李克勤 (Hacken Lee)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "K 歌之王",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "喜歡妳",
+   "artist": "Beyond",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "紅日 - 電視劇「他來自天堂」主題曲",
+   "artist": "李克勤 (Hacken Lee)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "單車",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "處處吻",
+   "artist": "楊千嬅 (Miriam Yeung)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "一生不變 - Album Version",
+   "artist": "李克勤 (Hacken Lee)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "好心分手",
+   "artist": "盧巧音 (Candy Lo)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "野孩子 - Album Version",
+   "artist": "楊千嬅 (Miriam Yeung)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "於心有愧 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "千千闋歌",
+   "artist": "陳慧嫻 (Priscilla Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "約定 - Album Version",
+   "artist": "王菲 (Faye Wong)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "苦瓜 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "光輝歲月",
+   "artist": "Beyond",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "情人",
+   "artist": "Beyond",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "總有一天等到你 - 電影「超級學校霸王」主題曲",
+   "artist": "張學友 (Jacky Cheung)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "容易受傷的女人 - Album Version",
+   "artist": "王菲 (Faye Wong)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "終身美麗 (電影“瘦身男女”主題曲)",
+   "artist": "鄭秀文 (Sammi Cheng)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "用背脊唱情歌",
+   "artist": "Gareth.T",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "緊急聯絡人",
+   "artist": "Gareth.T",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "夕陽之歌",
+   "artist": "梅艷芳 (Anita Mui)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "敢愛敢做",
+   "artist": "林子祥 (George Lam)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "愛情陷阱 - Album Version",
+   "artist": "譚詠麟 (Alan Tam)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "一天一點愛戀",
+   "artist": "梁朝偉 (Tony Leung)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "一場自我對話",
+   "artist": "鄭秀文 (Sammi Cheng)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "皇后大道東",
+   "artist": "羅大佑 (Lo Ta You)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "未完成的約定",
+   "artist": "黃俊榮 Amsden",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "分手總要在雨天 - Album Version",
+   "artist": "張學友 (Jacky Cheung)",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "Where Did U Go (G.E.M.重生版)",
+   "artist": "G.E.M. 鄧紫棋",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "你是我唯一的执着",
+   "artist": "马健涛",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "無人駕駛 (5:55pm on the bus) [Live]",
+   "artist": "Kiri T",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "Love Options",
+   "artist": "BESTie",
+   "text": "英文",
+   "final": "英文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "粵語",
+   "title": "Hong Kong (feat. 王菲季候風)",
+   "artist": "The Weeknd",
+   "text": "英文",
+   "final": "英文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "粵語",
+   "title": "有一位懂我",
+   "artist": "MC 張天賦",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "說謊者",
+   "artist": "MC 張天賦",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "NEON",
+   "artist": "A2O & A2O LITE",
+   "text": "英文",
+   "final": "英文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "粵語",
+   "title": "葡萄成熟時",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "陀飛輪",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "男人怎可以",
+   "artist": "MC 張天賦",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "歲月如歌",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "懷疑人生",
+   "artist": "MC 張天賦",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "The End Of The World (From “Avengers: Doomsday”)",
+   "artist": "SIENNA SPIRO",
+   "text": "英文",
+   "final": "英文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "粵語",
+   "title": "至少做一件離譜的事",
+   "artist": "Kiri T",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "記憶棉",
+   "artist": "MC 張天賦",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "無人駕駛",
+   "artist": "彭羚",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "十面埋伏",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "我看見今晚的月色很美,你呢?",
+   "artist": "晚安莉莉",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "任我行",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "黑玻璃",
+   "artist": "洪嘉豪",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "勁金K歌",
+   "artist": "古巨基",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "K歌之王",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "無名氏",
+   "artist": "MC 張天賦",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "富士山下",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "至少相擁沒錯",
+   "artist": "MC 張天賦",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "沙龍",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "You’re Under Arrest",
+   "artist": "ILLIT",
+   "text": "英文",
+   "final": "英文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "粵語",
+   "title": "明年今日",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "老派約會之必要",
+   "artist": "MC 張天賦",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "永久損毀",
+   "artist": "MC 張天賦 & 陳蕾",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "美麗之最",
+   "artist": "側田",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "命硬",
+   "artist": "側田",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "Shall We Talk",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "三十日 (5:34pm on the bus) [Live]",
+   "artist": "Kiri T",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "Lonely Christmas",
+   "artist": "陳奕迅",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "一場誤會",
+   "artist": "衛蘭",
+   "text": "台語",
+   "final": "台語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "粵語",
+   "title": "小心碰頭",
+   "artist": "MC 張天賦",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  },
+  {
+   "cat": "日文",
+   "title": "Idol",
+   "artist": "YOASOBI",
+   "text": "英文",
+   "final": "英文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "日文",
+   "title": "odoriko",
+   "artist": "Vaundy",
+   "text": "英文",
+   "final": "英文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "英文",
+   "title": "STRANGER THAN HEAVEN",
+   "artist": "Snoop Dogg, Tori Kelly, Satoshi Fujihara, Ado",
+   "text": "日文",
+   "final": "日文",
+   "hk": null,
+   "tw": null
+  },
+  {
+   "cat": "英文",
+   "title": "Baby Shark",
+   "artist": "Pinkfong",
+   "text": "國語",
+   "final": "國語",
+   "hk": "",
+   "tw": ""
+  }
+ ]
+}
