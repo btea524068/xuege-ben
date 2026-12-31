@@ -1,0 +1,921 @@
+{
+ "summary": {
+  "國語": {
+   "qq_language": [
+    [
+     "None",
+     40
+    ]
+   ],
+   "itunes_genre": [
+    [
+     "華語流行樂",
+     32
+    ],
+    [
+     "原聲帶",
+     3
+    ],
+    [
+     "日本流行樂",
+     2
+    ],
+    [
+     "None",
+     2
+    ],
+    [
+     "流行樂",
+     1
+    ]
+   ]
+  },
+  "台語": {
+   "qq_language": [
+    [
+     "None",
+     40
+    ]
+   ],
+   "itunes_genre": [
+    [
+     "None",
+     21
+    ],
+    [
+     "台灣流行樂",
+     13
+    ],
+    [
+     "華語流行樂",
+     4
+    ],
+    [
+     "華語音樂",
+     2
+    ]
+   ]
+  },
+  "粵語": {
+   "qq_language": [
+    [
+     "None",
+     40
+    ]
+   ],
+   "itunes_genre": [
+    [
+     "None",
+     38
+    ],
+    [
+     "華語流行樂",
+     2
+    ]
+   ]
+  }
+ },
+ "sample_keys": null,
+ "rows": [
+  {
+   "cat": "國語",
+   "title": "甲乙丙丁Strangers",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "海嶼你",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "後來的我們",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "原聲帶"
+  },
+  {
+   "cat": "國語",
+   "title": "百年好合",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "欲落未落",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "沒有人像我一樣",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "離開我的依賴",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "花見",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "我很瘋也可以鬧",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "看著我的眼睛說",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "我以為我們會結婚",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "幸福在歌唱",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "失戀一萬次",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "莫等以後",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "擱淺",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "燕尾蝶",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "日本流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "如果可以",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "太陽與地球",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "若無你我欲去佗位",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "Jumping Machine",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "像晴天像雨天 心動曲)",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "原聲帶"
+  },
+  {
+   "cat": "國語",
+   "title": "入陣曲",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "原聲帶"
+  },
+  {
+   "cat": "國語",
+   "title": "晴天",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "摯友",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "不情之請",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "聲音的隱喻",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "離開的一路上",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "想和你看五月的晚霞",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "數到十",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "我的貓會後空翻",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "怎麼偷",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "再見的時候-電影 主題曲-再見版",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "有一種遺憾叫我們",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "開始到最後",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "倔強",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "日本流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "字字句句",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "陪你到這",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "國語",
+   "title": "愛你但說不出口",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "不愛就不愛",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "國語",
+   "title": "你講的話",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "莫等以後",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "你講的話",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語音樂"
+  },
+  {
+   "cat": "台語",
+   "title": "必巡 片尾曲/ 片頭曲)",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "運轉人生",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "人生的歌",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "綿綿無絕期",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "我甘願重新愛過",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "心裡有針",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "夢中的情話",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語音樂"
+  },
+  {
+   "cat": "台語",
+   "title": "自信勇敢咱的名",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "講袂出喙的情話",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "棉照被",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "咱到遮就為止",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "無字的情批",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "愛到無命不知驚",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "落雨聲",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "心花開",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "島嶼天光",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "寫一條歌,寫你我爾爾",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "別人的",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "愛到才知痛",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "我愛你一句話",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "對我祝福",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "心狠手辣",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "查某囡仔",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "愛我你會死2018",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "伊的身邊已經有別人2023",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "無夢無望 原聲帶",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "阿嬤的話",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "想你的形影",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "有你有我",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "癡情玫瑰花",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "返來我身邊",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "晚安台灣",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "堅持",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "愛你無條件",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "台灣流行樂"
+  },
+  {
+   "cat": "台語",
+   "title": "紀念品",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "花若離枝",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "家後",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "台語",
+   "title": "反背",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "喜歡你",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "粵語",
+   "title": "海闊天空",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "浮誇",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "光輝歲月",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "富士山下",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "暗裡著迷",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "季候風",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "我年輕過",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "無賴",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "一起老去",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "無間道",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "葡萄成熟時",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "追",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "玉蝴蝶",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "陀飛輪",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "活著Viva",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "曖昧",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "極速",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "真的愛妳",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "護花使者",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "餓狼傳說",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "下一站天后",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "歲月如歌",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "愛與痛的邊緣",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "Lonely Christmas",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "友情歲月 主題曲)",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "甘心替代你 插曲)",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "祇想一生跟你走",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "灰色軌跡",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "明年今日",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "你離開,我失控",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "甲乙丙丁Strangers",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": "華語流行樂"
+  },
+  {
+   "cat": "粵語",
+   "title": "當我遇上你",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "一起走過的日子",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "月半小夜曲",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "K 歌之王",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "喜歡妳",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "紅日",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "單車",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  },
+  {
+   "cat": "粵語",
+   "title": "處處吻",
+   "qq_lang": null,
+   "qq_sim": null,
+   "itunes": null
+  }
+ ]
+}
