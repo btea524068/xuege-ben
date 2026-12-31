@@ -1,17 +1,159 @@
 {
- "started": "2026-12-31 00:27:51",
+ "started": "2026-12-31 00:38:46",
  "checks": [
   {
-   "name": "情境測試途中出錯",
-   "ok": false,
-   "error": "Traceback (most recent call last):\n  File \"xuegeben\\scenario.py\", line 126, in run\n    api._win.evaluate_js(\"go('now')\")\n  File \"webview\\window.py\", line 44, in wrapper\nwebview.errors.WebViewException: Main window failed to start\n",
-   "media_seen": null
+   "name": "讀得到 Chrome 正在播的影片標題、播放中、秒數會往前走",
+   "ok": true,
+   "seconds": 6.1,
+   "pos": [
+    120.065584,
+    123.45209888842773
+   ],
+   "media_read_now": [
+    [
+     "Chrome",
+     "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+     true,
+     123.5
+    ]
+   ],
+   "chrome_alive": true,
+   "engine_status": {
+    "level": 0.3032,
+    "device": "測試用：直接讀試聽音檔",
+    "apps": [
+     [
+      "Chrome",
+      "Chrome"
+     ]
+    ],
+    "app": "Chrome"
+   },
+   "engine_thread": [
+    "MainThread",
+    "Thread-13 (_run)",
+    "Thread-14 (_loop)",
+    "Thread-15 (_ui_loop)",
+    "Thread-16 (_practice_loop)",
+    "Thread-17 (_asr_loop)",
+    "Thread-18 (run)",
+    "Thread-19 (<lambda>)",
+    "Thread-20 (gui_selftest)",
+    "tqdm_monitor",
+    "Dummy-27"
+   ],
+   "scen_files": [
+    "page.html",
+    "t0.npy",
+    "t0.wav",
+    "t1.npy",
+    "t1.wav",
+    "t2.npy",
+    "t2.wav",
+    "t3.npy",
+    "t3.wav",
+    "t4.npy",
+    "t4.wav",
+    "t5.npy"
+   ],
+   "expect": "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    true,
+    123.1
+   ]
+  },
+  {
+   "name": "第 1 首（國語，標題「張遠 - 看著我的眼睛說【動態歌詞L」）認對歌並找到歌詞",
+   "ok": true,
+   "seconds": 0.0,
+   "expect": "看著我的眼睛說",
+   "got": "看着我的眼睛说",
+   "conf": 94,
+   "lyric_kind": "line",
+   "ui": "{\"title\":\"看著我的眼睛說\",\"artist\":\"張遠\",\"n\":50,\"rows\":50}",
+   "ui_wait": 0.0,
+   "lyric_api": "ok",
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    true,
+    124.7
+   ]
+  },
+  {
+   "name": "第 1 首顯示的歌名是正式歌名，不是影片標題",
+   "ok": true,
+   "shown_title": "看着我的眼睛说",
+   "shown_artist": "张远",
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    true,
+    124.7
+   ]
+  },
+  {
+   "name": "實際播放中連續看 10 秒：只有正在唱的那句有填色，而且是對的那句",
+   "ok": true,
+   "samples": 20,
+   "bad": [],
+   "media_seen": [
+    "張遠 - 看著我的眼睛說【動態歌詞Lyrics】",
+    true,
+    134.9
+   ]
+  },
+  {
+   "name": "第 2 首（國語，標題「愛情你比我想的閣較偉大 (《當男人戀」）認對歌並找到歌詞",
+   "ok": true,
+   "seconds": 0.0,
+   "expect": "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲)",
+   "got": "爱情你比我想的阁较伟大",
+   "conf": 84,
+   "lyric_kind": "word",
+   "ui": "{\"title\":\"愛情你比我想的閣較偉大\",\"artist\":\"茄子蛋\",\"n\":49,\"rows\":49}",
+   "ui_wait": 0.5,
+   "lyric_api": "ok",
+   "media_seen": [
+    "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
+    true,
+    48.1
+   ]
+  },
+  {
+   "name": "第 2 首顯示的歌名是正式歌名，不是影片標題",
+   "ok": true,
+   "shown_title": "爱情你比我想的阁较伟大",
+   "shown_artist": "茄子蛋",
+   "media_seen": [
+    "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
+    true,
+    48.1
+   ]
+  },
+  {
+   "name": "第 2 首：影片前奏比原曲長 4.0 秒，歌詞時間自動補上",
+   "ok": true,
+   "vid_off": -4.01,
+   "seconds": 14.0,
+   "media_seen": [
+    "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
+    true,
+    62.4
+   ]
+  },
+  {
+   "name": "第 2 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）",
+   "ok": true,
+   "now": "爱情你比我想的阁较伟大",
+   "media_seen": [
+    "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲) - ",
+    true,
+    74.3
+   ]
   }
  ],
  "screen": [
   1920,
   1080
- ],
- "passed": 0,
- "total": 1
+ ]
 }
