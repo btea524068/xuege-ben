@@ -40,7 +40,8 @@ def decide(text_lang, title, artist, genres=None):
         if text_lang in ('日文', '英文'):
             return text_lang, {}
     g = genres if genres is not None else {'hk': store_genre(title, artist, 'hk'), 'tw': store_genre(title, artist, 'tw')}
-    if text_lang == '粵語' or any(w in (g.get('hk') or '') for w in YUE_GENRE):
+    if text_lang == '粵語' or re.search(r'粵語|粤语|[-－(（\s]粵\s*[)）]?$|[-－(（\s]粤\s*[)）]?$', title or '') \
+            or any(w in (g.get('hk') or '') + (g.get('tw') or '') for w in YUE_GENRE):
         return '粵語', g
     if text_lang == '台語' or any(w in (g.get('tw') or '') for w in NAN_GENRE):
         return '台語', g

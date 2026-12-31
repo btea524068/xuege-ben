@@ -20,8 +20,9 @@ def _count(text, marks):
     return sum(text.count(m) for m in marks)
 
 def detect_lang(text, artist=''):
-    if re.search(r'[\u3040-\u30ff]', text): return '日文'
     han = len(re.findall(r'[\u4e00-\u9fff]', text)); lat = len(re.findall(r'[A-Za-z]', text))
+    kana = len(re.findall(r'[\u3040-\u30ff]', text))
+    if kana >= 0.05 * (han + kana) and kana >= 5: return '日文'     # 中文歌偶爾夾一兩個假名（製作名單、の）不算日文
     if lat > han * 2: return '英文'
     if han == 0: return '國語'
     y, n = _count(text, YUE_MARK), _count(text, NAN_MARK)
