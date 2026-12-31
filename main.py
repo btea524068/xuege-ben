@@ -75,10 +75,10 @@ class Api:
         from xuegeben.textnorm import to_trad
         from xuegeben.roman import add_roman
         import re as _re
-        if getattr(self, '_roman_key', None) != id(s.lyric):
+        if getattr(self, '_roman_key', None) != (id(s.lyric), s.lang):
             try: add_roman(s.lyric, s.lang)
             except Exception: log_err('roman')
-            self._roman_key = id(s.lyric)
+            self._roman_key = (id(s.lyric), s.lang)
         lines = [asdict(l) for l in s.lyric.lines]
         for i, d in enumerate(lines):
             nxt = lines[i + 1]['t'] if i + 1 < len(lines) else d['t'] + 8
@@ -106,8 +106,22 @@ class Api:
                           for c in s.cands]}
     def nudge(self, sec): self._eng.nudge(float(sec))
     def use_candidate(self, i): self._eng.use_candidate(int(i))
-    def songs(self, lang='', text='', fav=False): return self._eng.lib.songs(lang, text, fav)
+    def songs(self, lang='', text='', fav=False):
+        rows = self._eng.lib.songs(lang, text, fav)
+        if self._cfg.get('trad', True):      # 歌曲庫的歌名、歌手也照設定顯示繁體（日文不轉）
+            import re as _re
+            from xuegeben.textnorm import to_trad
+            for r in rows:
+                if not _re.search(r'[\u3040-\u30ff]', (r.get('title') or '') + (r.get('artist') or '')):
+                    r['title'] = to_trad(r.get('title') or ''); r['artist'] = to_trad(r.get('artist') or '')
+        return rows
     def update_song(self, sid, field, value): self._eng.lib.update(int(sid), **{field: value})
+    def set_song_lang(self, sid, lang):
+        """使用者自己改語言：存起來，正在播的就是這首時也一起改（拼音、歌聲比對都跟著換）"""
+        self._eng.lib.update(int(sid), lang=lang, lang_user=1)
+        s = self._eng.song
+        if s and s.id == int(sid): s.lang = lang; s.lang_user = True; self._roman_key = None
+        return True
     def mark(self, sid, idx, state): self._eng.lib.mark(int(sid), int(idx), state)
     def settings(self): return self._cfg
     def set(self, k, v):

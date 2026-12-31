@@ -344,6 +344,20 @@ def run(api, out_dir, scen_dir):
         if rows:
             api.delete_song(rows[-1]['id']); n1 = len(eng.lib.songs())
             check('歌曲庫可以刪除一首', n1 == n0 - 1, before=n0, after=n1)
+        # 歌曲庫：語言標對、繁體顯示、打繁體也搜得到
+        rows = api.songs(); lang_res = []
+        for k, tr in enumerate(tracks):
+            if tr['role'] in ('nonsong', 'hidden_song') or 'lines' not in LYS.get(k, {}): continue
+            r = next((x for x in rows if same(x['title'], tr['expect_title'])), None)
+            if r: lang_res.append({'title': tr['expect_title'][:12], 'expect': tr['cat'], 'got': r.get('lang')})
+        # KKBOX 華語榜裡也有台語歌（例如茄子蛋），所以華語榜的歌標國語或台語都算對；台語、粵語、日文、英文榜要完全一致
+        ok_lang = lambda x: x['got'] in ({'國語', '台語'} if x['expect'] == '國語' else {x['expect']})
+        check('歌曲庫每首歌的語言標對（台語榜→台語、粵語榜→粵語，華語榜可以是國語或台語）', lang_res and all(ok_lang(x) for x in lang_res), songs=lang_res)
+        simp_left = [x['artist'] for x in rows if x.get('artist') and to_simp(x['artist']) == x['artist'] and any(c != d for c, d in zip(x['artist'], __import__('xuegeben.textnorm', fromlist=['to_trad']).to_trad(x['artist'])))]
+        check('歌曲庫的歌名、歌手照設定顯示繁體', not simp_left, still_simplified=simp_left)
+        tr0 = tracks[0]; q = __import__('xuegeben.textnorm', fromlist=['to_trad']).to_trad(tr0['expect_artist'])
+        hit = [x['title'] for x in api.songs('', q)]
+        check(f'歌曲庫打繁體歌手名「{q}」搜得到', any(same(h, tr0['expect_title']) for h in hit), query=q, found=hit[:5])
         api._win.evaluate_js("go('lib')"); time.sleep(2); shot('library')
         r = ui("JSON.stringify({rows:document.querySelectorAll('.trow').length, del:document.querySelectorAll('.trow .del').length, overflow:[...document.querySelectorAll('.trow')].some(r=>r.scrollWidth>r.clientWidth+2)})")
         d = json.loads(r); check('歌曲庫：每一列都有刪除按鈕、長標題不會撐破表格', d['rows'] == d['del'] and not d['overflow'], ui=d)

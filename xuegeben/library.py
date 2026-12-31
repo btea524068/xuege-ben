@@ -24,6 +24,8 @@ class Library:
         self.lock = threading.Lock()
         with self.lock:
             self.db.executescript(SCHEMA); self.db.commit()
+            try: self.db.execute('ALTER TABLE songs ADD COLUMN lang_user INTEGER DEFAULT 0'); self.db.commit()   # 舊資料庫補欄位：語言是不是使用者自己改的
+            except sqlite3.OperationalError: pass
 
     def q(self, sql, args=(), one=False):
         with self.lock:
@@ -34,7 +36,7 @@ class Library:
         k = song_key(title, artist); now = time.time()
         r = self.q('SELECT id FROM songs WHERE k=?', (k,), one=True)
         if r:
-            self.q('UPDATE songs SET last_played=?, lang=COALESCE(NULLIF(?,""),lang), dur=COALESCE(?,dur) WHERE id=?', (now, lang, dur, r['id']))
+            self.q('UPDATE songs SET last_played=?, lang=CASE WHEN lang_user=1 THEN lang ELSE COALESCE(NULLIF(?,""),lang) END, dur=COALESCE(?,dur) WHERE id=?', (now, lang, dur, r['id']))
             return r['id']
         self.q('INSERT INTO songs(k,title,artist,album,lang,dur,first_seen,last_played) VALUES(?,?,?,?,?,?,?,?)', (k, title, artist, album, lang, dur, now, now))
         return self.q('SELECT id FROM songs WHERE k=?', (k,), one=True)['id']
@@ -87,10 +89,18 @@ class Library:
         return {r['idx']: r['state'] for r in self.q('SELECT idx,state FROM marks WHERE song_id=?', (song_id,))}
 
     def update(self, song_id, **kw):
-        ok = {'fav', 'mastery', 'note', 'practice', 'lang'}
+        ok = {'fav', 'mastery', 'note', 'practice', 'lang', 'lang_user'}
         for k, v in kw.items():
             if k in ok:
                 self.q(f'UPDATE songs SET {k}=? WHERE id=?', (v, song_id))
+
+    def set_auto_lang(self, song_id, lang):
+        """程式自己判斷出的語言：使用者改過的不蓋掉"""
+        self.q('UPDATE songs SET lang=? WHERE id=? AND COALESCE(lang_user,0)=0', (lang, song_id))
+
+    def song_lang(self, song_id):
+        r = self.q('SELECT lang, lang_user FROM songs WHERE id=?', (song_id,), one=True)
+        return (r['lang'], bool(r['lang_user'])) if r else ('', False)
 
     def songs(self, lang='', text='', fav=False):
         sql = 'SELECT s.*, l.kind, l.conf, l.user_edited, l.source FROM songs s LEFT JOIN lyrics l ON l.song_id=s.id WHERE 1=1'
@@ -98,6 +108,10 @@ class Library:
         if lang: sql += ' AND s.lang=?'; args.append(lang)
         if fav: sql += ' AND s.fav=1'
         if text:
-            sql += ' AND (s.title LIKE ? OR s.artist LIKE ? OR l.data LIKE ?)'; args += [f'%{text}%'] * 3
+            # 歌詞庫多半存簡體：打繁體也要搜得到（繁、簡兩種都找）
+            from .textnorm import to_simp, to_trad
+            vs = list(dict.fromkeys([text, to_simp(text), to_trad(text)]))
+            sql += ' AND (' + ' OR '.join(['(s.title LIKE ? OR s.artist LIKE ? OR l.data LIKE ?)'] * len(vs)) + ')'
+            for v in vs: args += [f'%{v}%'] * 3
         sql += ' ORDER BY s.last_played DESC'
         return [dict(r) for r in self.q(sql, args)]

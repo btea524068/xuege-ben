@@ -169,6 +169,7 @@ async function edPaste(){ const r=await api().align_paste($('#paste').value); to
 // ---------- 歌曲庫 ----------
 let LIB = [], libLang='', libText='', libFav=false;
 async function delSong(btn, id){ if(!btn.classList.contains('sure')){ btn.classList.add('sure'); btn.textContent='確定刪除？'; setTimeout(()=>{ if(btn.isConnected){ btn.classList.remove('sure'); btn.textContent='刪除'; } },3000); return; } await api().delete_song(id); toast('已刪除'); loadLib(); }
+async function cycleLang(id, cur){ const L=['國語','台語','粵語','日文','英文']; const v=L[(L.indexOf(cur)+1)%L.length]; await api().set_song_lang(id, v); toast(`語言改成「${v}」`); loadLib(); }
 async function delNF(){ const n = await api().delete_notfound(); toast(n?`已刪除 ${n} 筆找不到歌詞的`:'沒有找不到歌詞的歌'); loadLib(); }
 async function loadLib(){ LIB = await api().songs(libLang, libText, libFav); if(page==='lib') render(); }
 function libPage(){
@@ -180,7 +181,7 @@ function libPage(){
   <div style="display:flex;justify-content:flex-end;margin:-6px 0 10px"><button class="btn sm" onclick="delNF()">${ic('x')}刪除所有找不到歌詞的</button></div>
   <div class="glass table"><div class="thead"><span></span><span>歌名</span><span>歌手</span><span>語言</span><span>歌詞</span><span>正確度</span><span>熟練度</span><span>聽過</span><span>最後播放</span><span></span></div>
   ${LIB.map(s=>`<div class="trow"><div class="cover" style="width:42px;height:42px"></div><div class="nm"><b>${s.fav?'★ ':''}${esc(s.title)}</b></div><div class="ar">${esc(s.artist)}</div>
-    <div><span class="lang">${s.lang||'—'}</span></div><div><span class="pill ${s.user_edited?'info':s.kind?'ok':'bad'}">${s.user_edited?'我校正過':{word:'逐字',line:'逐句',plain:'文字'}[s.kind]||'找不到'}</span></div>
+    <div><span class="lang click" title="語言標錯了？點一下換" onclick="cycleLang(${s.id},'${s.lang||''}')">${s.lang||'—'}</span></div><div><span class="pill ${s.user_edited?'info':s.kind?'ok':'bad'}">${s.user_edited?'我校正過':{word:'逐字',line:'逐句',plain:'文字'}[s.kind]||'找不到'}</span></div>
     <div class="num">${s.conf!=null?s.conf+' 分':'—'}</div><div class="meter"><i><b style="width:${s.mastery*20}%"></b></i>${s.mastery*20}%</div>
     <div class="num">${s.plays} 次</div><div class="num">${new Date(s.last_played*1000).toLocaleDateString('zh-TW')}</div><div><button class="del" onclick="delSong(this,${s.id})">刪除</button></div></div>`).join('') || '<div class="empty" style="height:200px">還沒有歌，放一首歌就會自動存進來</div>'}</div>`;
 }
@@ -320,7 +321,7 @@ function render(){
 let lastSig = '';
 window.onState = async (d) => {
   const prevSong = S.song; S = d; lastSnapAt = performance.now();
-  const k = d.song ? `${d.song.id}|${d.song.title}|${d.song.source}|${d.song.state}` : '';
+  const k = d.song ? `${d.song.id}|${d.song.title}|${d.song.source}|${d.song.state}|${d.song.lang}` : '';
   if(k !== lyKey){ lyKey = k; LY = d.song && d.song.state==='ready' ? await api().lyric() : null; ED = null; LSEL = null; INFO = null; render(); loadInfo(); return; }
   const dk = JSON.stringify([d.drill&&d.drill.i, d.drill&&d.drill.phase, d.drill&&d.drill.left, d.ab, d.idx, (d.caps||{}).seek, d.playing]);
   if(dk !== window._dk){ window._dk = dk;

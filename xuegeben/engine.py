@@ -2,7 +2,7 @@
 import threading, time, asyncio, re, io, wave, os, tempfile, logging
 import numpy as np
 from rapidfuzz import fuzz
-from . import media, matcher, verify
+from . import media, matcher, verify, langinfo
 from .capture import Loopback, RATE
 from .library import Library
 from .textnorm import key, parse_media_title, split_suffix, to_trad
@@ -211,6 +211,24 @@ class Engine:
             self.song.offset += sec
             if self.song.id: self.lib.set_offset(self.song.id, self.song.offset)
 
+    def _refine_lang(self, s):
+        """在背景用 Apple Music 曲風補判粵語／台語（只看歌詞分不出粵語，實測見 langinfo.py）；使用者改過的不動"""
+        text_lang = detect_lang(s.lyric.text()) if s.lyric else (s.lang or '國語')
+        if text_lang in ('日文', '英文'):
+            return
+        def go():
+            try:
+                lang, g = langinfo.decide(text_lang, s.title, s.artist)
+            except Exception:
+                return
+            if s.id:
+                _, user = self.lib.song_lang(s.id)
+                if user: return
+                self.lib.set_auto_lang(s.id, lang)
+            if lang != s.lang:
+                s.lang = lang; s.lang_note = f'{lang}（Apple Music 曲風：{g.get("hk") or g.get("tw") or "沒有"}）'
+        threading.Thread(target=go, daemon=True).start()
+
     def use_candidate(self, idx):
         s = self.song
         if s and 0 <= idx < len(s.cands):
@@ -356,6 +374,8 @@ class Engine:
                 s.title, s.artist = row['title'], row['artist']
                 s.lyric = lyr; s.conf = lyr.meta.get('conf') or 0; s.offset = lyr.meta.get('offset', 0.0); s.lang = row['lang']
                 s.state = 'ready'; self.lib.played(s.id, s.app)
+                if not (row['lang_user'] if 'lang_user' in row.keys() else 0):
+                    self._refine_lang(s)
                 if lyr.meta.get('user'):
                     return
                 # 存過的歌詞先顯示；背景再查一次，讓「換來源」有候選可選，分數不夠高的就換成更好的
@@ -386,6 +406,7 @@ class Engine:
             s.lyric = b.lyric; s.conf = r['conf']; s.state = 'ready'
             s.lang = detect_lang(s.lyric.text())
             s.id = self.lib.upsert_song(s.title, s.artist, b.album, s.lang, s.dur)
+            self._refine_lang(s)
             if getattr(s, 'media_title', ''): self.lib.add_alias(s.media_title, s.id)
             self.lib.save_lyric(s.id, s.lyric, s.conf)
             self.lib.played(s.id, s.app)
