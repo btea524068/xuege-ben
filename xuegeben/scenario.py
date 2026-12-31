@@ -57,8 +57,12 @@ def run(api, out_dir, scen_dir):
     from . import engine as E, media
     R = {'started': time.strftime('%Y-%m-%d %H:%M:%S'), 'checks': []}
     log = []
+    logf = open(os.path.join(out_dir, 'scenario_log.txt'), 'w', encoding='utf-8')
     def note(msg):
-        log.append(f"{time.strftime('%H:%M:%S')} {msg}"); print(msg, flush=True)
+        line = f"{time.strftime('%H:%M:%S')} {msg}"
+        log.append(line); print(msg, flush=True)
+        try: logf.write(line + '\n'); logf.flush()      # 一行一行寫，卡住時也看得到停在哪一步
+        except Exception: pass
     def check(name, ok, **detail):
         n = eng.np
         detail['media_seen'] = (n.title[:30], n.playing, round(n.position, 1)) if n else None
@@ -284,9 +288,11 @@ def run(api, out_dir, scen_dir):
             check('桌面歌詞：最長的一句完整顯示（自動縮小或換行，不會變成「…」）', d['sw'] <= d['cw'] + 1 and d['bh'] <= d['wh'] + 2 and full, ui=d, line_chars=len(ln['text']))
             # 透明：在桌面歌詞後面放一個純紫色的視窗，截圖看桌面歌詞空白處是不是透出紫色
             bgp = os.path.join(scen_dir, 'magenta.html'); open(bgp, 'w').write('<body style="margin:0;background:#ff00ff"></body>')
+            note('步驟：開紫色背景視窗')
             mg = subprocess.Popen([exe, f'--user-data-dir={tempfile.mkdtemp()}', '--no-first-run', '--new-window', '--window-position=0,0', '--window-size=1920,1080', '--app=file:///' + bgp.replace('\\', '/')])
             time.sleep(4)
-            api._overlay.move(300, 300); api._overlay.on_top = True; time.sleep(1)
+            note('步驟：移動桌面歌詞到 300,300')
+            api._overlay.move(300, 300); note('步驟：桌面歌詞置頂'); api._overlay.on_top = True; time.sleep(1)
             api._overlay.evaluate_js("LY=null;a.textContent='';b.textContent=''"); time.sleep(0.5)
             def sample(tag):
                 from PIL import ImageGrab
@@ -294,12 +300,12 @@ def run(api, out_dir, scen_dir):
                 pts = [(x0 + 22, y0 + 22), (x0 + W - 24, y0 + 22), (x0 + 22, y0 + H - 24), (x0 + W - 24, y0 + H - 24)]
                 im.crop((x0 - 20, y0 - 20, x0 + W + 20, y0 + H + 20)).save(os.path.join(out_dir, f'scen_overlay_{tag}.png'))
                 return [im.getpixel(p)[:3] for p in pts]
-            px_none = sample('transparent')
+            note('步驟：截圖量透明'); px_none = sample('transparent')
             ui("setOv('ov_bg','color')"); time.sleep(0.5); ui("setOv('ov_bg_color','#000000')"); time.sleep(0.5); ui("setOv('ov_opacity',0.5)"); time.sleep(2)
             api._overlay.evaluate_js("LY=null;a.textContent='';b.textContent=''"); time.sleep(0.3)
-            px_half = sample('half')
+            note('步驟：截圖量 50%'); px_half = sample('half')
             ui("setOv('ov_opacity',1)"); time.sleep(2)
-            px_full = sample('solid')
+            note('步驟：截圖量 100%'); px_full = sample('solid')
             mg.kill()
             near = lambda p, q, tol: all(abs(a - b) <= tol for a, b in zip(p, q))
             check('桌面歌詞「透明」：字以外的地方完全透明（後面紫色視窗看得到）', all(near(p, (255, 0, 255), 30) for p in px_none), corners=px_none)
@@ -417,5 +423,6 @@ def run(api, out_dir, scen_dir):
         except Exception: pass
         R['passed'] = sum(c['ok'] for c in R['checks']); R['total'] = len(R['checks'])
         json.dump(R, open(os.path.join(out_dir, 'scenario.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)
-        open(os.path.join(out_dir, 'scenario_log.txt'), 'w', encoding='utf-8').write('\n'.join(log))
+        try: logf.close()
+        except Exception: pass
     return R

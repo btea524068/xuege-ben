@@ -444,6 +444,13 @@ def gui_selftest(api, out_dir):
     scen = os.environ.get('XGB_SCEN')
     if scen and os.path.exists(os.path.join(scen, 'tracks.json')):
         from xuegeben import scenario
+        def stuck():     # 情境測試 20 分鐘還沒跑完：記下每個執行緒停在哪裡再結束，方便找卡住的原因
+            try:
+                import faulthandler
+                with open(os.path.join(out_dir, 'stuck_stack.txt'), 'w') as f: faulthandler.dump_traceback(f, all_threads=True)
+            finally:
+                os._exit(5)
+        wd = threading.Timer(1200, stuck); wd.daemon = True; wd.start()
         try:
             R = scenario.run(api, out_dir, scen)
             res['scenario'] = f"{R.get('passed')}/{R.get('total')}"
