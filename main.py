@@ -415,6 +415,10 @@ def gui_selftest(api, out_dir):
     """開視窗、等畫面載入、檢查每一頁都畫得出來，截圖存檔後關掉"""
     import time
     res = {}
+    t_load = time.time()
+    try: api._win.events.loaded.wait(180)    # 測試機有時第一次開畫面要比較久
+    except Exception: pass
+    res['load_sec'] = round(time.time() - t_load, 1)
     time.sleep(6)
     scen = os.environ.get('XGB_SCEN')
     if scen and os.path.exists(os.path.join(scen, 'tracks.json')):
