@@ -425,6 +425,13 @@ class Api:
                 'third': json.loads(rd('docs', 'third_party.json') or '[]'), 'data_dir': DATA,
                 'asr': st.get('asr_device') or st.get('asr_state') or '', 'device': st.get('device', '')}
 
+# 主視窗和啟動參數：平常開啟和自我檢查共用同一份，測到的就是實際用的
+# （不傳 icon：WinForms 版只吃 .ico，傳 PNG 會讓程式一開就關掉；視窗和工作列圖示用 EXE 本身的圖示）
+START_ARGS = dict(gui='edgechromium')
+def main_window(api):
+    w, h = window_size()
+    return webview.create_window(APP, os.path.join(RES, 'ui', 'app.html'), js_api=api, width=w, height=h, min_size=(960, 640), background_color='#07080d')
+
 def gui_selftest(api, out_dir):
     """開視窗、等畫面載入、檢查每一頁都畫得出來，截圖存檔後關掉"""
     import time
@@ -625,9 +632,9 @@ def main():
         import faulthandler; faulthandler.cancel_dump_traceback_later()
         if '--noselftest-gui' in sys.argv: return
         api = Api()
-        api._win = webview.create_window(APP, os.path.join(RES, 'ui', 'app.html'), js_api=api, width=window_size()[0], height=window_size()[1])
+        api._win = main_window(api)     # 跟平常開啟用同一個設定
         api._eng.start(); start_hotkeys(api)
-        webview.start(gui_selftest, (api, out_dir), gui='edgechromium', icon=os.path.join(RES, 'assets', 'icon.png'))   # 跟平常開啟一樣帶圖示
+        webview.start(gui_selftest, (api, out_dir), **START_ARGS)
         api._eng.stop(); return
     _mutex = single_instance()
     if not _mutex: return
@@ -636,7 +643,7 @@ def main():
     except Exception:
         pass
     api = Api()
-    api._win = webview.create_window(APP, os.path.join(RES, 'ui', 'app.html'), js_api=api, width=window_size()[0], height=window_size()[1], min_size=(960, 640), background_color='#07080d')
+    api._win = main_window(api)
     def on_main_closed():
         if api._overlay:
             try: api._overlay.destroy()
@@ -644,7 +651,7 @@ def main():
     api._win.events.closed += on_main_closed
     api._eng.start()
     start_hotkeys(api)
-    webview.start(gui='edgechromium', debug='--debug' in sys.argv, icon=os.path.join(RES, 'assets', 'icon.png'))
+    webview.start(debug='--debug' in sys.argv, **START_ARGS)
     api._eng.stop()
 
 if __name__ == '__main__':
