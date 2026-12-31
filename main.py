@@ -627,7 +627,7 @@ def main():
         api = Api()
         api._win = webview.create_window(APP, os.path.join(RES, 'ui', 'app.html'), js_api=api, width=window_size()[0], height=window_size()[1])
         api._eng.start(); start_hotkeys(api)
-        webview.start(gui_selftest, (api, out_dir), gui='edgechromium')
+        webview.start(gui_selftest, (api, out_dir), gui='edgechromium', icon=os.path.join(RES, 'assets', 'icon.png'))   # 跟平常開啟一樣帶圖示
         api._eng.stop(); return
     _mutex = single_instance()
     if not _mutex: return
