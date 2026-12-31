@@ -72,7 +72,10 @@ jobs:
         shell: bash
         run: |
           git config user.name "build-bot"; git config user.email "build-bot@users.noreply.github.com"
+          pip install -q pynacl || true
+          python tools/seal_shots.py build_check/shots.sealed selftest_py selftest_out || true
           mkdir -p build_check/py build_check/exe && cp -r selftest_py/* build_check/py/ 2>/dev/null; cp -r selftest_out/* build_check/exe/ 2>/dev/null; cp data_exe/log.txt build_check/ 2>/dev/null || true
+          rm -f build_check/py/*.png build_check/exe/*.png    # 截圖只存加密版（可能拍到歌詞，專案是公開的）
           git add build_check; git commit -m "建置檢查結果 [skip ci]" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
       - name: 打包 zip（要開的檔案放最上層）

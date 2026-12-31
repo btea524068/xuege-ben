@@ -66,6 +66,11 @@ def run(api, out_dir, scen_dir):
         json.dump(R, open(os.path.join(out_dir, 'scenario.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)
     def shot(name, mask=True):
         try:
+            # 專案是公開的：截圖裡不能有歌詞。先加一層一直有效的模糊（畫面重畫也不會掉），再把字換成方塊
+            MASK_CSS = "#lyw,.lyw,.lines,.ly,.tr2,.np-title,.coach h3,.tls,.cand,.ed,.editor,#editor,textarea{filter:blur(9px)!important}"
+            api._win.evaluate_js("(()=>{let s=document.getElementById('xgbmask'); if(!s){s=document.createElement('style'); s.id='xgbmask'; document.head.appendChild(s);} s.textContent=%s;})()" % json.dumps(MASK_CSS))
+            if api._overlay:
+                api._overlay.evaluate_js("(()=>{let s=document.getElementById('xgbmask'); if(!s){s=document.createElement('style'); s.id='xgbmask'; document.head.appendChild(s);} s.textContent='#a,#b,.w{filter:blur(9px)!important}';})()")
             if mask:   # 專案是公開的：截圖前把歌詞的每個字換成方塊（保留填色狀態），不留下歌詞內容
                 js = "document.querySelectorAll('.w').forEach(e=>{e.dataset.o=e.dataset.o||e.textContent; e.textContent='■'.repeat([...e.dataset.o].length)});document.querySelectorAll('.tr2,.np-title,.lines .o,.lines .rm,.lines .zh,.coach h3,.tls,.trow .nm,.cand > div:nth-child(2)').forEach(e=>e.style.filter='blur(8px)')"
                 api._win.evaluate_js(js)
