@@ -192,7 +192,18 @@ def run(api, out_dir, scen_dir):
             if k > 0 and ok:
                 time.sleep(12); s3 = eng.song
                 check(f'第 {k + 1} 首：切過來 12 秒後還是這首（不會被聲紋換回上一首）', s3 is not None and same(s3.title, tr['expect_title']), now=s3 and s3.title)
-            if k == 0 and ok: shot('first_song')
+            if k == 0 and ok:
+                # 實際播放中連續看 10 秒：只有「正在唱」那一句有填色，而且正在唱的是對的那句
+                bad = []; n_s = 0
+                for _ in range(20):
+                    r = ui("(()=>{const w=document.querySelector('#lyw'); if(!w) return null; const ls=[...w.querySelectorAll('.ly')]; const ci=ls.findIndex(e=>e.classList.contains('cur')); const other=ls.filter((e,k)=>k!==ci).reduce((n,e)=>n+e.querySelectorAll('.w.d,.w.p').length,0); const t=lyrT(); const c=curLine(LY.lines,t); return JSON.stringify({ci, exp:c.gap?-1:c.i, other, t:Math.round(t*10)/10});})()")
+                    try:
+                        d = json.loads(r); n_s += 1
+                        if d['other'] or (d['ci'] != d['exp'] and d['ci'] != -1 and d['exp'] != -1): bad.append(d)
+                    except Exception: bad.append(r)
+                    time.sleep(0.5)
+                check('實際播放中連續看 10 秒：只有正在唱的那句有填色，而且是對的那句', n_s >= 18 and not bad, samples=n_s, bad=bad[:5])
+                eng.control('pause'); time.sleep(1.5); shot('first_song'); eng.control('play')
         # ---------- 2. 歌詞填色：用真的歌詞資料，在不同視窗寬度、不同時間點檢查 ----------
         good = [k for k in LYS if 'lines' in LYS[k] and LYS[k]['lines']]
         pick = sorted(good, key=lambda k: (LYS[k]['kind'] != 'word', -max(len(l['text']) for l in LYS[k]['lines'])))
@@ -218,7 +229,7 @@ def run(api, out_dir, scen_dir):
                       return JSON.stringify({{cur:el.classList.contains('cur'), done:st.filter(v=>v==2).length, expected:exp, mono, rows:Math.round(el.getBoundingClientRect().height/lh), others}}); }})()""")
                     d = json.loads(r) if r and r[0] == '{' else {'err': r}
                     d.update({'width': w, 'frac': frac}); res.append(d)
-                lw = ui("JSON.stringify({ly:document.querySelector('#lyw').getBoundingClientRect().width, win:innerWidth})")
+                lw = ui("JSON.stringify({ly:document.querySelector('#lyw').getBoundingClientRect().width, win:innerWidth, over:[...document.querySelectorAll('.bar button, .bar .offset, .bar .prog span, .top *')].filter(e=>{const r=e.getBoundingClientRect(); return r.width>0 && (r.right>innerWidth+1 || r.left<-1)}).map(e=>(e.textContent||e.className).trim().slice(0,12)), barH:document.querySelector('.bar').getBoundingClientRect().height, lyrBottom:document.querySelector('#lyr').getBoundingClientRect().bottom, barTop:document.querySelector('.bar').getBoundingClientRect().top})")
                 try: LW.append({'width': w, **json.loads(lw)})
                 except Exception: LW.append({'width': w, 'err': lw})
                 shot(f'fill_{w}')
@@ -227,6 +238,7 @@ def run(api, out_dir, scen_dir):
             check(f'歌詞一個字一個字填色：只亮唱到的字、其他句不會亮（第 {FK + 1} 首，最長一句 {len(L[longest]["text"])} 字，4 種寬度 × 3 個時間點）', ok,
                   line=longest, samples=res)
             check('視窗很窄時，左邊選單縮成圖示，歌詞區至少佔視窗寬度一半', all(x.get('ly', 0) >= 0.5 * x.get('win', 1) for x in LW if x['width'] <= 820), widths=LW)
+            check('每種寬度下，播放列的按鈕都在視窗內、歌詞區不會被播放列蓋住', all(not x.get('over') and x.get('lyrBottom', 9e9) <= x.get('barTop', 0) + 2 for x in LW), widths=LW)
             check('窄視窗時最長那句真的換行了，換行後填色仍然對（你回報的「陪你去／皮影」問題）', wrapped and ok,
                   wrapped_at=[x['width'] for x in res if x.get('rows', 1) >= 2])
             # 間奏：這句唱完、下一句還很久
