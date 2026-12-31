@@ -1,0 +1,4255 @@
+{
+ "summary": {
+  "old": {
+   "國語": "83/95",
+   "台語": "51/67",
+   "粵語": "0/100",
+   "日文": "88/90",
+   "英文": "90/92"
+  },
+  "new": {
+   "國語": "82/95",
+   "台語": "59/67",
+   "粵語": "0/100",
+   "日文": "88/90",
+   "英文": "90/92"
+  }
+ },
+ "wrong_new": [
+  {
+   "cat": "國語",
+   "title": "欲落未落",
+   "artist": "DIOR 大穎",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.5
+  },
+  {
+   "cat": "國語",
+   "title": "莫等以後 - 電影《辛亥隧道》主題曲",
+   "artist": "徐若瑄 (Vivian Hsu)",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.77
+  },
+  {
+   "cat": "國語",
+   "title": "若無你我欲去佗位",
+   "artist": "黃奇斌",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 11.29
+  },
+  {
+   "cat": "國語",
+   "title": "入陣曲",
+   "artist": "Various Artists",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.26
+  },
+  {
+   "cat": "國語",
+   "title": "怎麼偷",
+   "artist": "L.O.O.O.P",
+   "old": "國語",
+   "new": "粵語",
+   "yue_per100": 1.08,
+   "nan_per100": 0.18
+  },
+  {
+   "cat": "國語",
+   "title": "你講的話",
+   "artist": "江蕙 (Jody Jiang)",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.11
+  },
+  {
+   "cat": "國語",
+   "title": "必巡 (三立戲劇《含笑食堂》片尾曲／《嘉慶君遊臺灣》片頭曲)",
+   "artist": "曾瑋中 (Kuljelje)",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 6.54
+  },
+  {
+   "cat": "國語",
+   "title": "不在乎",
+   "artist": "icyball 冰球樂團",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.37
+  },
+  {
+   "cat": "國語",
+   "title": "愛情你比我想的閣較偉大 (《當男人戀愛時》電影主題曲)",
+   "artist": "茄子蛋 (EggPlantEgg)",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 6.17
+  },
+  {
+   "cat": "國語",
+   "title": "蓋亞",
+   "artist": "FEniX",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.8
+  },
+  {
+   "cat": "國語",
+   "title": "我愛你一句話",
+   "artist": "蕭秉治Xiao Bing Chih",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 4.92
+  },
+  {
+   "cat": "國語",
+   "title": "憨膽",
+   "artist": "琳誼 Ring",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.27,
+   "nan_per100": 5.68
+  },
+  {
+   "cat": "國語",
+   "title": "All For You - 《蜘蛛人：重生日》電影片尾曲",
+   "artist": "周興哲 (Eric Chou)",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "台語",
+   "title": "我甘願重新愛過 (Feat.狗柏)",
+   "artist": "洋蔥",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.91
+  },
+  {
+   "cat": "台語",
+   "title": "夢中的情話",
+   "artist": "江蕙 (Jody Jiang)",
+   "old": "台語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.79
+  },
+  {
+   "cat": "台語",
+   "title": "我愛你一句話",
+   "artist": "蕭秉治Xiao Bing Chih",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 4.92
+  },
+  {
+   "cat": "台語",
+   "title": "晚安台灣",
+   "artist": "滅火器 (Fire EX.)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "台語",
+   "title": "海上的人",
+   "artist": "滅火器 (Fire EX.)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "台語",
+   "title": "放風吹 - 台視八點檔《生生世世》片尾曲",
+   "artist": "許富凱 (Hsu FuKai)",
+   "old": "粵語",
+   "new": "國語",
+   "yue_per100": 1.69,
+   "nan_per100": 1.69
+  },
+  {
+   "cat": "台語",
+   "title": "按呢敢閣有意義",
+   "artist": "草屯囝仔",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.27
+  },
+  {
+   "cat": "台語",
+   "title": "逆風 - 傳說對決 GCS 2026 主題曲",
+   "artist": "玖壹壹",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.23
+  },
+  {
+   "cat": "粵語",
+   "title": "喜歡你",
+   "artist": "G.E.M. 鄧紫棋",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.68
+  },
+  {
+   "cat": "粵語",
+   "title": "海闊天空 - Edit",
+   "artist": "Beyond",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "浮誇 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.41
+  },
+  {
+   "cat": "粵語",
+   "title": "光輝歲月 - Album Version",
+   "artist": "Various Artists",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "富士山下 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "暗裡著迷 - 粵",
+   "artist": "劉德華 (Andy Lau)",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.89
+  },
+  {
+   "cat": "粵語",
+   "title": "季候風",
+   "artist": "王菲 (Faye Wong)",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.52
+  },
+  {
+   "cat": "粵語",
+   "title": "我年輕過",
+   "artist": "劉德華 (Andy Lau)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.21
+  },
+  {
+   "cat": "粵語",
+   "title": "無賴",
+   "artist": "鄭中基 (Ronald Cheng)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.37
+  },
+  {
+   "cat": "粵語",
+   "title": "一起老去 - 電影: 閨密 主題曲",
+   "artist": "薛凱琪 (Fiona Sit)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "無間道 - 粵",
+   "artist": "劉德華 (Andy Lau)",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.93
+  },
+  {
+   "cat": "粵語",
+   "title": "葡萄成熟時 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "追",
+   "artist": "張國榮 (Leslie Cheung)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.57
+  },
+  {
+   "cat": "粵語",
+   "title": "玉蝴蝶",
+   "artist": "謝霆鋒 (Nicholas Tse)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.42
+  },
+  {
+   "cat": "粵語",
+   "title": "陀飛輪 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.47
+  },
+  {
+   "cat": "粵語",
+   "title": "活著Viva",
+   "artist": "謝霆鋒 (Nicholas Tse)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "曖昧 - Album Version",
+   "artist": "王菲 (Faye Wong)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.84
+  },
+  {
+   "cat": "粵語",
+   "title": "極速",
+   "artist": "鄭伊健 (Ekin Cheng)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "真的愛妳 - Album Version",
+   "artist": "Beyond",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.25,
+   "nan_per100": 2.29
+  },
+  {
+   "cat": "粵語",
+   "title": "護花使者 - Album Version",
+   "artist": "李克勤 (Hacken Lee)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "餓狼傳說 - Album Version",
+   "artist": "張學友 (Jacky Cheung)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.72
+  },
+  {
+   "cat": "粵語",
+   "title": "下一站天后",
+   "artist": "Twins",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "歲月如歌",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "愛與痛的邊緣 - Album Version",
+   "artist": "王菲 (Faye Wong)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.34
+  },
+  {
+   "cat": "粵語",
+   "title": "Lonely Christmas",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "友情歲月（電影《古惑仔之人在江湖》主題曲）",
+   "artist": "鄭伊健 (Ekin Cheng)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "甘心替代你（電影《古惑仔3之隻手遮天》插曲）",
+   "artist": "鄭伊健 (Ekin Cheng)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.17
+  },
+  {
+   "cat": "粵語",
+   "title": "祇想一生跟你走",
+   "artist": "張學友 (Jacky Cheung)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "灰色軌跡 - 電影《天若有情》歌曲",
+   "artist": "Beyond",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "明年今日",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "你離開，我失控",
+   "artist": "黃俊榮 Amsden",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "甲乙丙丁Strangers - 粵語版",
+   "artist": "李佳薇 (Jess Lee)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "當我遇上你 - 粵",
+   "artist": "劉德華 (Andy Lau)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "一起走過的日子 - 電影《至尊無上II之永霸天下》歌曲",
+   "artist": "劉德華 (Andy Lau)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "月半小夜曲",
+   "artist": "李克勤 (Hacken Lee)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.52
+  },
+  {
+   "cat": "粵語",
+   "title": "K 歌之王",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.27
+  },
+  {
+   "cat": "粵語",
+   "title": "喜歡妳",
+   "artist": "Beyond",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.83
+  },
+  {
+   "cat": "粵語",
+   "title": "紅日 - 電視劇「他來自天堂」主題曲",
+   "artist": "李克勤 (Hacken Lee)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "單車",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "處處吻",
+   "artist": "楊千嬅 (Miriam Yeung)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "一生不變 - Album Version",
+   "artist": "李克勤 (Hacken Lee)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "好心分手",
+   "artist": "盧巧音 (Candy Lo)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.58
+  },
+  {
+   "cat": "粵語",
+   "title": "野孩子 - Album Version",
+   "artist": "楊千嬅 (Miriam Yeung)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.45
+  },
+  {
+   "cat": "粵語",
+   "title": "於心有愧 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.25
+  },
+  {
+   "cat": "粵語",
+   "title": "千千闋歌",
+   "artist": "陳慧嫻 (Priscilla Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "約定 - Album Version",
+   "artist": "王菲 (Faye Wong)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "苦瓜 - Album Version",
+   "artist": "陳奕迅 (Eason Chan)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.19,
+   "nan_per100": 0.19
+  },
+  {
+   "cat": "粵語",
+   "title": "光輝歲月",
+   "artist": "Beyond",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "情人",
+   "artist": "Beyond",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.07
+  },
+  {
+   "cat": "粵語",
+   "title": "總有一天等到你 - 電影「超級學校霸王」主題曲",
+   "artist": "張學友 (Jacky Cheung)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.31
+  },
+  {
+   "cat": "粵語",
+   "title": "容易受傷的女人 - Album Version",
+   "artist": "王菲 (Faye Wong)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "終身美麗 (電影“瘦身男女”主題曲)",
+   "artist": "鄭秀文 (Sammi Cheng)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.58
+  },
+  {
+   "cat": "粵語",
+   "title": "用背脊唱情歌",
+   "artist": "Gareth.T",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.67
+  },
+  {
+   "cat": "粵語",
+   "title": "緊急聯絡人",
+   "artist": "Gareth.T",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.75
+  },
+  {
+   "cat": "粵語",
+   "title": "夕陽之歌",
+   "artist": "梅艷芳 (Anita Mui)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.0
+  },
+  {
+   "cat": "粵語",
+   "title": "敢愛敢做",
+   "artist": "林子祥 (George Lam)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "愛情陷阱 - Album Version",
+   "artist": "譚詠麟 (Alan Tam)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "一天一點愛戀",
+   "artist": "梁朝偉 (Tony Leung)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "一場自我對話",
+   "artist": "鄭秀文 (Sammi Cheng)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.72
+  },
+  {
+   "cat": "粵語",
+   "title": "皇后大道東",
+   "artist": "羅大佑 (Lo Ta You)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.1
+  },
+  {
+   "cat": "粵語",
+   "title": "未完成的約定",
+   "artist": "黃俊榮 Amsden",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.7
+  },
+  {
+   "cat": "粵語",
+   "title": "分手總要在雨天 - Album Version",
+   "artist": "張學友 (Jacky Cheung)",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "Where Did U Go (G.E.M.重生版)",
+   "artist": "G.E.M. 鄧紫棋",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "你是我唯一的执着",
+   "artist": "马健涛",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.6
+  },
+  {
+   "cat": "粵語",
+   "title": "無人駕駛 (5:55pm on the bus) [Live]",
+   "artist": "Kiri T",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.72
+  },
+  {
+   "cat": "粵語",
+   "title": "Love Options",
+   "artist": "BESTie",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "Hong Kong (feat. 王菲季候風)",
+   "artist": "The Weeknd",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 1.89
+  },
+  {
+   "cat": "粵語",
+   "title": "有一位懂我",
+   "artist": "MC 張天賦",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.3
+  },
+  {
+   "cat": "粵語",
+   "title": "說謊者",
+   "artist": "MC 張天賦",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.25
+  },
+  {
+   "cat": "粵語",
+   "title": "NEON",
+   "artist": "A2O & A2O LITE",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "葡萄成熟時",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "陀飛輪",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.47
+  },
+  {
+   "cat": "粵語",
+   "title": "男人怎可以",
+   "artist": "MC 張天賦",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "歲月如歌",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "懷疑人生",
+   "artist": "MC 張天賦",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.7
+  },
+  {
+   "cat": "粵語",
+   "title": "The End Of The World (From “Avengers: Doomsday”)",
+   "artist": "SIENNA SPIRO",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "至少做一件離譜的事",
+   "artist": "Kiri T",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.56
+  },
+  {
+   "cat": "粵語",
+   "title": "記憶棉",
+   "artist": "MC 張天賦",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.52
+  },
+  {
+   "cat": "粵語",
+   "title": "無人駕駛",
+   "artist": "彭羚",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.72
+  },
+  {
+   "cat": "粵語",
+   "title": "十面埋伏",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "我看見今晚的月色很美,你呢?",
+   "artist": "晚安莉莉",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.67
+  },
+  {
+   "cat": "粵語",
+   "title": "任我行",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.72
+  },
+  {
+   "cat": "粵語",
+   "title": "黑玻璃",
+   "artist": "洪嘉豪",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.73
+  },
+  {
+   "cat": "粵語",
+   "title": "勁金K歌",
+   "artist": "古巨基",
+   "old": "台語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.7
+  },
+  {
+   "cat": "粵語",
+   "title": "K歌之王",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.27
+  },
+  {
+   "cat": "粵語",
+   "title": "無名氏",
+   "artist": "MC 張天賦",
+   "old": "台語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.27
+  },
+  {
+   "cat": "粵語",
+   "title": "富士山下",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "至少相擁沒錯",
+   "artist": "MC 張天賦",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.08
+  },
+  {
+   "cat": "粵語",
+   "title": "沙龍",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "You’re Under Arrest",
+   "artist": "ILLIT",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "明年今日",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "老派約會之必要",
+   "artist": "MC 張天賦",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "永久損毀",
+   "artist": "MC 張天賦 & 陳蕾",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "美麗之最",
+   "artist": "側田",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "命硬",
+   "artist": "側田",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.01
+  },
+  {
+   "cat": "粵語",
+   "title": "Shall We Talk",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.51
+  },
+  {
+   "cat": "粵語",
+   "title": "三十日 (5:34pm on the bus) [Live]",
+   "artist": "Kiri T",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "Lonely Christmas",
+   "artist": "陳奕迅",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "title": "一場誤會",
+   "artist": "衛蘭",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.4
+  },
+  {
+   "cat": "粵語",
+   "title": "小心碰頭",
+   "artist": "MC 張天賦",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "title": "Idol",
+   "artist": "YOASOBI",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "title": "FOR YOU",
+   "artist": "BTS防彈少年團",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "title": "STRANGER THAN HEAVEN",
+   "artist": "Snoop Dogg, Tori Kelly, Satoshi Fujihara, Ado",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "title": "blue",
+   "artist": "yung kai",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  }
+ ],
+ "all": [
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.68
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.5
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.66
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.25
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.29
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.31
+  },
+  {
+   "cat": "國語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.77
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.6
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 11.29
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.2
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.31
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.26
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.44
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.73
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.27
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "粵語",
+   "yue_per100": 1.08,
+   "nan_per100": 0.18
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.29
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.57
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.11
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.59
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.18
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.32
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.26
+  },
+  {
+   "cat": "國語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 6.54
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.37
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.27
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.24
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.03
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.37
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.19
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.07
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.36
+  },
+  {
+   "cat": "國語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 6.17
+  },
+  {
+   "cat": "國語",
+   "old": "台語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.36
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.34
+  },
+  {
+   "cat": "國語",
+   "old": "台語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.77
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.07
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.43
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.8
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.43
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.47
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.72
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.68
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.18
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.15
+  },
+  {
+   "cat": "國語",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 4.92
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.16
+  },
+  {
+   "cat": "國語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.27,
+   "nan_per100": 5.68
+  },
+  {
+   "cat": "國語",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "國語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.24
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.77
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.11
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 6.54
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 6.77
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.07
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.97
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.91
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.11
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.79
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.55
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.41
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 12.43
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.72,
+   "nan_per100": 12.95
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.65
+  },
+  {
+   "cat": "台語",
+   "old": "粵語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 11.39
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.79
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.68
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.61
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 8.06
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.9
+  },
+  {
+   "cat": "台語",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 4.92
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.56
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.23
+  },
+  {
+   "cat": "台語",
+   "old": "粵語",
+   "new": "台語",
+   "yue_per100": 0.57,
+   "nan_per100": 7.95
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.19
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.24,
+   "nan_per100": 9.18
+  },
+  {
+   "cat": "台語",
+   "old": "粵語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 8.66
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 8.4
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 8.18
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.08
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.58
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.56
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.44
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.24
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.16
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.5
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.98
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.87
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.21
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.15
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 6.2
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.12
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.45
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 11.05
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.15
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 6.84
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.9
+  },
+  {
+   "cat": "台語",
+   "old": "粵語",
+   "new": "國語",
+   "yue_per100": 1.69,
+   "nan_per100": 1.69
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.8
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.45
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.75,
+   "nan_per100": 1.89
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.12
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.12
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.93
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.27,
+   "nan_per100": 5.68
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 5.91
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.78
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 7.3
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 7.18
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 4.73
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.28
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.77
+  },
+  {
+   "cat": "台語",
+   "old": "台語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 10.82
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.27
+  },
+  {
+   "cat": "台語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.23
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.68
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.41
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.89
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.52
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.21
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.37
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 2.93
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.57
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.42
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.47
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.84
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.25,
+   "nan_per100": 2.29
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.72
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.34
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.17
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.52
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.27
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.83
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.58
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.45
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.25
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.19,
+   "nan_per100": 0.19
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.07
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.31
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.58
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.67
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.75
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.72
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.1
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.7
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.6
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.72
+  },
+  {
+   "cat": "粵語",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 1.89
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.3
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.25
+  },
+  {
+   "cat": "粵語",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.47
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.7
+  },
+  {
+   "cat": "粵語",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.56
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.52
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.72
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.67
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.72
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "台語",
+   "yue_per100": 0.0,
+   "nan_per100": 3.73
+  },
+  {
+   "cat": "粵語",
+   "old": "台語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.7
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.27
+  },
+  {
+   "cat": "粵語",
+   "old": "台語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.27
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.08
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.01
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.51
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 1.4
+  },
+  {
+   "cat": "粵語",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.79
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 2.98
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.8
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 1.48
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 1.04
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 2.01
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 1.34
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.62
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.82
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.66
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.95
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 5.34
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.7
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.97
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 2.63
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.57
+  },
+  {
+   "cat": "日文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.99
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.77
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "日文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 2.13
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "日文",
+   "new": "日文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "國語",
+   "new": "國語",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  },
+  {
+   "cat": "英文",
+   "old": "英文",
+   "new": "英文",
+   "yue_per100": 0.0,
+   "nan_per100": 0.0
+  }
+ ]
+}
