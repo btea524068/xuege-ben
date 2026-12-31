@@ -354,3 +354,11 @@ textarea.paste{min-height:140px}
 input[type=range]{accent-color:var(--a1);width:160px}
 input[type=color]{width:30px;height:24px;border:0;background:none;padding:0;cursor:pointer}
 @media (max-width:1320px){ .thead,.trow{grid-template-columns:40px minmax(0,2fr) minmax(0,1.2fr) 60px 90px 70px 54px 90px} .thead>:nth-child(7),.trow>:nth-child(7),.thead>:nth-child(9),.trow>:nth-child(9){display:none} }
+/* 視窗很窄時：左邊選單只留圖示，讓歌詞有地方放 */
+@media (max-width:860px){
+  .app{grid-template-columns:72px 1fr}
+  .side{padding:20px 10px}
+  .brand{padding:0 0 20px;justify-content:center}
+  .brand > div, .nav .nt, .listen{display:none}
+  .nav{justify-content:center;padding:12px 0}
+}

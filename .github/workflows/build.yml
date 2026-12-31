@@ -52,6 +52,7 @@ jobs:
       - name: 自我檢查（EXE 本身）
         shell: pwsh
         run: |
+          try { Set-DisplayResolution -Width 1920 -Height 1080 -Force -ErrorAction Stop; Write-Host "螢幕改成 1920x1080" } catch { Write-Host "螢幕解析度改不了：$_" }
           $env:XGB_DATA = "$pwd\data_exe"
           $env:XGB_SCEN = "$pwd\scen"
           $p = Start-Process -FilePath "dist\今天練歌了沒\今天練歌了沒.exe" -ArgumentList "--selftest","selftest_out" -PassThru

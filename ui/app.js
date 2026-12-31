@@ -11,7 +11,7 @@ function toast(m){ const e=$('#toast'); e.textContent=m; e.classList.add('on'); 
 function side(){
   const st = S.status||{}, ok = !st.capture_err;
   return `<div class="brand"><img class="logo img" src="logo.png" alt=""><div><b>今天練歌了沒</b><small>聽到就會唱</small></div></div>
-  ${NAV.map(([k,t,i])=>`<div class="nav ${k===page?'on':''}" onclick="go('${k}')">${ic(i)}${t}</div>`).join('')}
+  ${NAV.map(([k,t,i])=>`<div class="nav ${k===page?'on':''}" title="${t}" onclick="go('${k}')">${ic(i)}<span class="nt">${t}</span></div>`).join('')}
   <div class="grow"></div>
   <div class="listen"><div class="row"><span class="dot" style="${ok?'':'background:var(--bad)'}"></span>${ok?'正在聽電腦的聲音':'錄不到電腦聲音'}
     ${ok&&S.playing?'<div class="eq"><span></span><span></span><span></span><span></span></div>':''}</div>

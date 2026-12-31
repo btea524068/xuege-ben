@@ -93,7 +93,12 @@ def run(api, out_dir, scen_dir):
     open(os.path.join(scen_dir, 'page.html'), 'w', encoding='utf-8').write(PAGE.replace('__TRACKS__', json.dumps(tracks, ensure_ascii=False)))
     exe = next((p for p in [r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'] if os.path.exists(p)), None)
     prof = tempfile.mkdtemp()
-    ch = subprocess.Popen([exe, '--autoplay-policy=no-user-gesture-required', f'--user-data-dir={prof}', '--no-first-run', '--new-window', '--window-position=560,420', '--window-size=460,300',
+    try:
+        import ctypes; SW, SH = ctypes.windll.user32.GetSystemMetrics(0), ctypes.windll.user32.GetSystemMetrics(1)
+    except Exception:
+        SW, SH = 1024, 768
+    R['screen'] = [SW, SH]
+    ch = subprocess.Popen([exe, '--autoplay-policy=no-user-gesture-required', f'--user-data-dir={prof}', '--no-first-run', '--new-window', f'--window-position={SW - 470},{SH - 330}', '--window-size=460,280',
                            'file:///' + os.path.join(scen_dir, 'page.html').replace('\\', '/')])
     def same(a, b):
         a, b = key(to_simp(a or '')), key(to_simp(b or ''))
@@ -116,6 +121,8 @@ def run(api, out_dir, scen_dir):
         for _ in range((k - cur) % len(tracks)):
             eng.control('next'); time.sleep(1.2)
     try:
+        try: api._win.move(0, 0); api._win.resize(min(1400, SW - 480) if SW >= 1400 else SW - 20, min(900, SH - 60))
+        except Exception: pass
         api._win.evaluate_js("go('now')")
         # ---------- 0. 先確認讀得到播放程式（Chrome）的歌名和秒數 ----------
         t0 = time.time(); seen = None
@@ -197,7 +204,7 @@ def run(api, out_dir, scen_dir):
             L = api.lyric()['lines']
             longest = max(range(len(L)), key=lambda i: len(L[i]['text']))
             api._freeze = True
-            res = []
+            res = []; LW = []
             for w in (640, 820, 1280, 1700):
                 api._win.resize(w, 860); time.sleep(1.2)
                 for frac in (0.15, 0.5, 0.85):
@@ -211,11 +218,15 @@ def run(api, out_dir, scen_dir):
                       return JSON.stringify({{cur:el.classList.contains('cur'), done:st.filter(v=>v==2).length, expected:exp, mono, rows:Math.round(el.getBoundingClientRect().height/lh), others}}); }})()""")
                     d = json.loads(r) if r and r[0] == '{' else {'err': r}
                     d.update({'width': w, 'frac': frac}); res.append(d)
+                lw = ui("JSON.stringify({ly:document.querySelector('#lyw').getBoundingClientRect().width, win:innerWidth})")
+                try: LW.append({'width': w, **json.loads(lw)})
+                except Exception: LW.append({'width': w, 'err': lw})
                 shot(f'fill_{w}')
             ok = all(x.get('cur') and x.get('mono') and abs(x.get('done', -9) - x.get('expected', 0)) <= 1 and x.get('others') == 0 for x in res)
             wrapped = any(x.get('rows', 1) >= 2 and x.get('cur') for x in res)
             check(f'歌詞一個字一個字填色：只亮唱到的字、其他句不會亮（第 {FK + 1} 首，最長一句 {len(L[longest]["text"])} 字，4 種寬度 × 3 個時間點）', ok,
                   line=longest, samples=res)
+            check('視窗很窄時，左邊選單縮成圖示，歌詞區至少佔視窗寬度一半', all(x.get('ly', 0) >= 0.5 * x.get('win', 1) for x in LW if x['width'] <= 820), widths=LW)
             check('窄視窗時最長那句真的換行了，換行後填色仍然對（你回報的「陪你去／皮影」問題）', wrapped and ok,
                   wrapped_at=[x['width'] for x in res if x.get('rows', 1) >= 2])
             # 間奏：這句唱完、下一句還很久
